@@ -673,6 +673,21 @@ public enum EventSubscriptionSelectedEventCategoryEventCategory
     LoanDistributionCreated,
 
     /// <summary>
+    /// Occurs whenever a Loan Draw is created.
+    /// </summary>
+    LoanDrawCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is created.
+    /// </summary>
+    LoanHoldCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is updated.
+    /// </summary>
+    LoanHoldUpdated,
+
+    /// <summary>
     /// Occurs whenever a Loan Obligation is created.
     /// </summary>
     LoanObligationCreated,
@@ -688,6 +703,11 @@ public enum EventSubscriptionSelectedEventCategoryEventCategory
     LoanOfferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Loan Payment is created.
+    /// </summary>
+    LoanPaymentCreated,
+
+    /// <summary>
     /// Occurs whenever a Loan Purchase Offer is created.
     /// </summary>
     LoanPurchaseOfferCreated,
@@ -696,6 +716,11 @@ public enum EventSubscriptionSelectedEventCategoryEventCategory
     /// Occurs whenever a Loan Purchase Offer is updated.
     /// </summary>
     LoanPurchaseOfferUpdated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Statement is created.
+    /// </summary>
+    LoanStatementCreated,
 
     /// <summary>
     /// Occurs whenever a Lockbox is created.
@@ -1086,16 +1111,26 @@ sealed class EventSubscriptionSelectedEventCategoryEventCategoryConverter
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanApplicationUpdated,
             "loan_distribution.created" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanDistributionCreated,
+            "loan_draw.created" =>
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanDrawCreated,
+            "loan_hold.created" =>
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanHoldCreated,
+            "loan_hold.updated" =>
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanHoldUpdated,
             "loan_obligation.created" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanObligationCreated,
             "loan_offer.created" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanOfferCreated,
             "loan_offer.updated" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanOfferUpdated,
+            "loan_payment.created" =>
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanPaymentCreated,
             "loan_purchase_offer.created" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanPurchaseOfferCreated,
             "loan_purchase_offer.updated" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanPurchaseOfferUpdated,
+            "loan_statement.created" =>
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanStatementCreated,
             "lockbox.created" => EventSubscriptionSelectedEventCategoryEventCategory.LockboxCreated,
             "lockbox.updated" => EventSubscriptionSelectedEventCategoryEventCategory.LockboxUpdated,
             "lockbox_address.created" =>
@@ -1350,16 +1385,26 @@ sealed class EventSubscriptionSelectedEventCategoryEventCategoryConverter
                     "loan_application.updated",
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanDistributionCreated =>
                     "loan_distribution.created",
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanDrawCreated =>
+                    "loan_draw.created",
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanHoldCreated =>
+                    "loan_hold.created",
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanHoldUpdated =>
+                    "loan_hold.updated",
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanObligationCreated =>
                     "loan_obligation.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanOfferCreated =>
                     "loan_offer.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanOfferUpdated =>
                     "loan_offer.updated",
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanPaymentCreated =>
+                    "loan_payment.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanPurchaseOfferCreated =>
                     "loan_purchase_offer.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.LoanPurchaseOfferUpdated =>
                     "loan_purchase_offer.updated",
+                EventSubscriptionSelectedEventCategoryEventCategory.LoanStatementCreated =>
+                    "loan_statement.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.LockboxCreated =>
                     "lockbox.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.LockboxUpdated =>

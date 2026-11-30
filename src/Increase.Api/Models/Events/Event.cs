@@ -544,6 +544,21 @@ public enum EventCategory
     LoanDistributionCreated,
 
     /// <summary>
+    /// Occurs whenever a Loan Draw is created.
+    /// </summary>
+    LoanDrawCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is created.
+    /// </summary>
+    LoanHoldCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is updated.
+    /// </summary>
+    LoanHoldUpdated,
+
+    /// <summary>
     /// Occurs whenever a Loan Obligation is created.
     /// </summary>
     LoanObligationCreated,
@@ -559,6 +574,11 @@ public enum EventCategory
     LoanOfferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Loan Payment is created.
+    /// </summary>
+    LoanPaymentCreated,
+
+    /// <summary>
     /// Occurs whenever a Loan Purchase Offer is created.
     /// </summary>
     LoanPurchaseOfferCreated,
@@ -567,6 +587,11 @@ public enum EventCategory
     /// Occurs whenever a Loan Purchase Offer is updated.
     /// </summary>
     LoanPurchaseOfferUpdated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Statement is created.
+    /// </summary>
+    LoanStatementCreated,
 
     /// <summary>
     /// Occurs whenever a Lockbox is created.
@@ -895,11 +920,16 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
             "loan_application.created" => EventCategory.LoanApplicationCreated,
             "loan_application.updated" => EventCategory.LoanApplicationUpdated,
             "loan_distribution.created" => EventCategory.LoanDistributionCreated,
+            "loan_draw.created" => EventCategory.LoanDrawCreated,
+            "loan_hold.created" => EventCategory.LoanHoldCreated,
+            "loan_hold.updated" => EventCategory.LoanHoldUpdated,
             "loan_obligation.created" => EventCategory.LoanObligationCreated,
             "loan_offer.created" => EventCategory.LoanOfferCreated,
             "loan_offer.updated" => EventCategory.LoanOfferUpdated,
+            "loan_payment.created" => EventCategory.LoanPaymentCreated,
             "loan_purchase_offer.created" => EventCategory.LoanPurchaseOfferCreated,
             "loan_purchase_offer.updated" => EventCategory.LoanPurchaseOfferUpdated,
+            "loan_statement.created" => EventCategory.LoanStatementCreated,
             "lockbox.created" => EventCategory.LockboxCreated,
             "lockbox.updated" => EventCategory.LockboxUpdated,
             "lockbox_address.created" => EventCategory.LockboxAddressCreated,
@@ -1064,11 +1094,16 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
                 EventCategory.LoanApplicationCreated => "loan_application.created",
                 EventCategory.LoanApplicationUpdated => "loan_application.updated",
                 EventCategory.LoanDistributionCreated => "loan_distribution.created",
+                EventCategory.LoanDrawCreated => "loan_draw.created",
+                EventCategory.LoanHoldCreated => "loan_hold.created",
+                EventCategory.LoanHoldUpdated => "loan_hold.updated",
                 EventCategory.LoanObligationCreated => "loan_obligation.created",
                 EventCategory.LoanOfferCreated => "loan_offer.created",
                 EventCategory.LoanOfferUpdated => "loan_offer.updated",
+                EventCategory.LoanPaymentCreated => "loan_payment.created",
                 EventCategory.LoanPurchaseOfferCreated => "loan_purchase_offer.created",
                 EventCategory.LoanPurchaseOfferUpdated => "loan_purchase_offer.updated",
+                EventCategory.LoanStatementCreated => "loan_statement.created",
                 EventCategory.LockboxCreated => "lockbox.created",
                 EventCategory.LockboxUpdated => "lockbox.updated",
                 EventCategory.LockboxAddressCreated => "lockbox_address.created",
