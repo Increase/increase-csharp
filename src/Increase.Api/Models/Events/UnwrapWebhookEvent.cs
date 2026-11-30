@@ -546,6 +546,21 @@ public enum UnwrapWebhookEventCategory
     LoanDistributionCreated,
 
     /// <summary>
+    /// Occurs whenever a Loan Draw is created.
+    /// </summary>
+    LoanDrawCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is created.
+    /// </summary>
+    LoanHoldCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is updated.
+    /// </summary>
+    LoanHoldUpdated,
+
+    /// <summary>
     /// Occurs whenever a Loan Obligation is created.
     /// </summary>
     LoanObligationCreated,
@@ -561,6 +576,11 @@ public enum UnwrapWebhookEventCategory
     LoanOfferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Loan Payment is created.
+    /// </summary>
+    LoanPaymentCreated,
+
+    /// <summary>
     /// Occurs whenever a Loan Purchase Offer is created.
     /// </summary>
     LoanPurchaseOfferCreated,
@@ -569,6 +589,11 @@ public enum UnwrapWebhookEventCategory
     /// Occurs whenever a Loan Purchase Offer is updated.
     /// </summary>
     LoanPurchaseOfferUpdated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Statement is created.
+    /// </summary>
+    LoanStatementCreated,
 
     /// <summary>
     /// Occurs whenever a Lockbox is created.
@@ -913,11 +938,16 @@ sealed class UnwrapWebhookEventCategoryConverter : JsonConverter<UnwrapWebhookEv
             "loan_application.created" => UnwrapWebhookEventCategory.LoanApplicationCreated,
             "loan_application.updated" => UnwrapWebhookEventCategory.LoanApplicationUpdated,
             "loan_distribution.created" => UnwrapWebhookEventCategory.LoanDistributionCreated,
+            "loan_draw.created" => UnwrapWebhookEventCategory.LoanDrawCreated,
+            "loan_hold.created" => UnwrapWebhookEventCategory.LoanHoldCreated,
+            "loan_hold.updated" => UnwrapWebhookEventCategory.LoanHoldUpdated,
             "loan_obligation.created" => UnwrapWebhookEventCategory.LoanObligationCreated,
             "loan_offer.created" => UnwrapWebhookEventCategory.LoanOfferCreated,
             "loan_offer.updated" => UnwrapWebhookEventCategory.LoanOfferUpdated,
+            "loan_payment.created" => UnwrapWebhookEventCategory.LoanPaymentCreated,
             "loan_purchase_offer.created" => UnwrapWebhookEventCategory.LoanPurchaseOfferCreated,
             "loan_purchase_offer.updated" => UnwrapWebhookEventCategory.LoanPurchaseOfferUpdated,
+            "loan_statement.created" => UnwrapWebhookEventCategory.LoanStatementCreated,
             "lockbox.created" => UnwrapWebhookEventCategory.LockboxCreated,
             "lockbox.updated" => UnwrapWebhookEventCategory.LockboxUpdated,
             "lockbox_address.created" => UnwrapWebhookEventCategory.LockboxAddressCreated,
@@ -1110,13 +1140,18 @@ sealed class UnwrapWebhookEventCategoryConverter : JsonConverter<UnwrapWebhookEv
                 UnwrapWebhookEventCategory.LoanApplicationCreated => "loan_application.created",
                 UnwrapWebhookEventCategory.LoanApplicationUpdated => "loan_application.updated",
                 UnwrapWebhookEventCategory.LoanDistributionCreated => "loan_distribution.created",
+                UnwrapWebhookEventCategory.LoanDrawCreated => "loan_draw.created",
+                UnwrapWebhookEventCategory.LoanHoldCreated => "loan_hold.created",
+                UnwrapWebhookEventCategory.LoanHoldUpdated => "loan_hold.updated",
                 UnwrapWebhookEventCategory.LoanObligationCreated => "loan_obligation.created",
                 UnwrapWebhookEventCategory.LoanOfferCreated => "loan_offer.created",
                 UnwrapWebhookEventCategory.LoanOfferUpdated => "loan_offer.updated",
+                UnwrapWebhookEventCategory.LoanPaymentCreated => "loan_payment.created",
                 UnwrapWebhookEventCategory.LoanPurchaseOfferCreated =>
                     "loan_purchase_offer.created",
                 UnwrapWebhookEventCategory.LoanPurchaseOfferUpdated =>
                     "loan_purchase_offer.updated",
+                UnwrapWebhookEventCategory.LoanStatementCreated => "loan_statement.created",
                 UnwrapWebhookEventCategory.LockboxCreated => "lockbox.created",
                 UnwrapWebhookEventCategory.LockboxUpdated => "lockbox.updated",
                 UnwrapWebhookEventCategory.LockboxAddressCreated => "lockbox_address.created",

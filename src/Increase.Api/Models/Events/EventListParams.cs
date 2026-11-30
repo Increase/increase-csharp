@@ -697,6 +697,21 @@ public enum In
     LoanDistributionCreated,
 
     /// <summary>
+    /// Occurs whenever a Loan Draw is created.
+    /// </summary>
+    LoanDrawCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is created.
+    /// </summary>
+    LoanHoldCreated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Hold is updated.
+    /// </summary>
+    LoanHoldUpdated,
+
+    /// <summary>
     /// Occurs whenever a Loan Obligation is created.
     /// </summary>
     LoanObligationCreated,
@@ -712,6 +727,11 @@ public enum In
     LoanOfferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Loan Payment is created.
+    /// </summary>
+    LoanPaymentCreated,
+
+    /// <summary>
     /// Occurs whenever a Loan Purchase Offer is created.
     /// </summary>
     LoanPurchaseOfferCreated,
@@ -720,6 +740,11 @@ public enum In
     /// Occurs whenever a Loan Purchase Offer is updated.
     /// </summary>
     LoanPurchaseOfferUpdated,
+
+    /// <summary>
+    /// Occurs whenever a Loan Statement is created.
+    /// </summary>
+    LoanStatementCreated,
 
     /// <summary>
     /// Occurs whenever a Lockbox is created.
@@ -1046,11 +1071,16 @@ sealed class InConverter : JsonConverter<In>
             "loan_application.created" => In.LoanApplicationCreated,
             "loan_application.updated" => In.LoanApplicationUpdated,
             "loan_distribution.created" => In.LoanDistributionCreated,
+            "loan_draw.created" => In.LoanDrawCreated,
+            "loan_hold.created" => In.LoanHoldCreated,
+            "loan_hold.updated" => In.LoanHoldUpdated,
             "loan_obligation.created" => In.LoanObligationCreated,
             "loan_offer.created" => In.LoanOfferCreated,
             "loan_offer.updated" => In.LoanOfferUpdated,
+            "loan_payment.created" => In.LoanPaymentCreated,
             "loan_purchase_offer.created" => In.LoanPurchaseOfferCreated,
             "loan_purchase_offer.updated" => In.LoanPurchaseOfferUpdated,
+            "loan_statement.created" => In.LoanStatementCreated,
             "lockbox.created" => In.LockboxCreated,
             "lockbox.updated" => In.LockboxUpdated,
             "lockbox_address.created" => In.LockboxAddressCreated,
@@ -1197,11 +1227,16 @@ sealed class InConverter : JsonConverter<In>
                 In.LoanApplicationCreated => "loan_application.created",
                 In.LoanApplicationUpdated => "loan_application.updated",
                 In.LoanDistributionCreated => "loan_distribution.created",
+                In.LoanDrawCreated => "loan_draw.created",
+                In.LoanHoldCreated => "loan_hold.created",
+                In.LoanHoldUpdated => "loan_hold.updated",
                 In.LoanObligationCreated => "loan_obligation.created",
                 In.LoanOfferCreated => "loan_offer.created",
                 In.LoanOfferUpdated => "loan_offer.updated",
+                In.LoanPaymentCreated => "loan_payment.created",
                 In.LoanPurchaseOfferCreated => "loan_purchase_offer.created",
                 In.LoanPurchaseOfferUpdated => "loan_purchase_offer.updated",
+                In.LoanStatementCreated => "loan_statement.created",
                 In.LockboxCreated => "lockbox.created",
                 In.LockboxUpdated => "lockbox.updated",
                 In.LockboxAddressCreated => "lockbox_address.created",
