@@ -112,6 +112,7 @@ public class PurposeTest : TestBase
     [InlineData(Purpose.EntitySupplementalDocument)]
     [InlineData(Purpose.UnusualActivityReportAttachment)]
     [InlineData(Purpose.ProofOfAuthorizationRequestSubmission)]
+    [InlineData(Purpose.CheckbookLeadingPages)]
     public void Validation_Works(Purpose rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -152,6 +153,7 @@ public class PurposeTest : TestBase
     [InlineData(Purpose.EntitySupplementalDocument)]
     [InlineData(Purpose.UnusualActivityReportAttachment)]
     [InlineData(Purpose.ProofOfAuthorizationRequestSubmission)]
+    [InlineData(Purpose.CheckbookLeadingPages)]
     public void SerializationRoundtrip_Works(Purpose rawValue)
     {
         // force implicit conversion because Theory can't do that for us

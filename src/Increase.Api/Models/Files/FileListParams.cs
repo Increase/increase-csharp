@@ -598,6 +598,12 @@ public enum In
     /// A Hold Harmless Letter.
     /// </summary>
     HoldHarmlessLetter,
+
+    /// <summary>
+    /// A document to be printed on pages at the front of a Checkbook. This must be
+    /// a PDF whose pages are all US letter size and all have the same orientation.
+    /// </summary>
+    CheckbookLeadingPages,
 }
 
 sealed class InConverter : JsonConverter<In>
@@ -643,6 +649,7 @@ sealed class InConverter : JsonConverter<In>
             "account_verification_letter" => In.AccountVerificationLetter,
             "funding_instructions" => In.FundingInstructions,
             "hold_harmless_letter" => In.HoldHarmlessLetter,
+            "checkbook_leading_pages" => In.CheckbookLeadingPages,
             _ => (In)(-1),
         };
     }
@@ -687,6 +694,7 @@ sealed class InConverter : JsonConverter<In>
                 In.AccountVerificationLetter => "account_verification_letter",
                 In.FundingInstructions => "funding_instructions",
                 In.HoldHarmlessLetter => "hold_harmless_letter",
+                In.CheckbookLeadingPages => "checkbook_leading_pages",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
