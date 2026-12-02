@@ -429,6 +429,12 @@ public enum FilePurpose
     /// A Hold Harmless Letter.
     /// </summary>
     HoldHarmlessLetter,
+
+    /// <summary>
+    /// A document to be printed on pages at the front of a Checkbook. This must be
+    /// a PDF whose pages are all US letter size and all have the same orientation.
+    /// </summary>
+    CheckbookLeadingPages,
 }
 
 sealed class FilePurposeConverter : JsonConverter<FilePurpose>
@@ -476,6 +482,7 @@ sealed class FilePurposeConverter : JsonConverter<FilePurpose>
             "account_verification_letter" => FilePurpose.AccountVerificationLetter,
             "funding_instructions" => FilePurpose.FundingInstructions,
             "hold_harmless_letter" => FilePurpose.HoldHarmlessLetter,
+            "checkbook_leading_pages" => FilePurpose.CheckbookLeadingPages,
             _ => (FilePurpose)(-1),
         };
     }
@@ -525,6 +532,7 @@ sealed class FilePurposeConverter : JsonConverter<FilePurpose>
                 FilePurpose.AccountVerificationLetter => "account_verification_letter",
                 FilePurpose.FundingInstructions => "funding_instructions",
                 FilePurpose.HoldHarmlessLetter => "hold_harmless_letter",
+                FilePurpose.CheckbookLeadingPages => "checkbook_leading_pages",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

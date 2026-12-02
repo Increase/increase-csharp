@@ -247,6 +247,7 @@ public class FilePurposeTest : TestBase
     [InlineData(Files::FilePurpose.AccountVerificationLetter)]
     [InlineData(Files::FilePurpose.FundingInstructions)]
     [InlineData(Files::FilePurpose.HoldHarmlessLetter)]
+    [InlineData(Files::FilePurpose.CheckbookLeadingPages)]
     public void Validation_Works(Files::FilePurpose rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -300,6 +301,7 @@ public class FilePurposeTest : TestBase
     [InlineData(Files::FilePurpose.AccountVerificationLetter)]
     [InlineData(Files::FilePurpose.FundingInstructions)]
     [InlineData(Files::FilePurpose.HoldHarmlessLetter)]
+    [InlineData(Files::FilePurpose.CheckbookLeadingPages)]
     public void SerializationRoundtrip_Works(Files::FilePurpose rawValue)
     {
         // force implicit conversion because Theory can't do that for us

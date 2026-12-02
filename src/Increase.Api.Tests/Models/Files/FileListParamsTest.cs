@@ -453,6 +453,7 @@ public class InTest : TestBase
     [InlineData(In.AccountVerificationLetter)]
     [InlineData(In.FundingInstructions)]
     [InlineData(In.HoldHarmlessLetter)]
+    [InlineData(In.CheckbookLeadingPages)]
     public void Validation_Works(In rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -506,6 +507,7 @@ public class InTest : TestBase
     [InlineData(In.AccountVerificationLetter)]
     [InlineData(In.FundingInstructions)]
     [InlineData(In.HoldHarmlessLetter)]
+    [InlineData(In.CheckbookLeadingPages)]
     public void SerializationRoundtrip_Works(In rawValue)
     {
         // force implicit conversion because Theory can't do that for us

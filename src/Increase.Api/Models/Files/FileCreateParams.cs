@@ -297,6 +297,12 @@ public enum Purpose
     /// A file containing additional evidence for a Proof of Authorization Request Submission.
     /// </summary>
     ProofOfAuthorizationRequestSubmission,
+
+    /// <summary>
+    /// A document to be printed on pages at the front of a Checkbook. This must be
+    /// a PDF whose pages are all US letter size and all have the same orientation.
+    /// </summary>
+    CheckbookLeadingPages,
 }
 
 sealed class PurposeConverter : JsonConverter<Purpose>
@@ -330,6 +336,7 @@ sealed class PurposeConverter : JsonConverter<Purpose>
             "unusual_activity_report_attachment" => Purpose.UnusualActivityReportAttachment,
             "proof_of_authorization_request_submission" =>
                 Purpose.ProofOfAuthorizationRequestSubmission,
+            "checkbook_leading_pages" => Purpose.CheckbookLeadingPages,
             _ => (Purpose)(-1),
         };
     }
@@ -362,6 +369,7 @@ sealed class PurposeConverter : JsonConverter<Purpose>
                 Purpose.UnusualActivityReportAttachment => "unusual_activity_report_attachment",
                 Purpose.ProofOfAuthorizationRequestSubmission =>
                     "proof_of_authorization_request_submission",
+                Purpose.CheckbookLeadingPages => "checkbook_leading_pages",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
