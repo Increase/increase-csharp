@@ -21,6 +21,7 @@ public class FednowTransferCreateParamsTest : TestBase
             CreditorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 PostalCode = "10045",
                 State = "NY",
                 Line1 = "33 Liberty Street",
@@ -28,8 +29,9 @@ public class FednowTransferCreateParamsTest : TestBase
             DebtorAddress = new()
             {
                 City = "x",
-                PostalCode = "21029-9469",
-                State = "xx",
+                Country = "x",
+                PostalCode = "postal_code",
+                State = "state",
                 Line1 = "x",
             },
             ExternalAccountID = "external_account_id",
@@ -46,6 +48,7 @@ public class FednowTransferCreateParamsTest : TestBase
         CreditorAddress expectedCreditorAddress = new()
         {
             City = "New York",
+            Country = "US",
             PostalCode = "10045",
             State = "NY",
             Line1 = "33 Liberty Street",
@@ -53,8 +56,9 @@ public class FednowTransferCreateParamsTest : TestBase
         DebtorAddress expectedDebtorAddress = new()
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
         string expectedExternalAccountID = "external_account_id";
@@ -168,6 +172,7 @@ public class FednowTransferCreateParamsTest : TestBase
             CreditorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 PostalCode = "10045",
                 State = "NY",
                 Line1 = "33 Liberty Street",
@@ -175,8 +180,9 @@ public class FednowTransferCreateParamsTest : TestBase
             DebtorAddress = new()
             {
                 City = "x",
-                PostalCode = "21029-9469",
-                State = "xx",
+                Country = "x",
+                PostalCode = "postal_code",
+                State = "state",
                 Line1 = "x",
             },
             ExternalAccountID = "external_account_id",
@@ -198,17 +204,20 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
         string expectedCity = "x";
-        string expectedPostalCode = "21029-9469";
-        string expectedState = "xx";
+        string expectedCountry = "x";
+        string expectedPostalCode = "postal_code";
+        string expectedState = "state";
         string expectedLine1 = "x";
 
         Assert.Equal(expectedCity, model.City);
+        Assert.Equal(expectedCountry, model.Country);
         Assert.Equal(expectedPostalCode, model.PostalCode);
         Assert.Equal(expectedState, model.State);
         Assert.Equal(expectedLine1, model.Line1);
@@ -220,8 +229,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
@@ -240,8 +250,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
@@ -253,11 +264,13 @@ public class CreditorAddressTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedCity = "x";
-        string expectedPostalCode = "21029-9469";
-        string expectedState = "xx";
+        string expectedCountry = "x";
+        string expectedPostalCode = "postal_code";
+        string expectedState = "state";
         string expectedLine1 = "x";
 
         Assert.Equal(expectedCity, deserialized.City);
+        Assert.Equal(expectedCountry, deserialized.Country);
         Assert.Equal(expectedPostalCode, deserialized.PostalCode);
         Assert.Equal(expectedState, deserialized.State);
         Assert.Equal(expectedLine1, deserialized.Line1);
@@ -269,8 +282,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
@@ -283,8 +297,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
         };
 
         Assert.Null(model.Line1);
@@ -297,8 +312,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
         };
 
         model.Validate();
@@ -310,8 +326,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
 
             // Null should be interpreted as omitted for these properties
             Line1 = null,
@@ -327,8 +344,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
 
             // Null should be interpreted as omitted for these properties
             Line1 = null,
@@ -343,8 +361,9 @@ public class CreditorAddressTest : TestBase
         var model = new CreditorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
@@ -362,17 +381,20 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
         string expectedCity = "x";
-        string expectedPostalCode = "21029-9469";
-        string expectedState = "xx";
+        string expectedCountry = "x";
+        string expectedPostalCode = "postal_code";
+        string expectedState = "state";
         string expectedLine1 = "x";
 
         Assert.Equal(expectedCity, model.City);
+        Assert.Equal(expectedCountry, model.Country);
         Assert.Equal(expectedPostalCode, model.PostalCode);
         Assert.Equal(expectedState, model.State);
         Assert.Equal(expectedLine1, model.Line1);
@@ -384,8 +406,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
@@ -404,8 +427,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
@@ -417,11 +441,13 @@ public class DebtorAddressTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedCity = "x";
-        string expectedPostalCode = "21029-9469";
-        string expectedState = "xx";
+        string expectedCountry = "x";
+        string expectedPostalCode = "postal_code";
+        string expectedState = "state";
         string expectedLine1 = "x";
 
         Assert.Equal(expectedCity, deserialized.City);
+        Assert.Equal(expectedCountry, deserialized.Country);
         Assert.Equal(expectedPostalCode, deserialized.PostalCode);
         Assert.Equal(expectedState, deserialized.State);
         Assert.Equal(expectedLine1, deserialized.Line1);
@@ -433,8 +459,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
@@ -447,8 +474,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
         };
 
         Assert.Null(model.Line1);
@@ -461,8 +489,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
         };
 
         model.Validate();
@@ -474,8 +503,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
 
             // Null should be interpreted as omitted for these properties
             Line1 = null,
@@ -491,8 +521,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
 
             // Null should be interpreted as omitted for these properties
             Line1 = null,
@@ -507,8 +538,9 @@ public class DebtorAddressTest : TestBase
         var model = new DebtorAddress
         {
             City = "x",
-            PostalCode = "21029-9469",
-            State = "xx",
+            Country = "x",
+            PostalCode = "postal_code",
+            State = "state",
             Line1 = "x",
         };
 
