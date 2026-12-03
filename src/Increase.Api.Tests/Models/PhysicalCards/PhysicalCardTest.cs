@@ -18,6 +18,7 @@ public class PhysicalCardTest : TestBase
             AccountID = "account_in71c4amph0vgo2qllky",
             CardID = "card_oubs0hwk5rn6knuecxg2",
             Cardholder = new() { FirstName = "Ian", LastName = "Crease" },
+            CompanyName = null,
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             ExpirationMonth = 11,
             ExpirationYear = 2028,
@@ -121,6 +122,7 @@ public class PhysicalCardTest : TestBase
         Assert.Equal(expectedAccountID, model.AccountID);
         Assert.Equal(expectedCardID, model.CardID);
         Assert.Equal(expectedCardholder, model.Cardholder);
+        Assert.Null(model.CompanyName);
         Assert.Equal(expectedCreatedAt, model.CreatedAt);
         Assert.Equal(expectedExpirationMonth, model.ExpirationMonth);
         Assert.Equal(expectedExpirationYear, model.ExpirationYear);
@@ -140,6 +142,7 @@ public class PhysicalCardTest : TestBase
             AccountID = "account_in71c4amph0vgo2qllky",
             CardID = "card_oubs0hwk5rn6knuecxg2",
             Cardholder = new() { FirstName = "Ian", LastName = "Crease" },
+            CompanyName = null,
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             ExpirationMonth = 11,
             ExpirationYear = 2028,
@@ -204,6 +207,7 @@ public class PhysicalCardTest : TestBase
             AccountID = "account_in71c4amph0vgo2qllky",
             CardID = "card_oubs0hwk5rn6knuecxg2",
             Cardholder = new() { FirstName = "Ian", LastName = "Crease" },
+            CompanyName = null,
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             ExpirationMonth = 11,
             ExpirationYear = 2028,
@@ -314,6 +318,7 @@ public class PhysicalCardTest : TestBase
         Assert.Equal(expectedAccountID, deserialized.AccountID);
         Assert.Equal(expectedCardID, deserialized.CardID);
         Assert.Equal(expectedCardholder, deserialized.Cardholder);
+        Assert.Null(deserialized.CompanyName);
         Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
         Assert.Equal(expectedExpirationMonth, deserialized.ExpirationMonth);
         Assert.Equal(expectedExpirationYear, deserialized.ExpirationYear);
@@ -333,6 +338,7 @@ public class PhysicalCardTest : TestBase
             AccountID = "account_in71c4amph0vgo2qllky",
             CardID = "card_oubs0hwk5rn6knuecxg2",
             Cardholder = new() { FirstName = "Ian", LastName = "Crease" },
+            CompanyName = null,
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             ExpirationMonth = 11,
             ExpirationYear = 2028,
@@ -391,6 +397,7 @@ public class PhysicalCardTest : TestBase
             AccountID = "account_in71c4amph0vgo2qllky",
             CardID = "card_oubs0hwk5rn6knuecxg2",
             Cardholder = new() { FirstName = "Ian", LastName = "Crease" },
+            CompanyName = null,
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             ExpirationMonth = 11,
             ExpirationYear = 2028,

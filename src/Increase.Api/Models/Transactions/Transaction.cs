@@ -520,8 +520,11 @@ public sealed record class Source : JsonModel
     /// A Card Financial object. This field will be present in the JSON response if
     /// and only if `category` is equal to `card_financial`. Card Financials are card
     /// transactions that have cleared and settled. Unlike a Card Settlement, which
-    /// clears a previous authorization, a Card Financial is authorized and cleared
-    /// in a single message.
+    /// clears a previous authorization, a Card Financial is usually authorized and
+    /// cleared in a single message. On single-message networks, an acquirer can instead
+    /// send an authorization followed by a non-declinable advice to complete it.
+    /// In that case, the Card Financial has an `actioner` of `network` and completes
+    /// the earlier Card Authorization on the same Card Payment.
     /// </summary>
     public CardFinancial? CardFinancial
     {
@@ -3707,7 +3710,11 @@ sealed class CardDisputeProvisionalCreditEventTypeConverter
 /// A Card Financial object. This field will be present in the JSON response if and
 /// only if `category` is equal to `card_financial`. Card Financials are card transactions
 /// that have cleared and settled. Unlike a Card Settlement, which clears a previous
-/// authorization, a Card Financial is authorized and cleared in a single message.
+/// authorization, a Card Financial is usually authorized and cleared in a single
+/// message. On single-message networks, an acquirer can instead send an authorization
+/// followed by a non-declinable advice to complete it. In that case, the Card Financial
+/// has an `actioner` of `network` and completes the earlier Card Authorization on
+/// the same Card Payment.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<CardFinancial, CardFinancialFromRaw>))]
 public sealed record class CardFinancial : JsonModel
@@ -3727,7 +3734,8 @@ public sealed record class CardFinancial : JsonModel
 
     /// <summary>
     /// Whether this financial was approved by Increase, the card network through
-    /// stand-in processing, or the user through a real-time decision.
+    /// a completion advice or through stand-in processing, or the user through a
+    /// real-time decision.
     /// </summary>
     public required ApiEnum<string, Actioner> Actioner
     {
@@ -4176,8 +4184,8 @@ class CardFinancialFromRaw : IFromRawJson<CardFinancial>
 }
 
 /// <summary>
-/// Whether this financial was approved by Increase, the card network through stand-in
-/// processing, or the user through a real-time decision.
+/// Whether this financial was approved by Increase, the card network through a completion
+/// advice or through stand-in processing, or the user through a real-time decision.
 /// </summary>
 [JsonConverter(typeof(ActionerConverter))]
 public enum Actioner
