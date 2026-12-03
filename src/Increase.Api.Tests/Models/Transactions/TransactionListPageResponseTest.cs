@@ -276,6 +276,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                     ServiceType = Transactions::ServiceType.FullService,
@@ -465,6 +469,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType =
                                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -1033,6 +1041,7 @@ public class TransactionListPageResponseTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                 ServiceType = Transactions::ServiceType.FullService,
@@ -1218,6 +1227,10 @@ public class TransactionListPageResponseTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                NonFuelProductCodes =
+                                [
+                                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -1795,6 +1808,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                     ServiceType = Transactions::ServiceType.FullService,
@@ -1984,6 +2001,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType =
                                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -2568,6 +2589,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                     ServiceType = Transactions::ServiceType.FullService,
@@ -2757,6 +2782,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType =
                                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -3332,6 +3361,7 @@ public class TransactionListPageResponseTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                 ServiceType = Transactions::ServiceType.FullService,
@@ -3517,6 +3547,10 @@ public class TransactionListPageResponseTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                NonFuelProductCodes =
+                                [
+                                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -4094,6 +4128,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                     ServiceType = Transactions::ServiceType.FullService,
@@ -4283,6 +4321,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType =
                                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -4861,6 +4903,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                     ServiceType = Transactions::ServiceType.FullService,
@@ -5050,6 +5096,10 @@ public class TransactionListPageResponseTest : TestBase
                                     NetFuelPriceCurrency = "net_fuel_price_currency",
                                     NetNonFuelPriceAmount = 0,
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                     PurchaseType =
                                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
