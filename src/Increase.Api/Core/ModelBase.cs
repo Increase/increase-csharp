@@ -15,6 +15,7 @@ using AchTransfers = Increase.Api.Models.AchTransfers;
 using BeneficialOwners = Increase.Api.Models.BeneficialOwners;
 using CardAuthorizations = Increase.Api.Models.Simulations.CardAuthorizations;
 using CardDisputes = Increase.Api.Models.CardDisputes;
+using CardFinancials = Increase.Api.Models.Simulations.CardFinancials;
 using CardPayments = Increase.Api.Models.CardPayments;
 using CardPurchaseSupplements = Increase.Api.Models.CardPurchaseSupplements;
 using CardPushTransfers = Increase.Api.Models.CardPushTransfers;
@@ -303,6 +304,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardPayments::NoShowIndicator>(),
             new ApiEnumConverter<string, CardPayments::FuelType>(),
             new ApiEnumConverter<string, CardPayments::FuelUnitOfMeasure>(),
+            new ApiEnumConverter<string, CardPayments::NonFuelProductCode>(),
             new ApiEnumConverter<string, CardPayments::PurchaseType>(),
             new ApiEnumConverter<string, CardPayments::ServiceType>(),
             new ApiEnumConverter<string, CardPayments::LodgingExtraCharges>(),
@@ -342,6 +344,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 CardPayments::CardSettlementPurchaseDetailsFleetFuelUnitOfMeasure
+            >(),
+            new ApiEnumConverter<
+                string,
+                CardPayments::CardSettlementPurchaseDetailsFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -1007,6 +1013,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Transactions::NoShowIndicator>(),
             new ApiEnumConverter<string, Transactions::FuelType>(),
             new ApiEnumConverter<string, Transactions::FuelUnitOfMeasure>(),
+            new ApiEnumConverter<string, Transactions::NonFuelProductCode>(),
             new ApiEnumConverter<string, Transactions::PurchaseType>(),
             new ApiEnumConverter<string, Transactions::ServiceType>(),
             new ApiEnumConverter<string, Transactions::LodgingExtraCharges>(),
@@ -1041,6 +1048,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 Transactions::CardSettlementPurchaseDetailsFleetFuelUnitOfMeasure
+            >(),
+            new ApiEnumConverter<
+                string,
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -1677,6 +1688,12 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardAuthorizations::Category>(),
             new ApiEnumConverter<string, DeclineReason>(),
             new ApiEnumConverter<string, StandInProcessingReason>(),
+            new ApiEnumConverter<string, CardFinancials::DeclineReason>(),
+            new ApiEnumConverter<string, CardFinancials::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, CardFinancials::PointOfServiceEntryMode>(),
+            new ApiEnumConverter<string, CardFinancials::StandInProcessingReason>(),
+            new ApiEnumConverter<string, CardFinancials::TerminalEntryCapability>(),
+            new ApiEnumConverter<string, CardFinancials::Category>(),
             new ApiEnumConverter<string, Category>(),
             new ApiEnumConverter<string, DeviceChannel>(),
             new ApiEnumConverter<string, Network>(),
