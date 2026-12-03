@@ -15,6 +15,7 @@ using AchTransfers = Increase.Api.Models.AchTransfers;
 using BeneficialOwners = Increase.Api.Models.BeneficialOwners;
 using CardAuthorizations = Increase.Api.Models.Simulations.CardAuthorizations;
 using CardDisputes = Increase.Api.Models.CardDisputes;
+using CardFinancials = Increase.Api.Models.Simulations.CardFinancials;
 using CardPayments = Increase.Api.Models.CardPayments;
 using CardPurchaseSupplements = Increase.Api.Models.CardPurchaseSupplements;
 using CardPushTransfers = Increase.Api.Models.CardPushTransfers;
@@ -1677,6 +1678,12 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardAuthorizations::Category>(),
             new ApiEnumConverter<string, DeclineReason>(),
             new ApiEnumConverter<string, StandInProcessingReason>(),
+            new ApiEnumConverter<string, CardFinancials::DeclineReason>(),
+            new ApiEnumConverter<string, CardFinancials::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, CardFinancials::PointOfServiceEntryMode>(),
+            new ApiEnumConverter<string, CardFinancials::StandInProcessingReason>(),
+            new ApiEnumConverter<string, CardFinancials::TerminalEntryCapability>(),
+            new ApiEnumConverter<string, CardFinancials::Category>(),
             new ApiEnumConverter<string, Category>(),
             new ApiEnumConverter<string, DeviceChannel>(),
             new ApiEnumConverter<string, Network>(),

@@ -68,6 +68,27 @@ public record class PhysicalCardCreateParams : ParamsBase
     }
 
     /// <summary>
+    /// The company name to print on the back of the physical card.
+    /// </summary>
+    public string? CompanyName
+    {
+        get
+        {
+            this._rawBodyData.Freeze();
+            return this._rawBodyData.GetNullableClass<string>("company_name");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawBodyData.Set("company_name", value);
+        }
+    }
+
+    /// <summary>
     /// The physical card profile to use for this physical card. The latest default
     /// physical card profile will be used if not provided.
     /// </summary>
