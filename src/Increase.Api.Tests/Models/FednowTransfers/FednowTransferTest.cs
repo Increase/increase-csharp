@@ -30,6 +30,7 @@ public class FednowTransferTest : TestBase
             CreditorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -39,6 +40,7 @@ public class FednowTransferTest : TestBase
             DebtorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -96,6 +98,7 @@ public class FednowTransferTest : TestBase
         FednowTransfers::FednowTransferCreditorAddress expectedCreditorAddress = new()
         {
             City = "New York",
+            Country = "US",
             Line1 = "33 Liberty Street",
             PostalCode = "10045",
             State = "NY",
@@ -105,6 +108,7 @@ public class FednowTransferTest : TestBase
         FednowTransfers::FednowTransferDebtorAddress expectedDebtorAddress = new()
         {
             City = "New York",
+            Country = "US",
             Line1 = "33 Liberty Street",
             PostalCode = "10045",
             State = "NY",
@@ -201,6 +205,7 @@ public class FednowTransferTest : TestBase
             CreditorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -210,6 +215,7 @@ public class FednowTransferTest : TestBase
             DebtorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -279,6 +285,7 @@ public class FednowTransferTest : TestBase
             CreditorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -288,6 +295,7 @@ public class FednowTransferTest : TestBase
             DebtorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -352,6 +360,7 @@ public class FednowTransferTest : TestBase
         FednowTransfers::FednowTransferCreditorAddress expectedCreditorAddress = new()
         {
             City = "New York",
+            Country = "US",
             Line1 = "33 Liberty Street",
             PostalCode = "10045",
             State = "NY",
@@ -361,6 +370,7 @@ public class FednowTransferTest : TestBase
         FednowTransfers::FednowTransferDebtorAddress expectedDebtorAddress = new()
         {
             City = "New York",
+            Country = "US",
             Line1 = "33 Liberty Street",
             PostalCode = "10045",
             State = "NY",
@@ -457,6 +467,7 @@ public class FednowTransferTest : TestBase
             CreditorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -466,6 +477,7 @@ public class FednowTransferTest : TestBase
             DebtorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -529,6 +541,7 @@ public class FednowTransferTest : TestBase
             CreditorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -538,6 +551,7 @@ public class FednowTransferTest : TestBase
             DebtorAddress = new()
             {
                 City = "New York",
+                Country = "US",
                 Line1 = "33 Liberty Street",
                 PostalCode = "10045",
                 State = "NY",
@@ -1076,17 +1090,20 @@ public class FednowTransferCreditorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferCreditorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
         };
 
         string expectedCity = "city";
+        string expectedCountry = "country";
         string expectedLine1 = "line1";
         string expectedPostalCode = "postal_code";
         string expectedState = "state";
 
         Assert.Equal(expectedCity, model.City);
+        Assert.Equal(expectedCountry, model.Country);
         Assert.Equal(expectedLine1, model.Line1);
         Assert.Equal(expectedPostalCode, model.PostalCode);
         Assert.Equal(expectedState, model.State);
@@ -1098,6 +1115,7 @@ public class FednowTransferCreditorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferCreditorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
@@ -1119,6 +1137,7 @@ public class FednowTransferCreditorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferCreditorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
@@ -1133,11 +1152,13 @@ public class FednowTransferCreditorAddressTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedCity = "city";
+        string expectedCountry = "country";
         string expectedLine1 = "line1";
         string expectedPostalCode = "postal_code";
         string expectedState = "state";
 
         Assert.Equal(expectedCity, deserialized.City);
+        Assert.Equal(expectedCountry, deserialized.Country);
         Assert.Equal(expectedLine1, deserialized.Line1);
         Assert.Equal(expectedPostalCode, deserialized.PostalCode);
         Assert.Equal(expectedState, deserialized.State);
@@ -1149,6 +1170,7 @@ public class FednowTransferCreditorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferCreditorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
@@ -1163,6 +1185,7 @@ public class FednowTransferCreditorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferCreditorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
@@ -1238,17 +1261,20 @@ public class FednowTransferDebtorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferDebtorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
         };
 
         string expectedCity = "city";
+        string expectedCountry = "country";
         string expectedLine1 = "line1";
         string expectedPostalCode = "postal_code";
         string expectedState = "state";
 
         Assert.Equal(expectedCity, model.City);
+        Assert.Equal(expectedCountry, model.Country);
         Assert.Equal(expectedLine1, model.Line1);
         Assert.Equal(expectedPostalCode, model.PostalCode);
         Assert.Equal(expectedState, model.State);
@@ -1260,6 +1286,7 @@ public class FednowTransferDebtorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferDebtorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
@@ -1280,6 +1307,7 @@ public class FednowTransferDebtorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferDebtorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
@@ -1293,11 +1321,13 @@ public class FednowTransferDebtorAddressTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedCity = "city";
+        string expectedCountry = "country";
         string expectedLine1 = "line1";
         string expectedPostalCode = "postal_code";
         string expectedState = "state";
 
         Assert.Equal(expectedCity, deserialized.City);
+        Assert.Equal(expectedCountry, deserialized.Country);
         Assert.Equal(expectedLine1, deserialized.Line1);
         Assert.Equal(expectedPostalCode, deserialized.PostalCode);
         Assert.Equal(expectedState, deserialized.State);
@@ -1309,6 +1339,7 @@ public class FednowTransferDebtorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferDebtorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",
@@ -1323,6 +1354,7 @@ public class FednowTransferDebtorAddressTest : TestBase
         var model = new FednowTransfers::FednowTransferDebtorAddress
         {
             City = "city",
+            Country = "country",
             Line1 = "line1",
             PostalCode = "postal_code",
             State = "state",

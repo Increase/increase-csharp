@@ -347,7 +347,23 @@ public sealed record class CreditorAddress : JsonModel
     }
 
     /// <summary>
-    /// The postal code component of the address.
+    /// The ISO 3166, Alpha-2 country code.
+    ///
+    /// <para>Defaults to `US`.</para>
+    /// </summary>
+    public required string Country
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("country");
+        }
+        init { this._rawData.Set("country", value); }
+    }
+
+    /// <summary>
+    /// The postal code of the address. For an address in the US, the 5 or 9-digit
+    /// ZIP code.
     /// </summary>
     public required string PostalCode
     {
@@ -360,7 +376,8 @@ public sealed record class CreditorAddress : JsonModel
     }
 
     /// <summary>
-    /// The US state component of the address.
+    /// The state, province, or other subdivision of the address. For an address
+    /// in the US, the two-letter state code.
     /// </summary>
     public required string State
     {
@@ -397,6 +414,7 @@ public sealed record class CreditorAddress : JsonModel
     public override void Validate()
     {
         _ = this.City;
+        _ = this.Country;
         _ = this.PostalCode;
         _ = this.State;
         _ = this.Line1;
@@ -457,7 +475,23 @@ public sealed record class DebtorAddress : JsonModel
     }
 
     /// <summary>
-    /// The postal code component of the address.
+    /// The ISO 3166, Alpha-2 country code.
+    ///
+    /// <para>Defaults to `US`.</para>
+    /// </summary>
+    public required string Country
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("country");
+        }
+        init { this._rawData.Set("country", value); }
+    }
+
+    /// <summary>
+    /// The postal code of the address. For an address in the US, the 5 or 9-digit
+    /// ZIP code.
     /// </summary>
     public required string PostalCode
     {
@@ -470,7 +504,8 @@ public sealed record class DebtorAddress : JsonModel
     }
 
     /// <summary>
-    /// The US state component of the address.
+    /// The state, province, or other subdivision of the address. For an address
+    /// in the US, the two-letter state code.
     /// </summary>
     public required string State
     {
@@ -507,6 +542,7 @@ public sealed record class DebtorAddress : JsonModel
     public override void Validate()
     {
         _ = this.City;
+        _ = this.Country;
         _ = this.PostalCode;
         _ = this.State;
         _ = this.Line1;
