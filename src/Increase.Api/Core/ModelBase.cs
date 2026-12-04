@@ -15,6 +15,7 @@ using AchTransfers = Increase.Api.Models.AchTransfers;
 using BeneficialOwners = Increase.Api.Models.BeneficialOwners;
 using CardAuthorizations = Increase.Api.Models.Simulations.CardAuthorizations;
 using CardDisputes = Increase.Api.Models.CardDisputes;
+using CardFinancials = Increase.Api.Models.Simulations.CardFinancials;
 using CardPayments = Increase.Api.Models.CardPayments;
 using CardPurchaseSupplements = Increase.Api.Models.CardPurchaseSupplements;
 using CardPushTransfers = Increase.Api.Models.CardPushTransfers;
@@ -62,6 +63,7 @@ using RealTimePaymentsRequestsForPayment = Increase.Api.Models.RealTimePaymentsR
 using RealTimePaymentsTransfers = Increase.Api.Models.RealTimePaymentsTransfers;
 using RoutingNumbers = Increase.Api.Models.RoutingNumbers;
 using SimulationsCardTokens = Increase.Api.Models.Simulations.CardTokens;
+using SimulationsCardValidations = Increase.Api.Models.Simulations.CardValidations;
 using SimulationsCheckDeposits = Increase.Api.Models.Simulations.CheckDeposits;
 using SimulationsDigitalWalletTokenRequests = Increase.Api.Models.Simulations.DigitalWalletTokenRequests;
 using SimulationsExports = Increase.Api.Models.Simulations.Exports;
@@ -303,6 +305,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardPayments::NoShowIndicator>(),
             new ApiEnumConverter<string, CardPayments::FuelType>(),
             new ApiEnumConverter<string, CardPayments::FuelUnitOfMeasure>(),
+            new ApiEnumConverter<string, CardPayments::NonFuelProductCode>(),
             new ApiEnumConverter<string, CardPayments::PurchaseType>(),
             new ApiEnumConverter<string, CardPayments::ServiceType>(),
             new ApiEnumConverter<string, CardPayments::LodgingExtraCharges>(),
@@ -342,6 +345,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 CardPayments::CardSettlementPurchaseDetailsFleetFuelUnitOfMeasure
+            >(),
+            new ApiEnumConverter<
+                string,
+                CardPayments::CardSettlementPurchaseDetailsFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -1007,6 +1014,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Transactions::NoShowIndicator>(),
             new ApiEnumConverter<string, Transactions::FuelType>(),
             new ApiEnumConverter<string, Transactions::FuelUnitOfMeasure>(),
+            new ApiEnumConverter<string, Transactions::NonFuelProductCode>(),
             new ApiEnumConverter<string, Transactions::PurchaseType>(),
             new ApiEnumConverter<string, Transactions::ServiceType>(),
             new ApiEnumConverter<string, Transactions::LodgingExtraCharges>(),
@@ -1041,6 +1049,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 Transactions::CardSettlementPurchaseDetailsFleetFuelUnitOfMeasure
+            >(),
+            new ApiEnumConverter<
+                string,
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -1359,6 +1371,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CheckDeposits::CheckDepositType>(),
             new ApiEnumConverter<string, LockboxAddresses::LockboxAddressStatus>(),
             new ApiEnumConverter<string, LockboxAddresses::Type>(),
+            new ApiEnumConverter<string, LockboxAddresses::State>(),
             new ApiEnumConverter<string, LockboxAddresses::Status>(),
             new ApiEnumConverter<string, LockboxRecipients::LockboxRecipientStatus>(),
             new ApiEnumConverter<string, LockboxRecipients::Type>(),
@@ -1677,6 +1690,14 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardAuthorizations::Category>(),
             new ApiEnumConverter<string, DeclineReason>(),
             new ApiEnumConverter<string, StandInProcessingReason>(),
+            new ApiEnumConverter<string, SimulationsCardValidations::DeclineReason>(),
+            new ApiEnumConverter<string, SimulationsCardValidations::StandInProcessingReason>(),
+            new ApiEnumConverter<string, CardFinancials::DeclineReason>(),
+            new ApiEnumConverter<string, CardFinancials::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, CardFinancials::PointOfServiceEntryMode>(),
+            new ApiEnumConverter<string, CardFinancials::StandInProcessingReason>(),
+            new ApiEnumConverter<string, CardFinancials::TerminalEntryCapability>(),
+            new ApiEnumConverter<string, CardFinancials::Category>(),
             new ApiEnumConverter<string, Category>(),
             new ApiEnumConverter<string, DeviceChannel>(),
             new ApiEnumConverter<string, Network>(),
