@@ -32,6 +32,7 @@ public sealed class SimulationService : ISimulationService
         _accountRevenuePayments = new(() => new Simulations::AccountRevenuePaymentService(client));
         _cardAuthorizations = new(() => new Simulations::CardAuthorizationService(client));
         _cardBalanceInquiries = new(() => new Simulations::CardBalanceInquiryService(client));
+        _cardFinancials = new(() => new Simulations::CardFinancialService(client));
         _cardAuthorizationExpirations = new(() =>
             new Simulations::CardAuthorizationExpirationService(client)
         );
@@ -103,6 +104,12 @@ public sealed class SimulationService : ISimulationService
     public Simulations::ICardBalanceInquiryService CardBalanceInquiries
     {
         get { return _cardBalanceInquiries.Value; }
+    }
+
+    readonly Lazy<Simulations::ICardFinancialService> _cardFinancials;
+    public Simulations::ICardFinancialService CardFinancials
+    {
+        get { return _cardFinancials.Value; }
     }
 
     readonly Lazy<Simulations::ICardAuthorizationExpirationService> _cardAuthorizationExpirations;
@@ -333,6 +340,7 @@ public sealed class SimulationServiceWithRawResponse : ISimulationServiceWithRaw
         _cardBalanceInquiries = new(() =>
             new Simulations::CardBalanceInquiryServiceWithRawResponse(client)
         );
+        _cardFinancials = new(() => new Simulations::CardFinancialServiceWithRawResponse(client));
         _cardAuthorizationExpirations = new(() =>
             new Simulations::CardAuthorizationExpirationServiceWithRawResponse(client)
         );
@@ -424,6 +432,12 @@ public sealed class SimulationServiceWithRawResponse : ISimulationServiceWithRaw
     public Simulations::ICardBalanceInquiryServiceWithRawResponse CardBalanceInquiries
     {
         get { return _cardBalanceInquiries.Value; }
+    }
+
+    readonly Lazy<Simulations::ICardFinancialServiceWithRawResponse> _cardFinancials;
+    public Simulations::ICardFinancialServiceWithRawResponse CardFinancials
+    {
+        get { return _cardFinancials.Value; }
     }
 
     readonly Lazy<Simulations::ICardAuthorizationExpirationServiceWithRawResponse> _cardAuthorizationExpirations;
