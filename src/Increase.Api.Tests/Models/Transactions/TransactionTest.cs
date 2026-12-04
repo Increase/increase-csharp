@@ -270,6 +270,7 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                             PurchaseType = Transactions::PurchaseType.FuelPurchase,
                             ServiceType = Transactions::ServiceType.FullService,
@@ -453,6 +454,10 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes =
+                            [
+                                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -1007,6 +1012,7 @@ public class TransactionTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                         PurchaseType = Transactions::PurchaseType.FuelPurchase,
                         ServiceType = Transactions::ServiceType.FullService,
@@ -1186,6 +1192,10 @@ public class TransactionTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes =
+                        [
+                            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType =
                             Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -1750,6 +1760,7 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                             PurchaseType = Transactions::PurchaseType.FuelPurchase,
                             ServiceType = Transactions::ServiceType.FullService,
@@ -1933,6 +1944,10 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes =
+                            [
+                                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -2500,6 +2515,7 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                             PurchaseType = Transactions::PurchaseType.FuelPurchase,
                             ServiceType = Transactions::ServiceType.FullService,
@@ -2683,6 +2699,10 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes =
+                            [
+                                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -3244,6 +3264,7 @@ public class TransactionTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                         PurchaseType = Transactions::PurchaseType.FuelPurchase,
                         ServiceType = Transactions::ServiceType.FullService,
@@ -3423,6 +3444,10 @@ public class TransactionTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes =
+                        [
+                            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType =
                             Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -3987,6 +4012,7 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                             PurchaseType = Transactions::PurchaseType.FuelPurchase,
                             ServiceType = Transactions::ServiceType.FullService,
@@ -4170,6 +4196,10 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes =
+                            [
+                                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -4731,6 +4761,7 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                             PurchaseType = Transactions::PurchaseType.FuelPurchase,
                             ServiceType = Transactions::ServiceType.FullService,
@@ -4914,6 +4945,10 @@ public class TransactionTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                            NonFuelProductCodes =
+                            [
+                                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -5586,6 +5621,7 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                         PurchaseType = Transactions::PurchaseType.FuelPurchase,
                         ServiceType = Transactions::ServiceType.FullService,
@@ -5765,6 +5801,10 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes =
+                        [
+                            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType =
                             Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -6299,6 +6339,7 @@ public class SourceTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                     ServiceType = Transactions::ServiceType.FullService,
@@ -6477,6 +6518,10 @@ public class SourceTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes =
+                    [
+                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType =
                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -7104,6 +7149,7 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                         PurchaseType = Transactions::PurchaseType.FuelPurchase,
                         ServiceType = Transactions::ServiceType.FullService,
@@ -7283,6 +7329,10 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes =
+                        [
+                            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType =
                             Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -7832,6 +7882,7 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                         PurchaseType = Transactions::PurchaseType.FuelPurchase,
                         ServiceType = Transactions::ServiceType.FullService,
@@ -8011,6 +8062,10 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes =
+                        [
+                            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType =
                             Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -8552,6 +8607,7 @@ public class SourceTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                     ServiceType = Transactions::ServiceType.FullService,
@@ -8730,6 +8786,10 @@ public class SourceTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes =
+                    [
+                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType =
                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -9366,6 +9426,7 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                         PurchaseType = Transactions::PurchaseType.FuelPurchase,
                         ServiceType = Transactions::ServiceType.FullService,
@@ -9545,6 +9606,10 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes =
+                        [
+                            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType =
                             Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -10390,6 +10455,7 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                         PurchaseType = Transactions::PurchaseType.FuelPurchase,
                         ServiceType = Transactions::ServiceType.FullService,
@@ -10569,6 +10635,10 @@ public class SourceTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                        NonFuelProductCodes =
+                        [
+                            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType =
                             Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -15486,6 +15556,7 @@ public class FeeTypeTest : TestBase
     [InlineData(Transactions::FeeType.VisaCorporateAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaConsumerDebitAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaBusinessDebitAcceptanceFee)]
+    [InlineData(Transactions::FeeType.VisaBusinessCreditAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaPurchasingAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaPurchaseDomestic)]
     [InlineData(Transactions::FeeType.VisaPurchaseInternational)]
@@ -15540,6 +15611,7 @@ public class FeeTypeTest : TestBase
     [InlineData(Transactions::FeeType.VisaCorporateAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaConsumerDebitAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaBusinessDebitAcceptanceFee)]
+    [InlineData(Transactions::FeeType.VisaBusinessCreditAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaPurchasingAcceptanceFee)]
     [InlineData(Transactions::FeeType.VisaPurchaseDomestic)]
     [InlineData(Transactions::FeeType.VisaPurchaseInternational)]
@@ -16402,6 +16474,7 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                     ServiceType = Transactions::ServiceType.FullService,
@@ -16568,6 +16641,7 @@ public class CardRefundTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                 ServiceType = Transactions::ServiceType.FullService,
@@ -16759,6 +16833,7 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                     ServiceType = Transactions::ServiceType.FullService,
@@ -16933,6 +17008,7 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                     ServiceType = Transactions::ServiceType.FullService,
@@ -17106,6 +17182,7 @@ public class CardRefundTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                 ServiceType = Transactions::ServiceType.FullService,
@@ -17297,6 +17374,7 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                     ServiceType = Transactions::ServiceType.FullService,
@@ -17465,6 +17543,7 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
                     ServiceType = Transactions::ServiceType.FullService,
@@ -18256,6 +18335,7 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                 ServiceType = Transactions::ServiceType.FullService,
@@ -18364,6 +18444,7 @@ public class PurchaseDetailsTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = Transactions::PurchaseType.FuelPurchase,
             ServiceType = Transactions::ServiceType.FullService,
@@ -18488,6 +18569,7 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                 ServiceType = Transactions::ServiceType.FullService,
@@ -18610,6 +18692,7 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                 ServiceType = Transactions::ServiceType.FullService,
@@ -18725,6 +18808,7 @@ public class PurchaseDetailsTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = Transactions::PurchaseType.FuelPurchase,
             ServiceType = Transactions::ServiceType.FullService,
@@ -18849,6 +18933,7 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                 ServiceType = Transactions::ServiceType.FullService,
@@ -18965,6 +19050,7 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                 ServiceType = Transactions::ServiceType.FullService,
@@ -19405,6 +19491,7 @@ public class FleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = Transactions::PurchaseType.FuelPurchase,
             ServiceType = Transactions::ServiceType.FullService,
@@ -19426,6 +19513,10 @@ public class FleetTest : TestBase
         string expectedNetFuelPriceCurrency = "net_fuel_price_currency";
         long expectedNetNonFuelPriceAmount = 0;
         string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
+        List<ApiEnum<string, Transactions::NonFuelProductCode>> expectedNonFuelProductCodes =
+        [
+            Transactions::NonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
         ApiEnum<string, Transactions::PurchaseType> expectedPurchaseType =
             Transactions::PurchaseType.FuelPurchase;
@@ -19447,6 +19538,12 @@ public class FleetTest : TestBase
         Assert.Equal(expectedNetFuelPriceCurrency, model.NetFuelPriceCurrency);
         Assert.Equal(expectedNetNonFuelPriceAmount, model.NetNonFuelPriceAmount);
         Assert.Equal(expectedNetNonFuelPriceCurrency, model.NetNonFuelPriceCurrency);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
         Assert.Equal(expectedPurchaseType, model.PurchaseType);
         Assert.Equal(expectedServiceType, model.ServiceType);
@@ -19472,6 +19569,7 @@ public class FleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = Transactions::PurchaseType.FuelPurchase,
             ServiceType = Transactions::ServiceType.FullService,
@@ -19506,6 +19604,7 @@ public class FleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = Transactions::PurchaseType.FuelPurchase,
             ServiceType = Transactions::ServiceType.FullService,
@@ -19534,6 +19633,10 @@ public class FleetTest : TestBase
         string expectedNetFuelPriceCurrency = "net_fuel_price_currency";
         long expectedNetNonFuelPriceAmount = 0;
         string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
+        List<ApiEnum<string, Transactions::NonFuelProductCode>> expectedNonFuelProductCodes =
+        [
+            Transactions::NonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
         ApiEnum<string, Transactions::PurchaseType> expectedPurchaseType =
             Transactions::PurchaseType.FuelPurchase;
@@ -19555,6 +19658,12 @@ public class FleetTest : TestBase
         Assert.Equal(expectedNetFuelPriceCurrency, deserialized.NetFuelPriceCurrency);
         Assert.Equal(expectedNetNonFuelPriceAmount, deserialized.NetNonFuelPriceAmount);
         Assert.Equal(expectedNetNonFuelPriceCurrency, deserialized.NetNonFuelPriceCurrency);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
         Assert.Equal(expectedPurchaseType, deserialized.PurchaseType);
         Assert.Equal(expectedServiceType, deserialized.ServiceType);
@@ -19580,6 +19689,7 @@ public class FleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = Transactions::PurchaseType.FuelPurchase,
             ServiceType = Transactions::ServiceType.FullService,
@@ -19608,6 +19718,7 @@ public class FleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = Transactions::PurchaseType.FuelPurchase,
             ServiceType = Transactions::ServiceType.FullService,
@@ -19984,6 +20095,504 @@ public class FuelUnitOfMeasureTest : TestBase
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
             ApiEnum<string, Transactions::FuelUnitOfMeasure>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class NonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(Transactions::NonFuelProductCode.MotorOil)]
+    [InlineData(Transactions::NonFuelProductCode.OilChange)]
+    [InlineData(Transactions::NonFuelProductCode.EngineService)]
+    [InlineData(Transactions::NonFuelProductCode.TransmissionService)]
+    [InlineData(Transactions::NonFuelProductCode.BrakeService)]
+    [InlineData(Transactions::NonFuelProductCode.Repairs)]
+    [InlineData(Transactions::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(Transactions::NonFuelProductCode.Tires)]
+    [InlineData(Transactions::NonFuelProductCode.Batteries)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleGlass)]
+    [InlineData(Transactions::NonFuelProductCode.CarWash)]
+    [InlineData(Transactions::NonFuelProductCode.DeIcing)]
+    [InlineData(Transactions::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(Transactions::NonFuelProductCode.HangarFee)]
+    [InlineData(Transactions::NonFuelProductCode.LandingFee)]
+    [InlineData(Transactions::NonFuelProductCode.RampFees)]
+    [InlineData(Transactions::NonFuelProductCode.CallOutFee)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftRental)]
+    [InlineData(Transactions::NonFuelProductCode.InstructionFee)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(Transactions::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(Transactions::NonFuelProductCode.WeatherFees)]
+    [InlineData(Transactions::NonFuelProductCode.CharterFee)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(Transactions::NonFuelProductCode.CommunicationFee)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(Transactions::NonFuelProductCode.CargoHandling)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(Transactions::NonFuelProductCode.Avionics)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(Transactions::NonFuelProductCode.Catering)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(Transactions::NonFuelProductCode.Soda)]
+    [InlineData(Transactions::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralDairy)]
+    [InlineData(Transactions::NonFuelProductCode.Miscellaneous)]
+    [InlineData(Transactions::NonFuelProductCode.SalesTax)]
+    [InlineData(Transactions::NonFuelProductCode.Storage)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftLabor)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftService)]
+    [InlineData(Transactions::NonFuelProductCode.Transportation)]
+    [InlineData(Transactions::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(Transactions::NonFuelProductCode.PilotSupplies)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftParts)]
+    [InlineData(Transactions::NonFuelProductCode.Oxygen)]
+    [InlineData(Transactions::NonFuelProductCode.DeFuel)]
+    [InlineData(Transactions::NonFuelProductCode.ReService)]
+    [InlineData(Transactions::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(Transactions::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(Transactions::NonFuelProductCode.AirportFees)]
+    [InlineData(Transactions::NonFuelProductCode.OvertimeFees)]
+    [InlineData(Transactions::NonFuelProductCode.ItBladder)]
+    [InlineData(Transactions::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(Transactions::NonFuelProductCode.SecureFees)]
+    [InlineData(Transactions::NonFuelProductCode.FlowFee)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(Transactions::NonFuelProductCode.OilFilter)]
+    [InlineData(Transactions::NonFuelProductCode.WorkOrder)]
+    [InlineData(Transactions::NonFuelProductCode.AntiFreeze)]
+    [InlineData(Transactions::NonFuelProductCode.WasherFluid)]
+    [InlineData(Transactions::NonFuelProductCode.BrakeFluid)]
+    [InlineData(Transactions::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(Transactions::NonFuelProductCode.TireRotation)]
+    [InlineData(Transactions::NonFuelProductCode.Lube)]
+    [InlineData(Transactions::NonFuelProductCode.Inspection)]
+    [InlineData(Transactions::NonFuelProductCode.Labor)]
+    [InlineData(Transactions::NonFuelProductCode.Towing)]
+    [InlineData(Transactions::NonFuelProductCode.RoadService)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleParts)]
+    [InlineData(Transactions::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(Transactions::NonFuelProductCode.AirConditioningService)]
+    [InlineData(Transactions::NonFuelProductCode.ExhaustService)]
+    [InlineData(Transactions::NonFuelProductCode.BodyWork)]
+    [InlineData(Transactions::NonFuelProductCode.SyntheticOil)]
+    [InlineData(Transactions::NonFuelProductCode.Lamps)]
+    [InlineData(Transactions::NonFuelProductCode.Wipers)]
+    [InlineData(Transactions::NonFuelProductCode.Hoses)]
+    [InlineData(Transactions::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(Transactions::NonFuelProductCode.ServicePackage)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleParking)]
+    [InlineData(Transactions::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(Transactions::NonFuelProductCode.OtherLubricants)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleRental)]
+    [InlineData(Transactions::NonFuelProductCode.AirFilter)]
+    [InlineData(Transactions::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(Transactions::NonFuelProductCode.FuelSystem)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(Transactions::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(Transactions::NonFuelProductCode.SaltySnacks)]
+    [InlineData(Transactions::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(Transactions::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralCandy)]
+    [InlineData(Transactions::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(Transactions::NonFuelProductCode.OtherDairy)]
+    [InlineData(Transactions::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(Transactions::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(Transactions::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(Transactions::NonFuelProductCode.BreadPackaged)]
+    [InlineData(Transactions::NonFuelProductCode.FrozenFoods)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(Transactions::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(Transactions::NonFuelProductCode.Wine)]
+    [InlineData(Transactions::NonFuelProductCode.Liquor)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralDeli)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(Transactions::NonFuelProductCode.PreparedFoods)]
+    [InlineData(Transactions::NonFuelProductCode.DeliItems)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralLottery)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryInstant)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryOnline)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryOther)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(Transactions::NonFuelProductCode.HomeDelivery)]
+    [InlineData(Transactions::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(Transactions::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(Transactions::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPublications)]
+    [InlineData(Transactions::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(Transactions::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(Transactions::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(Transactions::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(Transactions::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(Transactions::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(Transactions::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(Transactions::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(Transactions::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(Transactions::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(Transactions::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(Transactions::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(Transactions::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(Transactions::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedB99)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedB100)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedPropane)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(Transactions::NonFuelProductCode.MarineService)]
+    [InlineData(Transactions::NonFuelProductCode.MarineLabor)]
+    [InlineData(Transactions::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(Transactions::NonFuelProductCode.LaunchFee)]
+    [InlineData(Transactions::NonFuelProductCode.SlipRental)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(Transactions::NonFuelProductCode.Scales)]
+    [InlineData(Transactions::NonFuelProductCode.Shower)]
+    [InlineData(Transactions::NonFuelProductCode.TireRepair)]
+    [InlineData(Transactions::NonFuelProductCode.Lodging)]
+    [InlineData(Transactions::NonFuelProductCode.WashOut)]
+    [InlineData(Transactions::NonFuelProductCode.TrailerWash)]
+    [InlineData(Transactions::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(Transactions::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(Transactions::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(Transactions::NonFuelProductCode.TollPayments)]
+    [InlineData(Transactions::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(Transactions::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(Transactions::NonFuelProductCode.Cannabidiol)]
+    [InlineData(Transactions::NonFuelProductCode.Discount)]
+    [InlineData(Transactions::NonFuelProductCode.Coupon)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(Transactions::NonFuelProductCode.SplitTender)]
+    [InlineData(Transactions::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(Transactions::NonFuelProductCode.LocalDiscount)]
+    [InlineData(Transactions::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(Transactions::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(Transactions::NonFuelProductCode.Tax)]
+    [InlineData(Transactions::NonFuelProductCode.CashBack)]
+    [InlineData(Transactions::NonFuelProductCode.CashBackFee)]
+    [InlineData(Transactions::NonFuelProductCode.Fee)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        Transactions::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        Transactions::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(Transactions::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(Transactions::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(Transactions::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(Transactions::NonFuelProductCode.Charity)]
+    [InlineData(Transactions::NonFuelProductCode.Gratuity)]
+    [InlineData(Transactions::NonFuelProductCode.BottleDeposit)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralIce)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(Transactions::NonFuelProductCode.Cigarettes)]
+    [InlineData(Transactions::NonFuelProductCode.TobaccoOther)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedJuice)]
+    [InlineData(Transactions::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.Unknown)]
+    public void Validation_Works(Transactions::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Transactions::NonFuelProductCode> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Transactions::NonFuelProductCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Transactions::NonFuelProductCode.MotorOil)]
+    [InlineData(Transactions::NonFuelProductCode.OilChange)]
+    [InlineData(Transactions::NonFuelProductCode.EngineService)]
+    [InlineData(Transactions::NonFuelProductCode.TransmissionService)]
+    [InlineData(Transactions::NonFuelProductCode.BrakeService)]
+    [InlineData(Transactions::NonFuelProductCode.Repairs)]
+    [InlineData(Transactions::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(Transactions::NonFuelProductCode.Tires)]
+    [InlineData(Transactions::NonFuelProductCode.Batteries)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleGlass)]
+    [InlineData(Transactions::NonFuelProductCode.CarWash)]
+    [InlineData(Transactions::NonFuelProductCode.DeIcing)]
+    [InlineData(Transactions::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(Transactions::NonFuelProductCode.HangarFee)]
+    [InlineData(Transactions::NonFuelProductCode.LandingFee)]
+    [InlineData(Transactions::NonFuelProductCode.RampFees)]
+    [InlineData(Transactions::NonFuelProductCode.CallOutFee)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftRental)]
+    [InlineData(Transactions::NonFuelProductCode.InstructionFee)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(Transactions::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(Transactions::NonFuelProductCode.WeatherFees)]
+    [InlineData(Transactions::NonFuelProductCode.CharterFee)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(Transactions::NonFuelProductCode.CommunicationFee)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(Transactions::NonFuelProductCode.CargoHandling)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(Transactions::NonFuelProductCode.Avionics)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(Transactions::NonFuelProductCode.Catering)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(Transactions::NonFuelProductCode.Soda)]
+    [InlineData(Transactions::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralDairy)]
+    [InlineData(Transactions::NonFuelProductCode.Miscellaneous)]
+    [InlineData(Transactions::NonFuelProductCode.SalesTax)]
+    [InlineData(Transactions::NonFuelProductCode.Storage)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftLabor)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftService)]
+    [InlineData(Transactions::NonFuelProductCode.Transportation)]
+    [InlineData(Transactions::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(Transactions::NonFuelProductCode.PilotSupplies)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(Transactions::NonFuelProductCode.AircraftParts)]
+    [InlineData(Transactions::NonFuelProductCode.Oxygen)]
+    [InlineData(Transactions::NonFuelProductCode.DeFuel)]
+    [InlineData(Transactions::NonFuelProductCode.ReService)]
+    [InlineData(Transactions::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(Transactions::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(Transactions::NonFuelProductCode.AirportFees)]
+    [InlineData(Transactions::NonFuelProductCode.OvertimeFees)]
+    [InlineData(Transactions::NonFuelProductCode.ItBladder)]
+    [InlineData(Transactions::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(Transactions::NonFuelProductCode.SecureFees)]
+    [InlineData(Transactions::NonFuelProductCode.FlowFee)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(Transactions::NonFuelProductCode.OilFilter)]
+    [InlineData(Transactions::NonFuelProductCode.WorkOrder)]
+    [InlineData(Transactions::NonFuelProductCode.AntiFreeze)]
+    [InlineData(Transactions::NonFuelProductCode.WasherFluid)]
+    [InlineData(Transactions::NonFuelProductCode.BrakeFluid)]
+    [InlineData(Transactions::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(Transactions::NonFuelProductCode.TireRotation)]
+    [InlineData(Transactions::NonFuelProductCode.Lube)]
+    [InlineData(Transactions::NonFuelProductCode.Inspection)]
+    [InlineData(Transactions::NonFuelProductCode.Labor)]
+    [InlineData(Transactions::NonFuelProductCode.Towing)]
+    [InlineData(Transactions::NonFuelProductCode.RoadService)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleParts)]
+    [InlineData(Transactions::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(Transactions::NonFuelProductCode.AirConditioningService)]
+    [InlineData(Transactions::NonFuelProductCode.ExhaustService)]
+    [InlineData(Transactions::NonFuelProductCode.BodyWork)]
+    [InlineData(Transactions::NonFuelProductCode.SyntheticOil)]
+    [InlineData(Transactions::NonFuelProductCode.Lamps)]
+    [InlineData(Transactions::NonFuelProductCode.Wipers)]
+    [InlineData(Transactions::NonFuelProductCode.Hoses)]
+    [InlineData(Transactions::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(Transactions::NonFuelProductCode.ServicePackage)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleParking)]
+    [InlineData(Transactions::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(Transactions::NonFuelProductCode.OtherLubricants)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(Transactions::NonFuelProductCode.VehicleRental)]
+    [InlineData(Transactions::NonFuelProductCode.AirFilter)]
+    [InlineData(Transactions::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(Transactions::NonFuelProductCode.FuelSystem)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(Transactions::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(Transactions::NonFuelProductCode.SaltySnacks)]
+    [InlineData(Transactions::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(Transactions::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralCandy)]
+    [InlineData(Transactions::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(Transactions::NonFuelProductCode.OtherDairy)]
+    [InlineData(Transactions::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(Transactions::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(Transactions::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(Transactions::NonFuelProductCode.BreadPackaged)]
+    [InlineData(Transactions::NonFuelProductCode.FrozenFoods)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(Transactions::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(Transactions::NonFuelProductCode.Wine)]
+    [InlineData(Transactions::NonFuelProductCode.Liquor)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralDeli)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(Transactions::NonFuelProductCode.PreparedFoods)]
+    [InlineData(Transactions::NonFuelProductCode.DeliItems)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralLottery)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryInstant)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryOnline)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryOther)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(Transactions::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(Transactions::NonFuelProductCode.HomeDelivery)]
+    [InlineData(Transactions::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(Transactions::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(Transactions::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPublications)]
+    [InlineData(Transactions::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(Transactions::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(Transactions::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(Transactions::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(Transactions::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(Transactions::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(Transactions::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(Transactions::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(Transactions::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(Transactions::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(Transactions::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(Transactions::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(Transactions::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(Transactions::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedB99)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedB100)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedPropane)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(Transactions::NonFuelProductCode.MarineService)]
+    [InlineData(Transactions::NonFuelProductCode.MarineLabor)]
+    [InlineData(Transactions::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(Transactions::NonFuelProductCode.LaunchFee)]
+    [InlineData(Transactions::NonFuelProductCode.SlipRental)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(Transactions::NonFuelProductCode.Scales)]
+    [InlineData(Transactions::NonFuelProductCode.Shower)]
+    [InlineData(Transactions::NonFuelProductCode.TireRepair)]
+    [InlineData(Transactions::NonFuelProductCode.Lodging)]
+    [InlineData(Transactions::NonFuelProductCode.WashOut)]
+    [InlineData(Transactions::NonFuelProductCode.TrailerWash)]
+    [InlineData(Transactions::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(Transactions::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(Transactions::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(Transactions::NonFuelProductCode.TollPayments)]
+    [InlineData(Transactions::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(Transactions::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(Transactions::NonFuelProductCode.Cannabidiol)]
+    [InlineData(Transactions::NonFuelProductCode.Discount)]
+    [InlineData(Transactions::NonFuelProductCode.Coupon)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(Transactions::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(Transactions::NonFuelProductCode.SplitTender)]
+    [InlineData(Transactions::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(Transactions::NonFuelProductCode.LocalDiscount)]
+    [InlineData(Transactions::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(Transactions::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(Transactions::NonFuelProductCode.Tax)]
+    [InlineData(Transactions::NonFuelProductCode.CashBack)]
+    [InlineData(Transactions::NonFuelProductCode.CashBackFee)]
+    [InlineData(Transactions::NonFuelProductCode.Fee)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        Transactions::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        Transactions::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(Transactions::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(Transactions::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(Transactions::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(Transactions::NonFuelProductCode.Charity)]
+    [InlineData(Transactions::NonFuelProductCode.Gratuity)]
+    [InlineData(Transactions::NonFuelProductCode.BottleDeposit)]
+    [InlineData(Transactions::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralIce)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(Transactions::NonFuelProductCode.Cigarettes)]
+    [InlineData(Transactions::NonFuelProductCode.TobaccoOther)]
+    [InlineData(Transactions::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(Transactions::NonFuelProductCode.PackagedJuice)]
+    [InlineData(Transactions::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(Transactions::NonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(Transactions::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Transactions::NonFuelProductCode> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::NonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Transactions::NonFuelProductCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::NonFuelProductCode>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -21868,6 +22477,7 @@ public class CardRefundSchemeFeeFeeTypeTest : TestBase
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaCorporateAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaConsumerDebitAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee)]
+    [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaPurchasingAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaPurchaseDomestic)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaPurchaseInternational)]
@@ -21929,6 +22539,7 @@ public class CardRefundSchemeFeeFeeTypeTest : TestBase
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaCorporateAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaConsumerDebitAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee)]
+    [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaPurchasingAcceptanceFee)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaPurchaseDomestic)]
     [InlineData(Transactions::CardRefundSchemeFeeFeeType.VisaPurchaseInternational)]
@@ -22284,6 +22895,10 @@ public class CardSettlementTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes =
+                    [
+                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType =
                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -22465,6 +23080,10 @@ public class CardSettlementTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes =
+                [
+                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType =
                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -22684,6 +23303,10 @@ public class CardSettlementTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes =
+                    [
+                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType =
                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -22879,6 +23502,10 @@ public class CardSettlementTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes =
+                    [
+                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType =
                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -23067,6 +23694,10 @@ public class CardSettlementTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes =
+                [
+                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType =
                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -23286,6 +23917,10 @@ public class CardSettlementTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes =
+                    [
+                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType =
                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -23475,6 +24110,10 @@ public class CardSettlementTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    NonFuelProductCodes =
+                    [
+                        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType =
                         Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -24279,6 +24918,10 @@ public class CardSettlementPurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes =
+                [
+                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType =
                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -24401,6 +25044,10 @@ public class CardSettlementPurchaseDetailsTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes =
+            [
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
             PurchaseType =
                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -24540,6 +25187,10 @@ public class CardSettlementPurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes =
+                [
+                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType =
                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -24676,6 +25327,10 @@ public class CardSettlementPurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes =
+                [
+                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType =
                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -24805,6 +25460,10 @@ public class CardSettlementPurchaseDetailsTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes =
+            [
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
             PurchaseType =
                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -24944,6 +25603,10 @@ public class CardSettlementPurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes =
+                [
+                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType =
                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -25074,6 +25737,10 @@ public class CardSettlementPurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                NonFuelProductCodes =
+                [
+                    Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType =
                     Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -25560,6 +26227,10 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes =
+            [
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
             PurchaseType =
                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -25586,6 +26257,12 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
         string expectedNetFuelPriceCurrency = "net_fuel_price_currency";
         long expectedNetNonFuelPriceAmount = 0;
         string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
+        List<
+            ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
         ApiEnum<
             string,
@@ -25613,6 +26290,12 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
         Assert.Equal(expectedNetFuelPriceCurrency, model.NetFuelPriceCurrency);
         Assert.Equal(expectedNetNonFuelPriceAmount, model.NetNonFuelPriceAmount);
         Assert.Equal(expectedNetNonFuelPriceCurrency, model.NetNonFuelPriceCurrency);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
         Assert.Equal(expectedPurchaseType, model.PurchaseType);
         Assert.Equal(expectedServiceType, model.ServiceType);
@@ -25639,6 +26322,10 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes =
+            [
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
             PurchaseType =
                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -25676,6 +26363,10 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes =
+            [
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
             PurchaseType =
                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -25710,6 +26401,12 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
         string expectedNetFuelPriceCurrency = "net_fuel_price_currency";
         long expectedNetNonFuelPriceAmount = 0;
         string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
+        List<
+            ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
         ApiEnum<
             string,
@@ -25737,6 +26434,12 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
         Assert.Equal(expectedNetFuelPriceCurrency, deserialized.NetFuelPriceCurrency);
         Assert.Equal(expectedNetNonFuelPriceAmount, deserialized.NetNonFuelPriceAmount);
         Assert.Equal(expectedNetNonFuelPriceCurrency, deserialized.NetNonFuelPriceCurrency);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
         Assert.Equal(expectedPurchaseType, deserialized.PurchaseType);
         Assert.Equal(expectedServiceType, deserialized.ServiceType);
@@ -25763,6 +26466,10 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes =
+            [
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
             PurchaseType =
                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -25793,6 +26500,10 @@ public class CardSettlementPurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            NonFuelProductCodes =
+            [
+                Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
             PurchaseType =
                 Transactions::CardSettlementPurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -26372,6 +27083,908 @@ public class CardSettlementPurchaseDetailsFleetFuelUnitOfMeasureTest : TestBase
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
             ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetFuelUnitOfMeasure>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardSettlementPurchaseDetailsFleetNonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilChange)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.EngineService)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tires)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarWash)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.HangarFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LandingFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RampFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftRental)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.InstructionFee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralGrocery)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Soda)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SalesTax)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Transportation)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Oxygen)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeFuel)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirportFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SecureFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilFilter)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRotation)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lube)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Inspection)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Labor)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Towing)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RoadService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ExhaustService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BodyWork)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lamps)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wipers)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ServicePackage)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParking)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherLubricants)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesEdible)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAlcohol)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wine)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Liquor)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralLottery)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryInstant)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedPropane)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineWorkOrder)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Scales)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Shower)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRepair)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lodging)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WashOut)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Discount)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tax)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBack)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SwtRateCanadian)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Charity)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Gratuity)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralTobacco)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Unknown)]
+    public void Validation_Works(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode> value =
+            rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilChange)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.EngineService)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tires)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarWash)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.HangarFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LandingFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RampFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftRental)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.InstructionFee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralGrocery)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Soda)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SalesTax)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Transportation)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Oxygen)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeFuel)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirportFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SecureFees)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilFilter)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRotation)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lube)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Inspection)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Labor)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Towing)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RoadService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ExhaustService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BodyWork)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lamps)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wipers)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ServicePackage)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParking)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherLubricants)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesEdible)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAlcohol)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wine)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Liquor)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralLottery)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryInstant)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedPropane)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineService)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineWorkOrder)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Scales)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Shower)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRepair)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lodging)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.WashOut)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Discount)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tax)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBack)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.SwtRateCanadian)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Charity)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Gratuity)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralTobacco)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(
+        Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode> value =
+            rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::CardSettlementPurchaseDetailsFleetNonFuelProductCode>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -28606,6 +30219,7 @@ public class CardSettlementSchemeFeeFeeTypeTest : TestBase
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaCorporateAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaConsumerDebitAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee)]
+    [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaPurchasingAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaPurchaseDomestic)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaPurchaseInternational)]
@@ -28675,6 +30289,7 @@ public class CardSettlementSchemeFeeFeeTypeTest : TestBase
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaCorporateAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaConsumerDebitAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee)]
+    [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaPurchasingAcceptanceFee)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaPurchaseDomestic)]
     [InlineData(Transactions::CardSettlementSchemeFeeFeeType.VisaPurchaseInternational)]
