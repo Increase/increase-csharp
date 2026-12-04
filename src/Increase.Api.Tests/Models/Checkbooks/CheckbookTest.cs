@@ -35,12 +35,12 @@ public class CheckbookTest : TestBase
             ],
             ReturnAddress = new()
             {
-                City = "San Francisco",
-                Line1 = "244 Kearny St",
-                Line2 = "Floor 8",
-                Name = "Undeliverable Mail",
-                PostalCode = "94108",
-                State = "CA",
+                City = "Dallas",
+                Line1 = "3723 Greenville Ave STE 17593",
+                Line2 = null,
+                Name = "Undeliverable Mail ATTN: KXMN3479",
+                PostalCode = "75206",
+                State = "TX",
             },
             Status = Checkbooks::CheckbookStatus.Mailed,
             Style = Checkbooks::CheckbookStyle.ThreeRingBinder,
@@ -84,12 +84,12 @@ public class CheckbookTest : TestBase
         ];
         Checkbooks::ReturnAddress expectedReturnAddress = new()
         {
-            City = "San Francisco",
-            Line1 = "244 Kearny St",
-            Line2 = "Floor 8",
-            Name = "Undeliverable Mail",
-            PostalCode = "94108",
-            State = "CA",
+            City = "Dallas",
+            Line1 = "3723 Greenville Ave STE 17593",
+            Line2 = null,
+            Name = "Undeliverable Mail ATTN: KXMN3479",
+            PostalCode = "75206",
+            State = "TX",
         };
         ApiEnum<string, Checkbooks::CheckbookStatus> expectedStatus =
             Checkbooks::CheckbookStatus.Mailed;
@@ -161,12 +161,12 @@ public class CheckbookTest : TestBase
             ],
             ReturnAddress = new()
             {
-                City = "San Francisco",
-                Line1 = "244 Kearny St",
-                Line2 = "Floor 8",
-                Name = "Undeliverable Mail",
-                PostalCode = "94108",
-                State = "CA",
+                City = "Dallas",
+                Line1 = "3723 Greenville Ave STE 17593",
+                Line2 = null,
+                Name = "Undeliverable Mail ATTN: KXMN3479",
+                PostalCode = "75206",
+                State = "TX",
             },
             Status = Checkbooks::CheckbookStatus.Mailed,
             Style = Checkbooks::CheckbookStyle.ThreeRingBinder,
@@ -225,12 +225,12 @@ public class CheckbookTest : TestBase
             ],
             ReturnAddress = new()
             {
-                City = "San Francisco",
-                Line1 = "244 Kearny St",
-                Line2 = "Floor 8",
-                Name = "Undeliverable Mail",
-                PostalCode = "94108",
-                State = "CA",
+                City = "Dallas",
+                Line1 = "3723 Greenville Ave STE 17593",
+                Line2 = null,
+                Name = "Undeliverable Mail ATTN: KXMN3479",
+                PostalCode = "75206",
+                State = "TX",
             },
             Status = Checkbooks::CheckbookStatus.Mailed,
             Style = Checkbooks::CheckbookStyle.ThreeRingBinder,
@@ -281,12 +281,12 @@ public class CheckbookTest : TestBase
         ];
         Checkbooks::ReturnAddress expectedReturnAddress = new()
         {
-            City = "San Francisco",
-            Line1 = "244 Kearny St",
-            Line2 = "Floor 8",
-            Name = "Undeliverable Mail",
-            PostalCode = "94108",
-            State = "CA",
+            City = "Dallas",
+            Line1 = "3723 Greenville Ave STE 17593",
+            Line2 = null,
+            Name = "Undeliverable Mail ATTN: KXMN3479",
+            PostalCode = "75206",
+            State = "TX",
         };
         ApiEnum<string, Checkbooks::CheckbookStatus> expectedStatus =
             Checkbooks::CheckbookStatus.Mailed;
@@ -358,12 +358,12 @@ public class CheckbookTest : TestBase
             ],
             ReturnAddress = new()
             {
-                City = "San Francisco",
-                Line1 = "244 Kearny St",
-                Line2 = "Floor 8",
-                Name = "Undeliverable Mail",
-                PostalCode = "94108",
-                State = "CA",
+                City = "Dallas",
+                Line1 = "3723 Greenville Ave STE 17593",
+                Line2 = null,
+                Name = "Undeliverable Mail ATTN: KXMN3479",
+                PostalCode = "75206",
+                State = "TX",
             },
             Status = Checkbooks::CheckbookStatus.Mailed,
             Style = Checkbooks::CheckbookStyle.ThreeRingBinder,
@@ -416,12 +416,12 @@ public class CheckbookTest : TestBase
             ],
             ReturnAddress = new()
             {
-                City = "San Francisco",
-                Line1 = "244 Kearny St",
-                Line2 = "Floor 8",
-                Name = "Undeliverable Mail",
-                PostalCode = "94108",
-                State = "CA",
+                City = "Dallas",
+                Line1 = "3723 Greenville Ave STE 17593",
+                Line2 = null,
+                Name = "Undeliverable Mail ATTN: KXMN3479",
+                PostalCode = "75206",
+                State = "TX",
             },
             Status = Checkbooks::CheckbookStatus.Mailed,
             Style = Checkbooks::CheckbookStyle.ThreeRingBinder,

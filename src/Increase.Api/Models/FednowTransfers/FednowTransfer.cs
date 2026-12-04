@@ -905,6 +905,19 @@ public sealed record class FednowTransferCreditorAddress : JsonModel
     }
 
     /// <summary>
+    /// The ISO 3166, Alpha-2 country code.
+    /// </summary>
+    public required string? Country
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("country");
+        }
+        init { this._rawData.Set("country", value); }
+    }
+
+    /// <summary>
     /// The first line of the address.
     /// </summary>
     public required string? Line1
@@ -918,7 +931,7 @@ public sealed record class FednowTransferCreditorAddress : JsonModel
     }
 
     /// <summary>
-    /// The ZIP code of the address.
+    /// The postal code of the address.
     /// </summary>
     public required string? PostalCode
     {
@@ -931,7 +944,7 @@ public sealed record class FednowTransferCreditorAddress : JsonModel
     }
 
     /// <summary>
-    /// The address state.
+    /// The state, province, or other subdivision of the address.
     /// </summary>
     public required string? State
     {
@@ -947,6 +960,7 @@ public sealed record class FednowTransferCreditorAddress : JsonModel
     public override void Validate()
     {
         _ = this.City;
+        _ = this.Country;
         _ = this.Line1;
         _ = this.PostalCode;
         _ = this.State;
@@ -1058,6 +1072,19 @@ public sealed record class FednowTransferDebtorAddress : JsonModel
     }
 
     /// <summary>
+    /// The ISO 3166, Alpha-2 country code.
+    /// </summary>
+    public required string? Country
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("country");
+        }
+        init { this._rawData.Set("country", value); }
+    }
+
+    /// <summary>
     /// The first line of the address.
     /// </summary>
     public required string? Line1
@@ -1071,7 +1098,7 @@ public sealed record class FednowTransferDebtorAddress : JsonModel
     }
 
     /// <summary>
-    /// The ZIP code of the address.
+    /// The postal code of the address.
     /// </summary>
     public required string? PostalCode
     {
@@ -1084,7 +1111,7 @@ public sealed record class FednowTransferDebtorAddress : JsonModel
     }
 
     /// <summary>
-    /// The address state.
+    /// The state, province, or other subdivision of the address.
     /// </summary>
     public required string? State
     {
@@ -1100,6 +1127,7 @@ public sealed record class FednowTransferDebtorAddress : JsonModel
     public override void Validate()
     {
         _ = this.City;
+        _ = this.Country;
         _ = this.Line1;
         _ = this.PostalCode;
         _ = this.State;
