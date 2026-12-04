@@ -1,11 +1,13 @@
-using System;
 using System.Collections.Frozen;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Net.Http;
 using System.Text;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 using Increase.Api.Core;
+using Increase.Api.Exceptions;
+using System = System;
 
 namespace Increase.Api.Models.LockboxAddresses;
 
@@ -44,6 +46,30 @@ public record class LockboxAddressCreateParams : ParamsBase
             }
 
             this._rawBodyData.Set("description", value);
+        }
+    }
+
+    /// <summary>
+    /// The two-letter United States Postal Service (USPS) abbreviation for the state
+    /// the Lockbox Address should be located in.
+    ///
+    /// <para>Defaults to `TX`.</para>
+    /// </summary>
+    public ApiEnum<string, State>? State
+    {
+        get
+        {
+            this._rawBodyData.Freeze();
+            return this._rawBodyData.GetNullableClass<ApiEnum<string, State>>("state");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawBodyData.Set("state", value);
         }
     }
 
@@ -125,9 +151,11 @@ public record class LockboxAddressCreateParams : ParamsBase
             && this._rawBodyData.Equals(other._rawBodyData);
     }
 
-    public override Uri Url(ClientOptions options)
+    public override System::Uri Url(ClientOptions options)
     {
-        return new UriBuilder(options.BaseUrl.ToString().TrimEnd('/') + "/lockbox_addresses")
+        return new System::UriBuilder(
+            options.BaseUrl.ToString().TrimEnd('/') + "/lockbox_addresses"
+        )
         {
             Query = this.QueryString(options),
         }.Uri;
@@ -154,5 +182,84 @@ public record class LockboxAddressCreateParams : ParamsBase
     public override int GetHashCode()
     {
         return 0;
+    }
+}
+
+/// <summary>
+/// The two-letter United States Postal Service (USPS) abbreviation for the state
+/// the Lockbox Address should be located in.
+/// </summary>
+[JsonConverter(typeof(StateConverter))]
+public enum State
+{
+    /// <summary>
+    /// Texas
+    /// </summary>
+    Tx,
+
+    /// <summary>
+    /// California
+    /// </summary>
+    Ca,
+
+    /// <summary>
+    /// Georgia
+    /// </summary>
+    Ga,
+
+    /// <summary>
+    /// Florida
+    /// </summary>
+    Fl,
+
+    /// <summary>
+    /// District of Columbia
+    /// </summary>
+    Dc,
+
+    /// <summary>
+    /// Indiana
+    /// </summary>
+    In,
+}
+
+sealed class StateConverter : JsonConverter<State>
+{
+    public override State Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "TX" => State.Tx,
+            "CA" => State.Ca,
+            "GA" => State.Ga,
+            "FL" => State.Fl,
+            "DC" => State.Dc,
+            "IN" => State.In,
+            _ => (State)(-1),
+        };
+    }
+
+    public override void Write(Utf8JsonWriter writer, State value, JsonSerializerOptions options)
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                State.Tx => "TX",
+                State.Ca => "CA",
+                State.Ga => "GA",
+                State.Fl => "FL",
+                State.Dc => "DC",
+                State.In => "IN",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
     }
 }

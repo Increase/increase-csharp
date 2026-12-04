@@ -73,6 +73,19 @@ public sealed record class PhysicalCard : JsonModel
     }
 
     /// <summary>
+    /// The company name printed on the back of the physical card.
+    /// </summary>
+    public required string? CompanyName
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("company_name");
+        }
+        init { this._rawData.Set("company_name", value); }
+    }
+
+    /// <summary>
     /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date and time at which
     /// the Physical Card was created.
     /// </summary>
@@ -191,6 +204,7 @@ public sealed record class PhysicalCard : JsonModel
         _ = this.AccountID;
         _ = this.CardID;
         this.Cardholder.Validate();
+        _ = this.CompanyName;
         _ = this.CreatedAt;
         _ = this.ExpirationMonth;
         _ = this.ExpirationYear;

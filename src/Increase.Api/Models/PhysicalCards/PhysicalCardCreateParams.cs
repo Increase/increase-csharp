@@ -68,6 +68,27 @@ public record class PhysicalCardCreateParams : ParamsBase
     }
 
     /// <summary>
+    /// The company name to print on the back of the physical card.
+    /// </summary>
+    public string? CompanyName
+    {
+        get
+        {
+            this._rawBodyData.Freeze();
+            return this._rawBodyData.GetNullableClass<string>("company_name");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawBodyData.Set("company_name", value);
+        }
+    }
+
+    /// <summary>
     /// The physical card profile to use for this physical card. The latest default
     /// physical card profile will be used if not provided.
     /// </summary>
@@ -308,9 +329,9 @@ public sealed record class Shipment : JsonModel
 
     /// <summary>
     /// When this physical card should be produced by the card printer. The default
-    /// timeline is the day after the card printer receives the order, except for
-    /// `FEDEX_PRIORITY_OVERNIGHT` cards, which default to `SAME_DAY`. To use faster
-    /// production methods, please reach out to [support@increase.com](mailto:support@increase.com).
+    /// timeline is the day after the card printer receives the order for `usps`
+    /// cards, and the same day for all other shipping methods. To use faster production
+    /// methods, please reach out to [support@increase.com](mailto:support@increase.com).
     /// </summary>
     public ApiEnum<string, Schedule>? Schedule
     {
@@ -645,8 +666,8 @@ sealed class MethodConverter : JsonConverter<Method>
 
 /// <summary>
 /// When this physical card should be produced by the card printer. The default timeline
-/// is the day after the card printer receives the order, except for `FEDEX_PRIORITY_OVERNIGHT`
-/// cards, which default to `SAME_DAY`. To use faster production methods, please
+/// is the day after the card printer receives the order for `usps` cards, and the
+/// same day for all other shipping methods. To use faster production methods, please
 /// reach out to [support@increase.com](mailto:support@increase.com).
 /// </summary>
 [JsonConverter(typeof(ScheduleConverter))]
