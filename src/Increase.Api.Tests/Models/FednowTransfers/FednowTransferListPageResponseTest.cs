@@ -33,6 +33,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     CreditorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -42,6 +43,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     DebtorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -104,6 +106,7 @@ public class FednowTransferListPageResponseTest : TestBase
                 CreditorAddress = new()
                 {
                     City = "New York",
+                    Country = "US",
                     Line1 = "33 Liberty Street",
                     PostalCode = "10045",
                     State = "NY",
@@ -113,6 +116,7 @@ public class FednowTransferListPageResponseTest : TestBase
                 DebtorAddress = new()
                 {
                     City = "New York",
+                    Country = "US",
                     Line1 = "33 Liberty Street",
                     PostalCode = "10045",
                     State = "NY",
@@ -187,6 +191,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     CreditorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -196,6 +201,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     DebtorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -273,6 +279,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     CreditorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -282,6 +289,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     DebtorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -352,6 +360,7 @@ public class FednowTransferListPageResponseTest : TestBase
                 CreditorAddress = new()
                 {
                     City = "New York",
+                    Country = "US",
                     Line1 = "33 Liberty Street",
                     PostalCode = "10045",
                     State = "NY",
@@ -361,6 +370,7 @@ public class FednowTransferListPageResponseTest : TestBase
                 DebtorAddress = new()
                 {
                     City = "New York",
+                    Country = "US",
                     Line1 = "33 Liberty Street",
                     PostalCode = "10045",
                     State = "NY",
@@ -435,6 +445,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     CreditorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -444,6 +455,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     DebtorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -514,6 +526,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     CreditorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
@@ -523,6 +536,7 @@ public class FednowTransferListPageResponseTest : TestBase
                     DebtorAddress = new()
                     {
                         City = "New York",
+                        Country = "US",
                         Line1 = "33 Liberty Street",
                         PostalCode = "10045",
                         State = "NY",
