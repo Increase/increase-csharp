@@ -31,7 +31,7 @@ public class CardCreateParamsTest : TestBase
                             {
                                 Interval = Cards::Interval.AllTime,
                                 SettlementAmount = 0,
-                                MerchantCategoryCodes = [new("x")],
+                                MerchantCategoryCodes = [new("0253")],
                             },
                         ],
                     },
@@ -86,7 +86,7 @@ public class CardCreateParamsTest : TestBase
                         {
                             Interval = Cards::Interval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -223,7 +223,7 @@ public class CardCreateParamsTest : TestBase
                             {
                                 Interval = Cards::Interval.AllTime,
                                 SettlementAmount = 0,
-                                MerchantCategoryCodes = [new("x")],
+                                MerchantCategoryCodes = [new("0253")],
                             },
                         ],
                     },
@@ -288,7 +288,7 @@ public class AuthorizationControlsTest : TestBase
                         {
                             Interval = Cards::Interval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -328,7 +328,7 @@ public class AuthorizationControlsTest : TestBase
                     {
                         Interval = Cards::Interval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -362,7 +362,7 @@ public class AuthorizationControlsTest : TestBase
                         {
                             Interval = Cards::Interval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -404,7 +404,7 @@ public class AuthorizationControlsTest : TestBase
                         {
                             Interval = Cards::Interval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -451,7 +451,7 @@ public class AuthorizationControlsTest : TestBase
                     {
                         Interval = Cards::Interval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -485,7 +485,7 @@ public class AuthorizationControlsTest : TestBase
                         {
                             Interval = Cards::Interval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -581,7 +581,7 @@ public class AuthorizationControlsTest : TestBase
                         {
                             Interval = Cards::Interval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -1431,7 +1431,7 @@ public class UsageTest : TestBase
                     {
                         Interval = Cards::Interval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1449,7 +1449,7 @@ public class UsageTest : TestBase
                 {
                     Interval = Cards::Interval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1476,7 +1476,7 @@ public class UsageTest : TestBase
                     {
                         Interval = Cards::Interval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1508,7 +1508,7 @@ public class UsageTest : TestBase
                     {
                         Interval = Cards::Interval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1533,7 +1533,7 @@ public class UsageTest : TestBase
                 {
                     Interval = Cards::Interval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1560,7 +1560,7 @@ public class UsageTest : TestBase
                     {
                         Interval = Cards::Interval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1638,7 +1638,7 @@ public class UsageTest : TestBase
                     {
                         Interval = Cards::Interval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1724,7 +1724,7 @@ public class MultiUseTest : TestBase
                 {
                     Interval = Cards::Interval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1735,7 +1735,7 @@ public class MultiUseTest : TestBase
             {
                 Interval = Cards::Interval.AllTime,
                 SettlementAmount = 0,
-                MerchantCategoryCodes = [new("x")],
+                MerchantCategoryCodes = [new("0253")],
             },
         ];
 
@@ -1758,7 +1758,7 @@ public class MultiUseTest : TestBase
                 {
                     Interval = Cards::Interval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1783,7 +1783,7 @@ public class MultiUseTest : TestBase
                 {
                     Interval = Cards::Interval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1801,7 +1801,7 @@ public class MultiUseTest : TestBase
             {
                 Interval = Cards::Interval.AllTime,
                 SettlementAmount = 0,
-                MerchantCategoryCodes = [new("x")],
+                MerchantCategoryCodes = [new("0253")],
             },
         ];
 
@@ -1824,7 +1824,7 @@ public class MultiUseTest : TestBase
                 {
                     Interval = Cards::Interval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1885,7 +1885,7 @@ public class MultiUseTest : TestBase
                 {
                     Interval = Cards::Interval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1905,12 +1905,15 @@ public class SpendingLimitTest : TestBase
         {
             Interval = Cards::Interval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         ApiEnum<string, Cards::Interval> expectedInterval = Cards::Interval.AllTime;
         long expectedSettlementAmount = 0;
-        List<Cards::SpendingLimitMerchantCategoryCode> expectedMerchantCategoryCodes = [new("x")];
+        List<Cards::SpendingLimitMerchantCategoryCode> expectedMerchantCategoryCodes =
+        [
+            new("0253"),
+        ];
 
         Assert.Equal(expectedInterval, model.Interval);
         Assert.Equal(expectedSettlementAmount, model.SettlementAmount);
@@ -1929,7 +1932,7 @@ public class SpendingLimitTest : TestBase
         {
             Interval = Cards::Interval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -1948,7 +1951,7 @@ public class SpendingLimitTest : TestBase
         {
             Interval = Cards::Interval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -1960,7 +1963,10 @@ public class SpendingLimitTest : TestBase
 
         ApiEnum<string, Cards::Interval> expectedInterval = Cards::Interval.AllTime;
         long expectedSettlementAmount = 0;
-        List<Cards::SpendingLimitMerchantCategoryCode> expectedMerchantCategoryCodes = [new("x")];
+        List<Cards::SpendingLimitMerchantCategoryCode> expectedMerchantCategoryCodes =
+        [
+            new("0253"),
+        ];
 
         Assert.Equal(expectedInterval, deserialized.Interval);
         Assert.Equal(expectedSettlementAmount, deserialized.SettlementAmount);
@@ -1979,7 +1985,7 @@ public class SpendingLimitTest : TestBase
         {
             Interval = Cards::Interval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         model.Validate();
@@ -2048,7 +2054,7 @@ public class SpendingLimitTest : TestBase
         {
             Interval = Cards::Interval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         Cards::SpendingLimit copied = new(model);
@@ -2126,9 +2132,9 @@ public class SpendingLimitMerchantCategoryCodeTest : TestBase
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "x" };
+        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "0253" };
 
-        string expectedCode = "x";
+        string expectedCode = "0253";
 
         Assert.Equal(expectedCode, model.Code);
     }
@@ -2136,7 +2142,7 @@ public class SpendingLimitMerchantCategoryCodeTest : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "x" };
+        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "0253" };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Cards::SpendingLimitMerchantCategoryCode>(
@@ -2150,7 +2156,7 @@ public class SpendingLimitMerchantCategoryCodeTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "x" };
+        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "0253" };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Cards::SpendingLimitMerchantCategoryCode>(
@@ -2159,7 +2165,7 @@ public class SpendingLimitMerchantCategoryCodeTest : TestBase
         );
         Assert.NotNull(deserialized);
 
-        string expectedCode = "x";
+        string expectedCode = "0253";
 
         Assert.Equal(expectedCode, deserialized.Code);
     }
@@ -2167,7 +2173,7 @@ public class SpendingLimitMerchantCategoryCodeTest : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "x" };
+        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "0253" };
 
         model.Validate();
     }
@@ -2175,7 +2181,7 @@ public class SpendingLimitMerchantCategoryCodeTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "x" };
+        var model = new Cards::SpendingLimitMerchantCategoryCode { Code = "0253" };
 
         Cards::SpendingLimitMerchantCategoryCode copied = new(model);
 

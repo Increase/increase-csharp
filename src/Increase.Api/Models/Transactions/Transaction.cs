@@ -520,8 +520,11 @@ public sealed record class Source : JsonModel
     /// A Card Financial object. This field will be present in the JSON response if
     /// and only if `category` is equal to `card_financial`. Card Financials are card
     /// transactions that have cleared and settled. Unlike a Card Settlement, which
-    /// clears a previous authorization, a Card Financial is authorized and cleared
-    /// in a single message.
+    /// clears a previous authorization, a Card Financial is usually authorized and
+    /// cleared in a single message. On single-message networks, an acquirer can instead
+    /// send an authorization followed by a non-declinable advice to complete it.
+    /// In that case, the Card Financial has an `actioner` of `network` and completes
+    /// the earlier Card Authorization on the same Card Payment.
     /// </summary>
     public CardFinancial? CardFinancial
     {
@@ -3707,7 +3710,11 @@ sealed class CardDisputeProvisionalCreditEventTypeConverter
 /// A Card Financial object. This field will be present in the JSON response if and
 /// only if `category` is equal to `card_financial`. Card Financials are card transactions
 /// that have cleared and settled. Unlike a Card Settlement, which clears a previous
-/// authorization, a Card Financial is authorized and cleared in a single message.
+/// authorization, a Card Financial is usually authorized and cleared in a single
+/// message. On single-message networks, an acquirer can instead send an authorization
+/// followed by a non-declinable advice to complete it. In that case, the Card Financial
+/// has an `actioner` of `network` and completes the earlier Card Authorization on
+/// the same Card Payment.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<CardFinancial, CardFinancialFromRaw>))]
 public sealed record class CardFinancial : JsonModel
@@ -3727,7 +3734,8 @@ public sealed record class CardFinancial : JsonModel
 
     /// <summary>
     /// Whether this financial was approved by Increase, the card network through
-    /// stand-in processing, or the user through a real-time decision.
+    /// a completion advice or through stand-in processing, or the user through a
+    /// real-time decision.
     /// </summary>
     public required ApiEnum<string, Actioner> Actioner
     {
@@ -4176,8 +4184,8 @@ class CardFinancialFromRaw : IFromRawJson<CardFinancial>
 }
 
 /// <summary>
-/// Whether this financial was approved by Increase, the card network through stand-in
-/// processing, or the user through a real-time decision.
+/// Whether this financial was approved by Increase, the card network through a completion
+/// advice or through stand-in processing, or the user through a real-time decision.
 /// </summary>
 [JsonConverter(typeof(ActionerConverter))]
 public enum Actioner
@@ -6575,6 +6583,12 @@ public enum FeeType
     VisaBusinessDebitAcceptanceFee,
 
     /// <summary>
+    /// The Business Credit Acceptance Fee is charged to issuers and is based on the
+    /// monthly sales volume on Business Credit card transactions.
+    /// </summary>
+    VisaBusinessCreditAcceptanceFee,
+
+    /// <summary>
     /// The Purchasing Card Acceptance Fee is charged to issuers and is based on the
     /// monthly sales volume on Commercial and Government Debit, Prepaid, Credit,
     /// Charge, or Deferred Debit card transactions.
@@ -6710,6 +6724,7 @@ sealed class FeeTypeConverter : JsonConverter<FeeType>
             "visa_corporate_acceptance_fee" => FeeType.VisaCorporateAcceptanceFee,
             "visa_consumer_debit_acceptance_fee" => FeeType.VisaConsumerDebitAcceptanceFee,
             "visa_business_debit_acceptance_fee" => FeeType.VisaBusinessDebitAcceptanceFee,
+            "visa_business_credit_acceptance_fee" => FeeType.VisaBusinessCreditAcceptanceFee,
             "visa_purchasing_acceptance_fee" => FeeType.VisaPurchasingAcceptanceFee,
             "visa_purchase_domestic" => FeeType.VisaPurchaseDomestic,
             "visa_purchase_international" => FeeType.VisaPurchaseInternational,
@@ -6766,6 +6781,7 @@ sealed class FeeTypeConverter : JsonConverter<FeeType>
                 FeeType.VisaCorporateAcceptanceFee => "visa_corporate_acceptance_fee",
                 FeeType.VisaConsumerDebitAcceptanceFee => "visa_consumer_debit_acceptance_fee",
                 FeeType.VisaBusinessDebitAcceptanceFee => "visa_business_debit_acceptance_fee",
+                FeeType.VisaBusinessCreditAcceptanceFee => "visa_business_credit_acceptance_fee",
                 FeeType.VisaPurchasingAcceptanceFee => "visa_purchasing_acceptance_fee",
                 FeeType.VisaPurchaseDomestic => "visa_purchase_domestic",
                 FeeType.VisaPurchaseInternational => "visa_purchase_international",
@@ -9194,6 +9210,27 @@ public sealed record class Fleet : JsonModel
     }
 
     /// <summary>
+    /// The non-fuel products and services purchased, as reported by the merchant.
+    /// </summary>
+    public required IReadOnlyList<ApiEnum<string, NonFuelProductCode>>? NonFuelProductCodes
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<
+                ImmutableArray<ApiEnum<string, NonFuelProductCode>>
+            >("non_fuel_product_codes");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<ApiEnum<string, NonFuelProductCode>>?>(
+                "non_fuel_product_codes",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// The odometer reading reported by the merchant.
     /// </summary>
     public required long? OdometerReading
@@ -9262,6 +9299,10 @@ public sealed record class Fleet : JsonModel
         _ = this.NetFuelPriceCurrency;
         _ = this.NetNonFuelPriceAmount;
         _ = this.NetNonFuelPriceCurrency;
+        foreach (var item in this.NonFuelProductCodes ?? [])
+        {
+            item.Validate();
+        }
         _ = this.OdometerReading;
         this.PurchaseType?.Validate();
         this.ServiceType?.Validate();
@@ -10337,6 +10378,1611 @@ sealed class FuelUnitOfMeasureConverter : JsonConverter<FuelUnitOfMeasure>
                 FuelUnitOfMeasure.Pound => "pound",
                 FuelUnitOfMeasure.ChargingMinutes => "charging_minutes",
                 FuelUnitOfMeasure.KilowattHour => "kilowatt_hour",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+[JsonConverter(typeof(NonFuelProductCodeConverter))]
+public enum NonFuelProductCode
+{
+    /// <summary>
+    /// Motor oil
+    /// </summary>
+    MotorOil,
+
+    /// <summary>
+    /// Oil change
+    /// </summary>
+    OilChange,
+
+    /// <summary>
+    /// Engine service
+    /// </summary>
+    EngineService,
+
+    /// <summary>
+    /// Transmission service
+    /// </summary>
+    TransmissionService,
+
+    /// <summary>
+    /// Brake service
+    /// </summary>
+    BrakeService,
+
+    /// <summary>
+    /// Repairs
+    /// </summary>
+    Repairs,
+
+    /// <summary>
+    /// Tires, batteries, and accessories
+    /// </summary>
+    TiresBatteriesAndAccessories,
+
+    /// <summary>
+    /// Tires
+    /// </summary>
+    Tires,
+
+    /// <summary>
+    /// Batteries
+    /// </summary>
+    Batteries,
+
+    /// <summary>
+    /// Vehicle accessories
+    /// </summary>
+    VehicleAccessories,
+
+    /// <summary>
+    /// Vehicle glass
+    /// </summary>
+    VehicleGlass,
+
+    /// <summary>
+    /// Car wash
+    /// </summary>
+    CarWash,
+
+    /// <summary>
+    /// De-icing
+    /// </summary>
+    DeIcing,
+
+    /// <summary>
+    /// Auxiliary power unit or aircraft jump seat
+    /// </summary>
+    AuxiliaryPowerUnitOrAircraftJumpSeat,
+
+    /// <summary>
+    /// Hangar fee
+    /// </summary>
+    HangarFee,
+
+    /// <summary>
+    /// Landing fee
+    /// </summary>
+    LandingFee,
+
+    /// <summary>
+    /// Ramp fees
+    /// </summary>
+    RampFees,
+
+    /// <summary>
+    /// Call out fee
+    /// </summary>
+    CallOutFee,
+
+    /// <summary>
+    /// Aircraft rental
+    /// </summary>
+    AircraftRental,
+
+    /// <summary>
+    /// Instruction fee
+    /// </summary>
+    InstructionFee,
+
+    /// <summary>
+    /// Miscellaneous aviation products and services
+    /// </summary>
+    MiscellaneousAviationProductsServices,
+
+    /// <summary>
+    /// Flight planning fees
+    /// </summary>
+    FlightPlanningFees,
+
+    /// <summary>
+    /// Weather fees
+    /// </summary>
+    WeatherFees,
+
+    /// <summary>
+    /// Charter fee
+    /// </summary>
+    CharterFee,
+
+    /// <summary>
+    /// Aircraft ground hauling
+    /// </summary>
+    AircraftGroundHauling,
+
+    /// <summary>
+    /// Communication fee
+    /// </summary>
+    CommunicationFee,
+
+    /// <summary>
+    /// Aircraft cleaning
+    /// </summary>
+    AircraftCleaning,
+
+    /// <summary>
+    /// Cargo handling
+    /// </summary>
+    CargoHandling,
+
+    /// <summary>
+    /// Aircraft accessories
+    /// </summary>
+    AircraftAccessories,
+
+    /// <summary>
+    /// Avionics
+    /// </summary>
+    Avionics,
+
+    /// <summary>
+    /// Aircraft maintenance
+    /// </summary>
+    AircraftMaintenance,
+
+    /// <summary>
+    /// Aircraft fuel additive
+    /// </summary>
+    AircraftFuelAdditive,
+
+    /// <summary>
+    /// Catering
+    /// </summary>
+    Catering,
+
+    /// <summary>
+    /// General health and beauty care
+    /// </summary>
+    GeneralHealthBeautyCare,
+
+    /// <summary>
+    /// General grocery
+    /// </summary>
+    GeneralGrocery,
+
+    /// <summary>
+    /// Soda
+    /// </summary>
+    Soda,
+
+    /// <summary>
+    /// Alcoholic beer
+    /// </summary>
+    BeerAlcoholic,
+
+    /// <summary>
+    /// General dairy
+    /// </summary>
+    GeneralDairy,
+
+    /// <summary>
+    /// Miscellaneous
+    /// </summary>
+    Miscellaneous,
+
+    /// <summary>
+    /// Sales tax
+    /// </summary>
+    SalesTax,
+
+    /// <summary>
+    /// Storage
+    /// </summary>
+    Storage,
+
+    /// <summary>
+    /// Aircraft ground power unit
+    /// </summary>
+    AircraftGroundPowerUnit,
+
+    /// <summary>
+    /// Aircraft labor
+    /// </summary>
+    AircraftLabor,
+
+    /// <summary>
+    /// Aircraft work order
+    /// </summary>
+    AircraftWorkOrder,
+
+    /// <summary>
+    /// Aircraft service
+    /// </summary>
+    AircraftService,
+
+    /// <summary>
+    /// Transportation
+    /// </summary>
+    Transportation,
+
+    /// <summary>
+    /// Flight plans and weather brief
+    /// </summary>
+    FlightPlansWeatherBrief,
+
+    /// <summary>
+    /// Pilot supplies
+    /// </summary>
+    PilotSupplies,
+
+    /// <summary>
+    /// Aircraft parking fees
+    /// </summary>
+    AircraftParkingFees,
+
+    /// <summary>
+    /// Aircraft tie down fees
+    /// </summary>
+    AircraftTieDownFees,
+
+    /// <summary>
+    /// Aircraft sanitation fees
+    /// </summary>
+    AircraftSanitationFees,
+
+    /// <summary>
+    /// Aircraft parts
+    /// </summary>
+    AircraftParts,
+
+    /// <summary>
+    /// Oxygen
+    /// </summary>
+    Oxygen,
+
+    /// <summary>
+    /// De-fuel
+    /// </summary>
+    DeFuel,
+
+    /// <summary>
+    /// Re-service
+    /// </summary>
+    ReService,
+
+    /// <summary>
+    /// Static dissipater additive
+    /// </summary>
+    StaticDissipaterAdditive,
+
+    /// <summary>
+    /// Corrosion inhibitor
+    /// </summary>
+    CorrosionInhibitor,
+
+    /// <summary>
+    /// Airport fees
+    /// </summary>
+    AirportFees,
+
+    /// <summary>
+    /// Overtime fees
+    /// </summary>
+    OvertimeFees,
+
+    /// <summary>
+    /// IT bladder
+    /// </summary>
+    ItBladder,
+
+    /// <summary>
+    /// Ground equipment service fees
+    /// </summary>
+    GroundEquipmentServiceFees,
+
+    /// <summary>
+    /// Secure fees
+    /// </summary>
+    SecureFees,
+
+    /// <summary>
+    /// Flow fee
+    /// </summary>
+    FlowFee,
+
+    /// <summary>
+    /// General automotive merchandise
+    /// </summary>
+    GeneralAutomotiveMerchandise,
+
+    /// <summary>
+    /// Oil filter
+    /// </summary>
+    OilFilter,
+
+    /// <summary>
+    /// Work order
+    /// </summary>
+    WorkOrder,
+
+    /// <summary>
+    /// Antifreeze
+    /// </summary>
+    AntiFreeze,
+
+    /// <summary>
+    /// Washer fluid
+    /// </summary>
+    WasherFluid,
+
+    /// <summary>
+    /// Brake fluid
+    /// </summary>
+    BrakeFluid,
+
+    /// <summary>
+    /// Federal excise tax on tires
+    /// </summary>
+    FederalExciseTaxTires,
+
+    /// <summary>
+    /// Tire rotation
+    /// </summary>
+    TireRotation,
+
+    /// <summary>
+    /// Lube
+    /// </summary>
+    Lube,
+
+    /// <summary>
+    /// Inspection
+    /// </summary>
+    Inspection,
+
+    /// <summary>
+    /// Labor
+    /// </summary>
+    Labor,
+
+    /// <summary>
+    /// Towing
+    /// </summary>
+    Towing,
+
+    /// <summary>
+    /// Road service
+    /// </summary>
+    RoadService,
+
+    /// <summary>
+    /// Vehicle parts
+    /// </summary>
+    VehicleParts,
+
+    /// <summary>
+    /// Preventative maintenance
+    /// </summary>
+    PreventativeMaintenance,
+
+    /// <summary>
+    /// Air conditioning service
+    /// </summary>
+    AirConditioningService,
+
+    /// <summary>
+    /// Exhaust service
+    /// </summary>
+    ExhaustService,
+
+    /// <summary>
+    /// Body work
+    /// </summary>
+    BodyWork,
+
+    /// <summary>
+    /// Synthetic oil
+    /// </summary>
+    SyntheticOil,
+
+    /// <summary>
+    /// Lamps
+    /// </summary>
+    Lamps,
+
+    /// <summary>
+    /// Wipers
+    /// </summary>
+    Wipers,
+
+    /// <summary>
+    /// Hoses
+    /// </summary>
+    Hoses,
+
+    /// <summary>
+    /// Tire-related services, such as wheel balancing and valve stems
+    /// </summary>
+    TireRelatedWheelBalanceValveStem,
+
+    /// <summary>
+    /// Service package
+    /// </summary>
+    ServicePackage,
+
+    /// <summary>
+    /// Vehicle parking
+    /// </summary>
+    VehicleParking,
+
+    /// <summary>
+    /// Truck tank cleaning
+    /// </summary>
+    TruckTankCleaning,
+
+    /// <summary>
+    /// Other lubricants
+    /// </summary>
+    OtherLubricants,
+
+    /// <summary>
+    /// Injected vehicle fuel additives or treatment
+    /// </summary>
+    VehicleFuelAdditivesTreatmentInjected,
+
+    /// <summary>
+    /// Vehicle rental
+    /// </summary>
+    VehicleRental,
+
+    /// <summary>
+    /// Air filter
+    /// </summary>
+    AirFilter,
+
+    /// <summary>
+    /// Vehicle preparation
+    /// </summary>
+    VehiclePreparation,
+
+    /// <summary>
+    /// Fuel system
+    /// </summary>
+    FuelSystem,
+
+    /// <summary>
+    /// Miscellaneous vehicle products and services
+    /// </summary>
+    MiscellaneousVehicleProductsServices,
+
+    /// <summary>
+    /// General dispensed beverage
+    /// </summary>
+    GeneralDispensedBeverage,
+
+    /// <summary>
+    /// Hot dispensed beverages
+    /// </summary>
+    HotDispensedBeverages,
+
+    /// <summary>
+    /// Cold dispensed beverages
+    /// </summary>
+    ColdDispensedBeverages,
+
+    /// <summary>
+    /// Frozen dispensed beverages
+    /// </summary>
+    FrozenDispensedBeverages,
+
+    /// <summary>
+    /// Other dispensed beverages
+    /// </summary>
+    OtherDispensedBeverages,
+
+    /// <summary>
+    /// General snacks
+    /// </summary>
+    GeneralSnacks,
+
+    /// <summary>
+    /// Salty snacks
+    /// </summary>
+    SaltySnacks,
+
+    /// <summary>
+    /// Alternative snacks
+    /// </summary>
+    AlternativeSnacks,
+
+    /// <summary>
+    /// Packaged sweet snacks
+    /// </summary>
+    SweetSnacksPackaged,
+
+    /// <summary>
+    /// General candy
+    /// </summary>
+    GeneralCandy,
+
+    /// <summary>
+    /// Fluid milk products
+    /// </summary>
+    FluidMilkProducts,
+
+    /// <summary>
+    /// Packaged ice cream and novelties
+    /// </summary>
+    PackagedIceCreamNovelties,
+
+    /// <summary>
+    /// Other dairy
+    /// </summary>
+    OtherDairy,
+
+    /// <summary>
+    /// Edible groceries
+    /// </summary>
+    GroceriesEdible,
+
+    /// <summary>
+    /// Non-edible groceries
+    /// </summary>
+    GroceriesNonEdible,
+
+    /// <summary>
+    /// Perishable groceries
+    /// </summary>
+    GroceriesPerishable,
+
+    /// <summary>
+    /// Packaged bread
+    /// </summary>
+    BreadPackaged,
+
+    /// <summary>
+    /// Frozen foods
+    /// </summary>
+    FrozenFoods,
+
+    /// <summary>
+    /// General alcohol
+    /// </summary>
+    GeneralAlcohol,
+
+    /// <summary>
+    /// Non-alcoholic beer
+    /// </summary>
+    BeerNonAlcoholic,
+
+    /// <summary>
+    /// Wine
+    /// </summary>
+    Wine,
+
+    /// <summary>
+    /// Liquor
+    /// </summary>
+    Liquor,
+
+    /// <summary>
+    /// General deli
+    /// </summary>
+    GeneralDeli,
+
+    /// <summary>
+    /// Packaged sandwiches and deli products
+    /// </summary>
+    PackagedSandwichesDeliProducts,
+
+    /// <summary>
+    /// Prepared foods
+    /// </summary>
+    PreparedFoods,
+
+    /// <summary>
+    /// Deli items
+    /// </summary>
+    DeliItems,
+
+    /// <summary>
+    /// General food service
+    /// </summary>
+    GeneralFoodservice,
+
+    /// <summary>
+    /// General lottery
+    /// </summary>
+    GeneralLottery,
+
+    /// <summary>
+    /// Instant lottery
+    /// </summary>
+    LotteryInstant,
+
+    /// <summary>
+    /// Online lottery
+    /// </summary>
+    LotteryOnline,
+
+    /// <summary>
+    /// Other lottery
+    /// </summary>
+    LotteryOther,
+
+    /// <summary>
+    /// General money order
+    /// </summary>
+    GeneralMoneyOrder,
+
+    /// <summary>
+    /// Vendor payment money order
+    /// </summary>
+    MoneyOrderVendorPayment,
+
+    /// <summary>
+    /// Payroll check money order
+    /// </summary>
+    MoneyOrderPayrollCheck,
+
+    /// <summary>
+    /// Gift certificate money order
+    /// </summary>
+    MoneyOrderGiftCertificate,
+
+    /// <summary>
+    /// Refund check money order
+    /// </summary>
+    MoneyOrderRefundCheck,
+
+    /// <summary>
+    /// Official check money order
+    /// </summary>
+    MoneyOrderOfficialCheck,
+
+    /// <summary>
+    /// Rebate check money order
+    /// </summary>
+    MoneyOrderRebateCheck,
+
+    /// <summary>
+    /// Dividend check money order
+    /// </summary>
+    MoneyOrderDividendCheck,
+
+    /// <summary>
+    /// Utility check money order
+    /// </summary>
+    MoneyOrderUtilityCheck,
+
+    /// <summary>
+    /// General store service
+    /// </summary>
+    GeneralStoreService,
+
+    /// <summary>
+    /// Home delivery
+    /// </summary>
+    HomeDelivery,
+
+    /// <summary>
+    /// Prepaid card purchase
+    /// </summary>
+    PrepaidCardsPurchase,
+
+    /// <summary>
+    /// Prepaid card activation or recharge
+    /// </summary>
+    PrepaidCardsActivationRecharge,
+
+    /// <summary>
+    /// Membership or loyalty
+    /// </summary>
+    MembershipLoyalty,
+
+    /// <summary>
+    /// General publications
+    /// </summary>
+    GeneralPublications,
+
+    /// <summary>
+    /// PIN activation of a prepaid card
+    /// </summary>
+    PinActivatePrepaidCard,
+
+    /// <summary>
+    /// PIN return of a prepaid card
+    /// </summary>
+    PinReturnPrepaidCard,
+
+    /// <summary>
+    /// Enable device or handset unlock
+    /// </summary>
+    EnableDeviceHandsetUnlock,
+
+    /// <summary>
+    /// Disable device or handset lock
+    /// </summary>
+    DisableDeviceHandsetLock,
+
+    /// <summary>
+    /// Third-party prepaid card activation
+    /// </summary>
+    ThirdPartyPrepaidCardActivate,
+
+    /// <summary>
+    /// Third-party prepaid card reload
+    /// </summary>
+    ThirdPartyPrepaidCardReload,
+
+    /// <summary>
+    /// Financial prepaid card activation
+    /// </summary>
+    FinancialPrepaidCardActivate,
+
+    /// <summary>
+    /// Financial prepaid card reload
+    /// </summary>
+    FinancialPrepaidCardReload,
+
+    /// <summary>
+    /// Proprietary prepaid card activation
+    /// </summary>
+    ProprietaryPrepaidCardActivate,
+
+    /// <summary>
+    /// Proprietary prepaid card reload
+    /// </summary>
+    ProprietaryPrepaidCardReload,
+
+    /// <summary>
+    /// General purpose card activation
+    /// </summary>
+    GeneralPurposeActivate,
+
+    /// <summary>
+    /// General purpose card reload
+    /// </summary>
+    GeneralPurposeReload,
+
+    /// <summary>
+    /// Real-time recharge
+    /// </summary>
+    RealTimeRecharge,
+
+    /// <summary>
+    /// Wireless real-time recharge
+    /// </summary>
+    WirelessRealTimeRecharge,
+
+    /// <summary>
+    /// Single payee bill pay
+    /// </summary>
+    SinglePayeeBillPay,
+
+    /// <summary>
+    /// Multiple payee bill pay
+    /// </summary>
+    MultiplePayeeBillPay,
+
+    /// <summary>
+    /// Packaged diesel exhaust fluid
+    /// </summary>
+    PackagedDieselExhaustFluid,
+
+    /// <summary>
+    /// Packaged B99 biodiesel
+    /// </summary>
+    PackagedB99,
+
+    /// <summary>
+    /// Packaged B100 biodiesel
+    /// </summary>
+    PackagedB100,
+
+    /// <summary>
+    /// Packaged additive
+    /// </summary>
+    PackagedAdditive,
+
+    /// <summary>
+    /// Packaged kerosene
+    /// </summary>
+    PackagedKerosene,
+
+    /// <summary>
+    /// Packaged propane
+    /// </summary>
+    PackagedPropane,
+
+    /// <summary>
+    /// Miscellaneous packaged fuels
+    /// </summary>
+    MiscellaneousPackagedFuels,
+
+    /// <summary>
+    /// Marine service
+    /// </summary>
+    MarineService,
+
+    /// <summary>
+    /// Marine labor
+    /// </summary>
+    MarineLabor,
+
+    /// <summary>
+    /// Marine work order
+    /// </summary>
+    MarineWorkOrder,
+
+    /// <summary>
+    /// Launch fee
+    /// </summary>
+    LaunchFee,
+
+    /// <summary>
+    /// Slip rental
+    /// </summary>
+    SlipRental,
+
+    /// <summary>
+    /// Miscellaneous marine products and services
+    /// </summary>
+    MiscellaneousMarineProductsServices,
+
+    /// <summary>
+    /// Scales
+    /// </summary>
+    Scales,
+
+    /// <summary>
+    /// Shower
+    /// </summary>
+    Shower,
+
+    /// <summary>
+    /// Tire repair
+    /// </summary>
+    TireRepair,
+
+    /// <summary>
+    /// Lodging
+    /// </summary>
+    Lodging,
+
+    /// <summary>
+    /// Wash out
+    /// </summary>
+    WashOut,
+
+    /// <summary>
+    /// Trailer wash
+    /// </summary>
+    TrailerWash,
+
+    /// <summary>
+    /// Recreational vehicle dump fee
+    /// </summary>
+    RecreationalVehicleDumpFee,
+
+    /// <summary>
+    /// Electric vehicle charging fee
+    /// </summary>
+    ElectricVehicleChargingFee,
+
+    /// <summary>
+    /// Electric vehicle battery exchanges
+    /// </summary>
+    ElectricVehicleBatteryExchanges,
+
+    /// <summary>
+    /// Toll payments
+    /// </summary>
+    TollPayments,
+
+    /// <summary>
+    /// Self service car wash
+    /// </summary>
+    SelfServiceCarWash,
+
+    /// <summary>
+    /// Car care and detailing
+    /// </summary>
+    CarCareDetailing,
+
+    /// <summary>
+    /// Cannabidiol
+    /// </summary>
+    Cannabidiol,
+
+    /// <summary>
+    /// Discount
+    /// </summary>
+    Discount,
+
+    /// <summary>
+    /// Coupon
+    /// </summary>
+    Coupon,
+
+    /// <summary>
+    /// Instant lottery pay out
+    /// </summary>
+    LotteryPayOutInstant,
+
+    /// <summary>
+    /// Online lottery pay out
+    /// </summary>
+    LotteryPayOutOnline,
+
+    /// <summary>
+    /// Other lottery pay out
+    /// </summary>
+    LotteryPayOutOther,
+
+    /// <summary>
+    /// Split tender
+    /// </summary>
+    SplitTender,
+
+    /// <summary>
+    /// Tax discount or forgiven tax
+    /// </summary>
+    TaxDiscountForgiven,
+
+    /// <summary>
+    /// Local discount
+    /// </summary>
+    LocalDiscount,
+
+    /// <summary>
+    /// Point-of-sale loyalty reserved discount
+    /// </summary>
+    PointOfSaleLoyaltyReservedDiscount,
+
+    /// <summary>
+    /// Bottle deposit refund
+    /// </summary>
+    BottleDepositRefund,
+
+    /// <summary>
+    /// Miscellaneous negative administrative item
+    /// </summary>
+    MiscellaneousNegativeAdministrative,
+
+    /// <summary>
+    /// Tax
+    /// </summary>
+    Tax,
+
+    /// <summary>
+    /// Cash back
+    /// </summary>
+    CashBack,
+
+    /// <summary>
+    /// Cash back fee
+    /// </summary>
+    CashBackFee,
+
+    /// <summary>
+    /// Fee
+    /// </summary>
+    Fee,
+
+    /// <summary>
+    /// Miscellaneous aviation tax
+    /// </summary>
+    MiscellaneousAviationTax,
+
+    /// <summary>
+    /// Canadian Goods and Services Tax, Harmonized Sales Tax, or value-added tax
+    /// </summary>
+    CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax,
+
+    /// <summary>
+    /// Canadian Provincial Sales Tax, Quebec Sales Tax, or value-added tax
+    /// </summary>
+    CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax,
+
+    /// <summary>
+    /// Canadian SWT rate
+    /// </summary>
+    SwtRateCanadian,
+
+    /// <summary>
+    /// Jet fuel federal excise tax
+    /// </summary>
+    JetFederalExciseTax,
+
+    /// <summary>
+    /// Aviation gasoline federal excise tax
+    /// </summary>
+    AviationGasolineFederalExciseTax,
+
+    /// <summary>
+    /// Charity
+    /// </summary>
+    Charity,
+
+    /// <summary>
+    /// Gratuity
+    /// </summary>
+    Gratuity,
+
+    /// <summary>
+    /// Bottle deposit
+    /// </summary>
+    BottleDeposit,
+
+    /// <summary>
+    /// Miscellaneous administrative item
+    /// </summary>
+    MiscellaneousAdministrative,
+
+    /// <summary>
+    /// General merchandise
+    /// </summary>
+    GeneralMerchandise,
+
+    /// <summary>
+    /// General ice
+    /// </summary>
+    GeneralIce,
+
+    /// <summary>
+    /// General tobacco
+    /// </summary>
+    GeneralTobacco,
+
+    /// <summary>
+    /// Cigarettes
+    /// </summary>
+    Cigarettes,
+
+    /// <summary>
+    /// Other tobacco
+    /// </summary>
+    TobaccoOther,
+
+    /// <summary>
+    /// General packaged beverage
+    /// </summary>
+    GeneralPackagedBeverage,
+
+    /// <summary>
+    /// Non-alcoholic packaged beverages
+    /// </summary>
+    PackagedBeveragesNonAlcoholic,
+
+    /// <summary>
+    /// Packaged juice
+    /// </summary>
+    PackagedJuice,
+
+    /// <summary>
+    /// Other packaged beverages
+    /// </summary>
+    OtherPackagedBeverages,
+
+    /// <summary>
+    /// Unknown
+    /// </summary>
+    Unknown,
+}
+
+sealed class NonFuelProductCodeConverter : JsonConverter<NonFuelProductCode>
+{
+    public override NonFuelProductCode Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "motor_oil" => NonFuelProductCode.MotorOil,
+            "oil_change" => NonFuelProductCode.OilChange,
+            "engine_service" => NonFuelProductCode.EngineService,
+            "transmission_service" => NonFuelProductCode.TransmissionService,
+            "brake_service" => NonFuelProductCode.BrakeService,
+            "repairs" => NonFuelProductCode.Repairs,
+            "tires_batteries_and_accessories" => NonFuelProductCode.TiresBatteriesAndAccessories,
+            "tires" => NonFuelProductCode.Tires,
+            "batteries" => NonFuelProductCode.Batteries,
+            "vehicle_accessories" => NonFuelProductCode.VehicleAccessories,
+            "vehicle_glass" => NonFuelProductCode.VehicleGlass,
+            "car_wash" => NonFuelProductCode.CarWash,
+            "de_icing" => NonFuelProductCode.DeIcing,
+            "auxiliary_power_unit_or_aircraft_jump_seat" =>
+                NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat,
+            "hangar_fee" => NonFuelProductCode.HangarFee,
+            "landing_fee" => NonFuelProductCode.LandingFee,
+            "ramp_fees" => NonFuelProductCode.RampFees,
+            "call_out_fee" => NonFuelProductCode.CallOutFee,
+            "aircraft_rental" => NonFuelProductCode.AircraftRental,
+            "instruction_fee" => NonFuelProductCode.InstructionFee,
+            "miscellaneous_aviation_products_services" =>
+                NonFuelProductCode.MiscellaneousAviationProductsServices,
+            "flight_planning_fees" => NonFuelProductCode.FlightPlanningFees,
+            "weather_fees" => NonFuelProductCode.WeatherFees,
+            "charter_fee" => NonFuelProductCode.CharterFee,
+            "aircraft_ground_hauling" => NonFuelProductCode.AircraftGroundHauling,
+            "communication_fee" => NonFuelProductCode.CommunicationFee,
+            "aircraft_cleaning" => NonFuelProductCode.AircraftCleaning,
+            "cargo_handling" => NonFuelProductCode.CargoHandling,
+            "aircraft_accessories" => NonFuelProductCode.AircraftAccessories,
+            "avionics" => NonFuelProductCode.Avionics,
+            "aircraft_maintenance" => NonFuelProductCode.AircraftMaintenance,
+            "aircraft_fuel_additive" => NonFuelProductCode.AircraftFuelAdditive,
+            "catering" => NonFuelProductCode.Catering,
+            "general_health_beauty_care" => NonFuelProductCode.GeneralHealthBeautyCare,
+            "general_grocery" => NonFuelProductCode.GeneralGrocery,
+            "soda" => NonFuelProductCode.Soda,
+            "beer_alcoholic" => NonFuelProductCode.BeerAlcoholic,
+            "general_dairy" => NonFuelProductCode.GeneralDairy,
+            "miscellaneous" => NonFuelProductCode.Miscellaneous,
+            "sales_tax" => NonFuelProductCode.SalesTax,
+            "storage" => NonFuelProductCode.Storage,
+            "aircraft_ground_power_unit" => NonFuelProductCode.AircraftGroundPowerUnit,
+            "aircraft_labor" => NonFuelProductCode.AircraftLabor,
+            "aircraft_work_order" => NonFuelProductCode.AircraftWorkOrder,
+            "aircraft_service" => NonFuelProductCode.AircraftService,
+            "transportation" => NonFuelProductCode.Transportation,
+            "flight_plans_weather_brief" => NonFuelProductCode.FlightPlansWeatherBrief,
+            "pilot_supplies" => NonFuelProductCode.PilotSupplies,
+            "aircraft_parking_fees" => NonFuelProductCode.AircraftParkingFees,
+            "aircraft_tie_down_fees" => NonFuelProductCode.AircraftTieDownFees,
+            "aircraft_sanitation_fees" => NonFuelProductCode.AircraftSanitationFees,
+            "aircraft_parts" => NonFuelProductCode.AircraftParts,
+            "oxygen" => NonFuelProductCode.Oxygen,
+            "de_fuel" => NonFuelProductCode.DeFuel,
+            "re_service" => NonFuelProductCode.ReService,
+            "static_dissipater_additive" => NonFuelProductCode.StaticDissipaterAdditive,
+            "corrosion_inhibitor" => NonFuelProductCode.CorrosionInhibitor,
+            "airport_fees" => NonFuelProductCode.AirportFees,
+            "overtime_fees" => NonFuelProductCode.OvertimeFees,
+            "it_bladder" => NonFuelProductCode.ItBladder,
+            "ground_equipment_service_fees" => NonFuelProductCode.GroundEquipmentServiceFees,
+            "secure_fees" => NonFuelProductCode.SecureFees,
+            "flow_fee" => NonFuelProductCode.FlowFee,
+            "general_automotive_merchandise" => NonFuelProductCode.GeneralAutomotiveMerchandise,
+            "oil_filter" => NonFuelProductCode.OilFilter,
+            "work_order" => NonFuelProductCode.WorkOrder,
+            "anti_freeze" => NonFuelProductCode.AntiFreeze,
+            "washer_fluid" => NonFuelProductCode.WasherFluid,
+            "brake_fluid" => NonFuelProductCode.BrakeFluid,
+            "federal_excise_tax_tires" => NonFuelProductCode.FederalExciseTaxTires,
+            "tire_rotation" => NonFuelProductCode.TireRotation,
+            "lube" => NonFuelProductCode.Lube,
+            "inspection" => NonFuelProductCode.Inspection,
+            "labor" => NonFuelProductCode.Labor,
+            "towing" => NonFuelProductCode.Towing,
+            "road_service" => NonFuelProductCode.RoadService,
+            "vehicle_parts" => NonFuelProductCode.VehicleParts,
+            "preventative_maintenance" => NonFuelProductCode.PreventativeMaintenance,
+            "air_conditioning_service" => NonFuelProductCode.AirConditioningService,
+            "exhaust_service" => NonFuelProductCode.ExhaustService,
+            "body_work" => NonFuelProductCode.BodyWork,
+            "synthetic_oil" => NonFuelProductCode.SyntheticOil,
+            "lamps" => NonFuelProductCode.Lamps,
+            "wipers" => NonFuelProductCode.Wipers,
+            "hoses" => NonFuelProductCode.Hoses,
+            "tire_related_wheel_balance_valve_stem" =>
+                NonFuelProductCode.TireRelatedWheelBalanceValveStem,
+            "service_package" => NonFuelProductCode.ServicePackage,
+            "vehicle_parking" => NonFuelProductCode.VehicleParking,
+            "truck_tank_cleaning" => NonFuelProductCode.TruckTankCleaning,
+            "other_lubricants" => NonFuelProductCode.OtherLubricants,
+            "vehicle_fuel_additives_treatment_injected" =>
+                NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected,
+            "vehicle_rental" => NonFuelProductCode.VehicleRental,
+            "air_filter" => NonFuelProductCode.AirFilter,
+            "vehicle_preparation" => NonFuelProductCode.VehiclePreparation,
+            "fuel_system" => NonFuelProductCode.FuelSystem,
+            "miscellaneous_vehicle_products_services" =>
+                NonFuelProductCode.MiscellaneousVehicleProductsServices,
+            "general_dispensed_beverage" => NonFuelProductCode.GeneralDispensedBeverage,
+            "hot_dispensed_beverages" => NonFuelProductCode.HotDispensedBeverages,
+            "cold_dispensed_beverages" => NonFuelProductCode.ColdDispensedBeverages,
+            "frozen_dispensed_beverages" => NonFuelProductCode.FrozenDispensedBeverages,
+            "other_dispensed_beverages" => NonFuelProductCode.OtherDispensedBeverages,
+            "general_snacks" => NonFuelProductCode.GeneralSnacks,
+            "salty_snacks" => NonFuelProductCode.SaltySnacks,
+            "alternative_snacks" => NonFuelProductCode.AlternativeSnacks,
+            "sweet_snacks_packaged" => NonFuelProductCode.SweetSnacksPackaged,
+            "general_candy" => NonFuelProductCode.GeneralCandy,
+            "fluid_milk_products" => NonFuelProductCode.FluidMilkProducts,
+            "packaged_ice_cream_novelties" => NonFuelProductCode.PackagedIceCreamNovelties,
+            "other_dairy" => NonFuelProductCode.OtherDairy,
+            "groceries_edible" => NonFuelProductCode.GroceriesEdible,
+            "groceries_non_edible" => NonFuelProductCode.GroceriesNonEdible,
+            "groceries_perishable" => NonFuelProductCode.GroceriesPerishable,
+            "bread_packaged" => NonFuelProductCode.BreadPackaged,
+            "frozen_foods" => NonFuelProductCode.FrozenFoods,
+            "general_alcohol" => NonFuelProductCode.GeneralAlcohol,
+            "beer_non_alcoholic" => NonFuelProductCode.BeerNonAlcoholic,
+            "wine" => NonFuelProductCode.Wine,
+            "liquor" => NonFuelProductCode.Liquor,
+            "general_deli" => NonFuelProductCode.GeneralDeli,
+            "packaged_sandwiches_deli_products" =>
+                NonFuelProductCode.PackagedSandwichesDeliProducts,
+            "prepared_foods" => NonFuelProductCode.PreparedFoods,
+            "deli_items" => NonFuelProductCode.DeliItems,
+            "general_foodservice" => NonFuelProductCode.GeneralFoodservice,
+            "general_lottery" => NonFuelProductCode.GeneralLottery,
+            "lottery_instant" => NonFuelProductCode.LotteryInstant,
+            "lottery_online" => NonFuelProductCode.LotteryOnline,
+            "lottery_other" => NonFuelProductCode.LotteryOther,
+            "general_money_order" => NonFuelProductCode.GeneralMoneyOrder,
+            "money_order_vendor_payment" => NonFuelProductCode.MoneyOrderVendorPayment,
+            "money_order_payroll_check" => NonFuelProductCode.MoneyOrderPayrollCheck,
+            "money_order_gift_certificate" => NonFuelProductCode.MoneyOrderGiftCertificate,
+            "money_order_refund_check" => NonFuelProductCode.MoneyOrderRefundCheck,
+            "money_order_official_check" => NonFuelProductCode.MoneyOrderOfficialCheck,
+            "money_order_rebate_check" => NonFuelProductCode.MoneyOrderRebateCheck,
+            "money_order_dividend_check" => NonFuelProductCode.MoneyOrderDividendCheck,
+            "money_order_utility_check" => NonFuelProductCode.MoneyOrderUtilityCheck,
+            "general_store_service" => NonFuelProductCode.GeneralStoreService,
+            "home_delivery" => NonFuelProductCode.HomeDelivery,
+            "prepaid_cards_purchase" => NonFuelProductCode.PrepaidCardsPurchase,
+            "prepaid_cards_activation_recharge" =>
+                NonFuelProductCode.PrepaidCardsActivationRecharge,
+            "membership_loyalty" => NonFuelProductCode.MembershipLoyalty,
+            "general_publications" => NonFuelProductCode.GeneralPublications,
+            "pin_activate_prepaid_card" => NonFuelProductCode.PinActivatePrepaidCard,
+            "pin_return_prepaid_card" => NonFuelProductCode.PinReturnPrepaidCard,
+            "enable_device_handset_unlock" => NonFuelProductCode.EnableDeviceHandsetUnlock,
+            "disable_device_handset_lock" => NonFuelProductCode.DisableDeviceHandsetLock,
+            "third_party_prepaid_card_activate" => NonFuelProductCode.ThirdPartyPrepaidCardActivate,
+            "third_party_prepaid_card_reload" => NonFuelProductCode.ThirdPartyPrepaidCardReload,
+            "financial_prepaid_card_activate" => NonFuelProductCode.FinancialPrepaidCardActivate,
+            "financial_prepaid_card_reload" => NonFuelProductCode.FinancialPrepaidCardReload,
+            "proprietary_prepaid_card_activate" =>
+                NonFuelProductCode.ProprietaryPrepaidCardActivate,
+            "proprietary_prepaid_card_reload" => NonFuelProductCode.ProprietaryPrepaidCardReload,
+            "general_purpose_activate" => NonFuelProductCode.GeneralPurposeActivate,
+            "general_purpose_reload" => NonFuelProductCode.GeneralPurposeReload,
+            "real_time_recharge" => NonFuelProductCode.RealTimeRecharge,
+            "wireless_real_time_recharge" => NonFuelProductCode.WirelessRealTimeRecharge,
+            "single_payee_bill_pay" => NonFuelProductCode.SinglePayeeBillPay,
+            "multiple_payee_bill_pay" => NonFuelProductCode.MultiplePayeeBillPay,
+            "packaged_diesel_exhaust_fluid" => NonFuelProductCode.PackagedDieselExhaustFluid,
+            "packaged_b99" => NonFuelProductCode.PackagedB99,
+            "packaged_b100" => NonFuelProductCode.PackagedB100,
+            "packaged_additive" => NonFuelProductCode.PackagedAdditive,
+            "packaged_kerosene" => NonFuelProductCode.PackagedKerosene,
+            "packaged_propane" => NonFuelProductCode.PackagedPropane,
+            "miscellaneous_packaged_fuels" => NonFuelProductCode.MiscellaneousPackagedFuels,
+            "marine_service" => NonFuelProductCode.MarineService,
+            "marine_labor" => NonFuelProductCode.MarineLabor,
+            "marine_work_order" => NonFuelProductCode.MarineWorkOrder,
+            "launch_fee" => NonFuelProductCode.LaunchFee,
+            "slip_rental" => NonFuelProductCode.SlipRental,
+            "miscellaneous_marine_products_services" =>
+                NonFuelProductCode.MiscellaneousMarineProductsServices,
+            "scales" => NonFuelProductCode.Scales,
+            "shower" => NonFuelProductCode.Shower,
+            "tire_repair" => NonFuelProductCode.TireRepair,
+            "lodging" => NonFuelProductCode.Lodging,
+            "wash_out" => NonFuelProductCode.WashOut,
+            "trailer_wash" => NonFuelProductCode.TrailerWash,
+            "recreational_vehicle_dump_fee" => NonFuelProductCode.RecreationalVehicleDumpFee,
+            "electric_vehicle_charging_fee" => NonFuelProductCode.ElectricVehicleChargingFee,
+            "electric_vehicle_battery_exchanges" =>
+                NonFuelProductCode.ElectricVehicleBatteryExchanges,
+            "toll_payments" => NonFuelProductCode.TollPayments,
+            "self_service_car_wash" => NonFuelProductCode.SelfServiceCarWash,
+            "car_care_detailing" => NonFuelProductCode.CarCareDetailing,
+            "cannabidiol" => NonFuelProductCode.Cannabidiol,
+            "discount" => NonFuelProductCode.Discount,
+            "coupon" => NonFuelProductCode.Coupon,
+            "lottery_pay_out_instant" => NonFuelProductCode.LotteryPayOutInstant,
+            "lottery_pay_out_online" => NonFuelProductCode.LotteryPayOutOnline,
+            "lottery_pay_out_other" => NonFuelProductCode.LotteryPayOutOther,
+            "split_tender" => NonFuelProductCode.SplitTender,
+            "tax_discount_forgiven" => NonFuelProductCode.TaxDiscountForgiven,
+            "local_discount" => NonFuelProductCode.LocalDiscount,
+            "point_of_sale_loyalty_reserved_discount" =>
+                NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount,
+            "bottle_deposit_refund" => NonFuelProductCode.BottleDepositRefund,
+            "miscellaneous_negative_administrative" =>
+                NonFuelProductCode.MiscellaneousNegativeAdministrative,
+            "tax" => NonFuelProductCode.Tax,
+            "cash_back" => NonFuelProductCode.CashBack,
+            "cash_back_fee" => NonFuelProductCode.CashBackFee,
+            "fee" => NonFuelProductCode.Fee,
+            "miscellaneous_aviation_tax" => NonFuelProductCode.MiscellaneousAviationTax,
+            "canadian_goods_and_services_tax_or_harmonized_sales_tax_or_value_added_tax" =>
+                NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax,
+            "canadian_provincial_sales_tax_or_quebec_sales_tax_or_value_added_tax" =>
+                NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax,
+            "swt_rate_canadian" => NonFuelProductCode.SwtRateCanadian,
+            "jet_federal_excise_tax" => NonFuelProductCode.JetFederalExciseTax,
+            "aviation_gasoline_federal_excise_tax" =>
+                NonFuelProductCode.AviationGasolineFederalExciseTax,
+            "charity" => NonFuelProductCode.Charity,
+            "gratuity" => NonFuelProductCode.Gratuity,
+            "bottle_deposit" => NonFuelProductCode.BottleDeposit,
+            "miscellaneous_administrative" => NonFuelProductCode.MiscellaneousAdministrative,
+            "general_merchandise" => NonFuelProductCode.GeneralMerchandise,
+            "general_ice" => NonFuelProductCode.GeneralIce,
+            "general_tobacco" => NonFuelProductCode.GeneralTobacco,
+            "cigarettes" => NonFuelProductCode.Cigarettes,
+            "tobacco_other" => NonFuelProductCode.TobaccoOther,
+            "general_packaged_beverage" => NonFuelProductCode.GeneralPackagedBeverage,
+            "packaged_beverages_non_alcoholic" => NonFuelProductCode.PackagedBeveragesNonAlcoholic,
+            "packaged_juice" => NonFuelProductCode.PackagedJuice,
+            "other_packaged_beverages" => NonFuelProductCode.OtherPackagedBeverages,
+            "unknown" => NonFuelProductCode.Unknown,
+            _ => (NonFuelProductCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        NonFuelProductCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                NonFuelProductCode.MotorOil => "motor_oil",
+                NonFuelProductCode.OilChange => "oil_change",
+                NonFuelProductCode.EngineService => "engine_service",
+                NonFuelProductCode.TransmissionService => "transmission_service",
+                NonFuelProductCode.BrakeService => "brake_service",
+                NonFuelProductCode.Repairs => "repairs",
+                NonFuelProductCode.TiresBatteriesAndAccessories =>
+                    "tires_batteries_and_accessories",
+                NonFuelProductCode.Tires => "tires",
+                NonFuelProductCode.Batteries => "batteries",
+                NonFuelProductCode.VehicleAccessories => "vehicle_accessories",
+                NonFuelProductCode.VehicleGlass => "vehicle_glass",
+                NonFuelProductCode.CarWash => "car_wash",
+                NonFuelProductCode.DeIcing => "de_icing",
+                NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat =>
+                    "auxiliary_power_unit_or_aircraft_jump_seat",
+                NonFuelProductCode.HangarFee => "hangar_fee",
+                NonFuelProductCode.LandingFee => "landing_fee",
+                NonFuelProductCode.RampFees => "ramp_fees",
+                NonFuelProductCode.CallOutFee => "call_out_fee",
+                NonFuelProductCode.AircraftRental => "aircraft_rental",
+                NonFuelProductCode.InstructionFee => "instruction_fee",
+                NonFuelProductCode.MiscellaneousAviationProductsServices =>
+                    "miscellaneous_aviation_products_services",
+                NonFuelProductCode.FlightPlanningFees => "flight_planning_fees",
+                NonFuelProductCode.WeatherFees => "weather_fees",
+                NonFuelProductCode.CharterFee => "charter_fee",
+                NonFuelProductCode.AircraftGroundHauling => "aircraft_ground_hauling",
+                NonFuelProductCode.CommunicationFee => "communication_fee",
+                NonFuelProductCode.AircraftCleaning => "aircraft_cleaning",
+                NonFuelProductCode.CargoHandling => "cargo_handling",
+                NonFuelProductCode.AircraftAccessories => "aircraft_accessories",
+                NonFuelProductCode.Avionics => "avionics",
+                NonFuelProductCode.AircraftMaintenance => "aircraft_maintenance",
+                NonFuelProductCode.AircraftFuelAdditive => "aircraft_fuel_additive",
+                NonFuelProductCode.Catering => "catering",
+                NonFuelProductCode.GeneralHealthBeautyCare => "general_health_beauty_care",
+                NonFuelProductCode.GeneralGrocery => "general_grocery",
+                NonFuelProductCode.Soda => "soda",
+                NonFuelProductCode.BeerAlcoholic => "beer_alcoholic",
+                NonFuelProductCode.GeneralDairy => "general_dairy",
+                NonFuelProductCode.Miscellaneous => "miscellaneous",
+                NonFuelProductCode.SalesTax => "sales_tax",
+                NonFuelProductCode.Storage => "storage",
+                NonFuelProductCode.AircraftGroundPowerUnit => "aircraft_ground_power_unit",
+                NonFuelProductCode.AircraftLabor => "aircraft_labor",
+                NonFuelProductCode.AircraftWorkOrder => "aircraft_work_order",
+                NonFuelProductCode.AircraftService => "aircraft_service",
+                NonFuelProductCode.Transportation => "transportation",
+                NonFuelProductCode.FlightPlansWeatherBrief => "flight_plans_weather_brief",
+                NonFuelProductCode.PilotSupplies => "pilot_supplies",
+                NonFuelProductCode.AircraftParkingFees => "aircraft_parking_fees",
+                NonFuelProductCode.AircraftTieDownFees => "aircraft_tie_down_fees",
+                NonFuelProductCode.AircraftSanitationFees => "aircraft_sanitation_fees",
+                NonFuelProductCode.AircraftParts => "aircraft_parts",
+                NonFuelProductCode.Oxygen => "oxygen",
+                NonFuelProductCode.DeFuel => "de_fuel",
+                NonFuelProductCode.ReService => "re_service",
+                NonFuelProductCode.StaticDissipaterAdditive => "static_dissipater_additive",
+                NonFuelProductCode.CorrosionInhibitor => "corrosion_inhibitor",
+                NonFuelProductCode.AirportFees => "airport_fees",
+                NonFuelProductCode.OvertimeFees => "overtime_fees",
+                NonFuelProductCode.ItBladder => "it_bladder",
+                NonFuelProductCode.GroundEquipmentServiceFees => "ground_equipment_service_fees",
+                NonFuelProductCode.SecureFees => "secure_fees",
+                NonFuelProductCode.FlowFee => "flow_fee",
+                NonFuelProductCode.GeneralAutomotiveMerchandise => "general_automotive_merchandise",
+                NonFuelProductCode.OilFilter => "oil_filter",
+                NonFuelProductCode.WorkOrder => "work_order",
+                NonFuelProductCode.AntiFreeze => "anti_freeze",
+                NonFuelProductCode.WasherFluid => "washer_fluid",
+                NonFuelProductCode.BrakeFluid => "brake_fluid",
+                NonFuelProductCode.FederalExciseTaxTires => "federal_excise_tax_tires",
+                NonFuelProductCode.TireRotation => "tire_rotation",
+                NonFuelProductCode.Lube => "lube",
+                NonFuelProductCode.Inspection => "inspection",
+                NonFuelProductCode.Labor => "labor",
+                NonFuelProductCode.Towing => "towing",
+                NonFuelProductCode.RoadService => "road_service",
+                NonFuelProductCode.VehicleParts => "vehicle_parts",
+                NonFuelProductCode.PreventativeMaintenance => "preventative_maintenance",
+                NonFuelProductCode.AirConditioningService => "air_conditioning_service",
+                NonFuelProductCode.ExhaustService => "exhaust_service",
+                NonFuelProductCode.BodyWork => "body_work",
+                NonFuelProductCode.SyntheticOil => "synthetic_oil",
+                NonFuelProductCode.Lamps => "lamps",
+                NonFuelProductCode.Wipers => "wipers",
+                NonFuelProductCode.Hoses => "hoses",
+                NonFuelProductCode.TireRelatedWheelBalanceValveStem =>
+                    "tire_related_wheel_balance_valve_stem",
+                NonFuelProductCode.ServicePackage => "service_package",
+                NonFuelProductCode.VehicleParking => "vehicle_parking",
+                NonFuelProductCode.TruckTankCleaning => "truck_tank_cleaning",
+                NonFuelProductCode.OtherLubricants => "other_lubricants",
+                NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected =>
+                    "vehicle_fuel_additives_treatment_injected",
+                NonFuelProductCode.VehicleRental => "vehicle_rental",
+                NonFuelProductCode.AirFilter => "air_filter",
+                NonFuelProductCode.VehiclePreparation => "vehicle_preparation",
+                NonFuelProductCode.FuelSystem => "fuel_system",
+                NonFuelProductCode.MiscellaneousVehicleProductsServices =>
+                    "miscellaneous_vehicle_products_services",
+                NonFuelProductCode.GeneralDispensedBeverage => "general_dispensed_beverage",
+                NonFuelProductCode.HotDispensedBeverages => "hot_dispensed_beverages",
+                NonFuelProductCode.ColdDispensedBeverages => "cold_dispensed_beverages",
+                NonFuelProductCode.FrozenDispensedBeverages => "frozen_dispensed_beverages",
+                NonFuelProductCode.OtherDispensedBeverages => "other_dispensed_beverages",
+                NonFuelProductCode.GeneralSnacks => "general_snacks",
+                NonFuelProductCode.SaltySnacks => "salty_snacks",
+                NonFuelProductCode.AlternativeSnacks => "alternative_snacks",
+                NonFuelProductCode.SweetSnacksPackaged => "sweet_snacks_packaged",
+                NonFuelProductCode.GeneralCandy => "general_candy",
+                NonFuelProductCode.FluidMilkProducts => "fluid_milk_products",
+                NonFuelProductCode.PackagedIceCreamNovelties => "packaged_ice_cream_novelties",
+                NonFuelProductCode.OtherDairy => "other_dairy",
+                NonFuelProductCode.GroceriesEdible => "groceries_edible",
+                NonFuelProductCode.GroceriesNonEdible => "groceries_non_edible",
+                NonFuelProductCode.GroceriesPerishable => "groceries_perishable",
+                NonFuelProductCode.BreadPackaged => "bread_packaged",
+                NonFuelProductCode.FrozenFoods => "frozen_foods",
+                NonFuelProductCode.GeneralAlcohol => "general_alcohol",
+                NonFuelProductCode.BeerNonAlcoholic => "beer_non_alcoholic",
+                NonFuelProductCode.Wine => "wine",
+                NonFuelProductCode.Liquor => "liquor",
+                NonFuelProductCode.GeneralDeli => "general_deli",
+                NonFuelProductCode.PackagedSandwichesDeliProducts =>
+                    "packaged_sandwiches_deli_products",
+                NonFuelProductCode.PreparedFoods => "prepared_foods",
+                NonFuelProductCode.DeliItems => "deli_items",
+                NonFuelProductCode.GeneralFoodservice => "general_foodservice",
+                NonFuelProductCode.GeneralLottery => "general_lottery",
+                NonFuelProductCode.LotteryInstant => "lottery_instant",
+                NonFuelProductCode.LotteryOnline => "lottery_online",
+                NonFuelProductCode.LotteryOther => "lottery_other",
+                NonFuelProductCode.GeneralMoneyOrder => "general_money_order",
+                NonFuelProductCode.MoneyOrderVendorPayment => "money_order_vendor_payment",
+                NonFuelProductCode.MoneyOrderPayrollCheck => "money_order_payroll_check",
+                NonFuelProductCode.MoneyOrderGiftCertificate => "money_order_gift_certificate",
+                NonFuelProductCode.MoneyOrderRefundCheck => "money_order_refund_check",
+                NonFuelProductCode.MoneyOrderOfficialCheck => "money_order_official_check",
+                NonFuelProductCode.MoneyOrderRebateCheck => "money_order_rebate_check",
+                NonFuelProductCode.MoneyOrderDividendCheck => "money_order_dividend_check",
+                NonFuelProductCode.MoneyOrderUtilityCheck => "money_order_utility_check",
+                NonFuelProductCode.GeneralStoreService => "general_store_service",
+                NonFuelProductCode.HomeDelivery => "home_delivery",
+                NonFuelProductCode.PrepaidCardsPurchase => "prepaid_cards_purchase",
+                NonFuelProductCode.PrepaidCardsActivationRecharge =>
+                    "prepaid_cards_activation_recharge",
+                NonFuelProductCode.MembershipLoyalty => "membership_loyalty",
+                NonFuelProductCode.GeneralPublications => "general_publications",
+                NonFuelProductCode.PinActivatePrepaidCard => "pin_activate_prepaid_card",
+                NonFuelProductCode.PinReturnPrepaidCard => "pin_return_prepaid_card",
+                NonFuelProductCode.EnableDeviceHandsetUnlock => "enable_device_handset_unlock",
+                NonFuelProductCode.DisableDeviceHandsetLock => "disable_device_handset_lock",
+                NonFuelProductCode.ThirdPartyPrepaidCardActivate =>
+                    "third_party_prepaid_card_activate",
+                NonFuelProductCode.ThirdPartyPrepaidCardReload => "third_party_prepaid_card_reload",
+                NonFuelProductCode.FinancialPrepaidCardActivate =>
+                    "financial_prepaid_card_activate",
+                NonFuelProductCode.FinancialPrepaidCardReload => "financial_prepaid_card_reload",
+                NonFuelProductCode.ProprietaryPrepaidCardActivate =>
+                    "proprietary_prepaid_card_activate",
+                NonFuelProductCode.ProprietaryPrepaidCardReload =>
+                    "proprietary_prepaid_card_reload",
+                NonFuelProductCode.GeneralPurposeActivate => "general_purpose_activate",
+                NonFuelProductCode.GeneralPurposeReload => "general_purpose_reload",
+                NonFuelProductCode.RealTimeRecharge => "real_time_recharge",
+                NonFuelProductCode.WirelessRealTimeRecharge => "wireless_real_time_recharge",
+                NonFuelProductCode.SinglePayeeBillPay => "single_payee_bill_pay",
+                NonFuelProductCode.MultiplePayeeBillPay => "multiple_payee_bill_pay",
+                NonFuelProductCode.PackagedDieselExhaustFluid => "packaged_diesel_exhaust_fluid",
+                NonFuelProductCode.PackagedB99 => "packaged_b99",
+                NonFuelProductCode.PackagedB100 => "packaged_b100",
+                NonFuelProductCode.PackagedAdditive => "packaged_additive",
+                NonFuelProductCode.PackagedKerosene => "packaged_kerosene",
+                NonFuelProductCode.PackagedPropane => "packaged_propane",
+                NonFuelProductCode.MiscellaneousPackagedFuels => "miscellaneous_packaged_fuels",
+                NonFuelProductCode.MarineService => "marine_service",
+                NonFuelProductCode.MarineLabor => "marine_labor",
+                NonFuelProductCode.MarineWorkOrder => "marine_work_order",
+                NonFuelProductCode.LaunchFee => "launch_fee",
+                NonFuelProductCode.SlipRental => "slip_rental",
+                NonFuelProductCode.MiscellaneousMarineProductsServices =>
+                    "miscellaneous_marine_products_services",
+                NonFuelProductCode.Scales => "scales",
+                NonFuelProductCode.Shower => "shower",
+                NonFuelProductCode.TireRepair => "tire_repair",
+                NonFuelProductCode.Lodging => "lodging",
+                NonFuelProductCode.WashOut => "wash_out",
+                NonFuelProductCode.TrailerWash => "trailer_wash",
+                NonFuelProductCode.RecreationalVehicleDumpFee => "recreational_vehicle_dump_fee",
+                NonFuelProductCode.ElectricVehicleChargingFee => "electric_vehicle_charging_fee",
+                NonFuelProductCode.ElectricVehicleBatteryExchanges =>
+                    "electric_vehicle_battery_exchanges",
+                NonFuelProductCode.TollPayments => "toll_payments",
+                NonFuelProductCode.SelfServiceCarWash => "self_service_car_wash",
+                NonFuelProductCode.CarCareDetailing => "car_care_detailing",
+                NonFuelProductCode.Cannabidiol => "cannabidiol",
+                NonFuelProductCode.Discount => "discount",
+                NonFuelProductCode.Coupon => "coupon",
+                NonFuelProductCode.LotteryPayOutInstant => "lottery_pay_out_instant",
+                NonFuelProductCode.LotteryPayOutOnline => "lottery_pay_out_online",
+                NonFuelProductCode.LotteryPayOutOther => "lottery_pay_out_other",
+                NonFuelProductCode.SplitTender => "split_tender",
+                NonFuelProductCode.TaxDiscountForgiven => "tax_discount_forgiven",
+                NonFuelProductCode.LocalDiscount => "local_discount",
+                NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount =>
+                    "point_of_sale_loyalty_reserved_discount",
+                NonFuelProductCode.BottleDepositRefund => "bottle_deposit_refund",
+                NonFuelProductCode.MiscellaneousNegativeAdministrative =>
+                    "miscellaneous_negative_administrative",
+                NonFuelProductCode.Tax => "tax",
+                NonFuelProductCode.CashBack => "cash_back",
+                NonFuelProductCode.CashBackFee => "cash_back_fee",
+                NonFuelProductCode.Fee => "fee",
+                NonFuelProductCode.MiscellaneousAviationTax => "miscellaneous_aviation_tax",
+                NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax =>
+                    "canadian_goods_and_services_tax_or_harmonized_sales_tax_or_value_added_tax",
+                NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax =>
+                    "canadian_provincial_sales_tax_or_quebec_sales_tax_or_value_added_tax",
+                NonFuelProductCode.SwtRateCanadian => "swt_rate_canadian",
+                NonFuelProductCode.JetFederalExciseTax => "jet_federal_excise_tax",
+                NonFuelProductCode.AviationGasolineFederalExciseTax =>
+                    "aviation_gasoline_federal_excise_tax",
+                NonFuelProductCode.Charity => "charity",
+                NonFuelProductCode.Gratuity => "gratuity",
+                NonFuelProductCode.BottleDeposit => "bottle_deposit",
+                NonFuelProductCode.MiscellaneousAdministrative => "miscellaneous_administrative",
+                NonFuelProductCode.GeneralMerchandise => "general_merchandise",
+                NonFuelProductCode.GeneralIce => "general_ice",
+                NonFuelProductCode.GeneralTobacco => "general_tobacco",
+                NonFuelProductCode.Cigarettes => "cigarettes",
+                NonFuelProductCode.TobaccoOther => "tobacco_other",
+                NonFuelProductCode.GeneralPackagedBeverage => "general_packaged_beverage",
+                NonFuelProductCode.PackagedBeveragesNonAlcoholic =>
+                    "packaged_beverages_non_alcoholic",
+                NonFuelProductCode.PackagedJuice => "packaged_juice",
+                NonFuelProductCode.OtherPackagedBeverages => "other_packaged_beverages",
+                NonFuelProductCode.Unknown => "unknown",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -12387,6 +14033,12 @@ public enum CardRefundSchemeFeeFeeType
     VisaBusinessDebitAcceptanceFee,
 
     /// <summary>
+    /// The Business Credit Acceptance Fee is charged to issuers and is based on the
+    /// monthly sales volume on Business Credit card transactions.
+    /// </summary>
+    VisaBusinessCreditAcceptanceFee,
+
+    /// <summary>
     /// The Purchasing Card Acceptance Fee is charged to issuers and is based on the
     /// monthly sales volume on Commercial and Government Debit, Prepaid, Credit,
     /// Charge, or Deferred Debit card transactions.
@@ -12528,6 +14180,8 @@ sealed class CardRefundSchemeFeeFeeTypeConverter : JsonConverter<CardRefundSchem
                 CardRefundSchemeFeeFeeType.VisaConsumerDebitAcceptanceFee,
             "visa_business_debit_acceptance_fee" =>
                 CardRefundSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee,
+            "visa_business_credit_acceptance_fee" =>
+                CardRefundSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee,
             "visa_purchasing_acceptance_fee" =>
                 CardRefundSchemeFeeFeeType.VisaPurchasingAcceptanceFee,
             "visa_purchase_domestic" => CardRefundSchemeFeeFeeType.VisaPurchaseDomestic,
@@ -12600,6 +14254,8 @@ sealed class CardRefundSchemeFeeFeeTypeConverter : JsonConverter<CardRefundSchem
                     "visa_consumer_debit_acceptance_fee",
                 CardRefundSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee =>
                     "visa_business_debit_acceptance_fee",
+                CardRefundSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee =>
+                    "visa_business_credit_acceptance_fee",
                 CardRefundSchemeFeeFeeType.VisaPurchasingAcceptanceFee =>
                     "visa_purchasing_acceptance_fee",
                 CardRefundSchemeFeeFeeType.VisaPurchaseDomestic => "visa_purchase_domestic",
@@ -14738,6 +16394,33 @@ public sealed record class CardSettlementPurchaseDetailsFleet : JsonModel
     }
 
     /// <summary>
+    /// The non-fuel products and services purchased, as reported by the merchant.
+    /// </summary>
+    public required IReadOnlyList<
+        ApiEnum<string, CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+    >? NonFuelProductCodes
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<
+                ImmutableArray<
+                    ApiEnum<string, CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+                >
+            >("non_fuel_product_codes");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<
+                ApiEnum<string, CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+            >?>(
+                "non_fuel_product_codes",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// The odometer reading reported by the merchant.
     /// </summary>
     public required long? OdometerReading
@@ -14810,6 +16493,10 @@ public sealed record class CardSettlementPurchaseDetailsFleet : JsonModel
         _ = this.NetFuelPriceCurrency;
         _ = this.NetNonFuelPriceAmount;
         _ = this.NetNonFuelPriceCurrency;
+        foreach (var item in this.NonFuelProductCodes ?? [])
+        {
+            item.Validate();
+        }
         _ = this.OdometerReading;
         this.PurchaseType?.Validate();
         this.ServiceType?.Validate();
@@ -16037,6 +17724,1843 @@ sealed class CardSettlementPurchaseDetailsFleetFuelUnitOfMeasureConverter
                 CardSettlementPurchaseDetailsFleetFuelUnitOfMeasure.ChargingMinutes =>
                     "charging_minutes",
                 CardSettlementPurchaseDetailsFleetFuelUnitOfMeasure.KilowattHour => "kilowatt_hour",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+[JsonConverter(typeof(CardSettlementPurchaseDetailsFleetNonFuelProductCodeConverter))]
+public enum CardSettlementPurchaseDetailsFleetNonFuelProductCode
+{
+    /// <summary>
+    /// Motor oil
+    /// </summary>
+    MotorOil,
+
+    /// <summary>
+    /// Oil change
+    /// </summary>
+    OilChange,
+
+    /// <summary>
+    /// Engine service
+    /// </summary>
+    EngineService,
+
+    /// <summary>
+    /// Transmission service
+    /// </summary>
+    TransmissionService,
+
+    /// <summary>
+    /// Brake service
+    /// </summary>
+    BrakeService,
+
+    /// <summary>
+    /// Repairs
+    /// </summary>
+    Repairs,
+
+    /// <summary>
+    /// Tires, batteries, and accessories
+    /// </summary>
+    TiresBatteriesAndAccessories,
+
+    /// <summary>
+    /// Tires
+    /// </summary>
+    Tires,
+
+    /// <summary>
+    /// Batteries
+    /// </summary>
+    Batteries,
+
+    /// <summary>
+    /// Vehicle accessories
+    /// </summary>
+    VehicleAccessories,
+
+    /// <summary>
+    /// Vehicle glass
+    /// </summary>
+    VehicleGlass,
+
+    /// <summary>
+    /// Car wash
+    /// </summary>
+    CarWash,
+
+    /// <summary>
+    /// De-icing
+    /// </summary>
+    DeIcing,
+
+    /// <summary>
+    /// Auxiliary power unit or aircraft jump seat
+    /// </summary>
+    AuxiliaryPowerUnitOrAircraftJumpSeat,
+
+    /// <summary>
+    /// Hangar fee
+    /// </summary>
+    HangarFee,
+
+    /// <summary>
+    /// Landing fee
+    /// </summary>
+    LandingFee,
+
+    /// <summary>
+    /// Ramp fees
+    /// </summary>
+    RampFees,
+
+    /// <summary>
+    /// Call out fee
+    /// </summary>
+    CallOutFee,
+
+    /// <summary>
+    /// Aircraft rental
+    /// </summary>
+    AircraftRental,
+
+    /// <summary>
+    /// Instruction fee
+    /// </summary>
+    InstructionFee,
+
+    /// <summary>
+    /// Miscellaneous aviation products and services
+    /// </summary>
+    MiscellaneousAviationProductsServices,
+
+    /// <summary>
+    /// Flight planning fees
+    /// </summary>
+    FlightPlanningFees,
+
+    /// <summary>
+    /// Weather fees
+    /// </summary>
+    WeatherFees,
+
+    /// <summary>
+    /// Charter fee
+    /// </summary>
+    CharterFee,
+
+    /// <summary>
+    /// Aircraft ground hauling
+    /// </summary>
+    AircraftGroundHauling,
+
+    /// <summary>
+    /// Communication fee
+    /// </summary>
+    CommunicationFee,
+
+    /// <summary>
+    /// Aircraft cleaning
+    /// </summary>
+    AircraftCleaning,
+
+    /// <summary>
+    /// Cargo handling
+    /// </summary>
+    CargoHandling,
+
+    /// <summary>
+    /// Aircraft accessories
+    /// </summary>
+    AircraftAccessories,
+
+    /// <summary>
+    /// Avionics
+    /// </summary>
+    Avionics,
+
+    /// <summary>
+    /// Aircraft maintenance
+    /// </summary>
+    AircraftMaintenance,
+
+    /// <summary>
+    /// Aircraft fuel additive
+    /// </summary>
+    AircraftFuelAdditive,
+
+    /// <summary>
+    /// Catering
+    /// </summary>
+    Catering,
+
+    /// <summary>
+    /// General health and beauty care
+    /// </summary>
+    GeneralHealthBeautyCare,
+
+    /// <summary>
+    /// General grocery
+    /// </summary>
+    GeneralGrocery,
+
+    /// <summary>
+    /// Soda
+    /// </summary>
+    Soda,
+
+    /// <summary>
+    /// Alcoholic beer
+    /// </summary>
+    BeerAlcoholic,
+
+    /// <summary>
+    /// General dairy
+    /// </summary>
+    GeneralDairy,
+
+    /// <summary>
+    /// Miscellaneous
+    /// </summary>
+    Miscellaneous,
+
+    /// <summary>
+    /// Sales tax
+    /// </summary>
+    SalesTax,
+
+    /// <summary>
+    /// Storage
+    /// </summary>
+    Storage,
+
+    /// <summary>
+    /// Aircraft ground power unit
+    /// </summary>
+    AircraftGroundPowerUnit,
+
+    /// <summary>
+    /// Aircraft labor
+    /// </summary>
+    AircraftLabor,
+
+    /// <summary>
+    /// Aircraft work order
+    /// </summary>
+    AircraftWorkOrder,
+
+    /// <summary>
+    /// Aircraft service
+    /// </summary>
+    AircraftService,
+
+    /// <summary>
+    /// Transportation
+    /// </summary>
+    Transportation,
+
+    /// <summary>
+    /// Flight plans and weather brief
+    /// </summary>
+    FlightPlansWeatherBrief,
+
+    /// <summary>
+    /// Pilot supplies
+    /// </summary>
+    PilotSupplies,
+
+    /// <summary>
+    /// Aircraft parking fees
+    /// </summary>
+    AircraftParkingFees,
+
+    /// <summary>
+    /// Aircraft tie down fees
+    /// </summary>
+    AircraftTieDownFees,
+
+    /// <summary>
+    /// Aircraft sanitation fees
+    /// </summary>
+    AircraftSanitationFees,
+
+    /// <summary>
+    /// Aircraft parts
+    /// </summary>
+    AircraftParts,
+
+    /// <summary>
+    /// Oxygen
+    /// </summary>
+    Oxygen,
+
+    /// <summary>
+    /// De-fuel
+    /// </summary>
+    DeFuel,
+
+    /// <summary>
+    /// Re-service
+    /// </summary>
+    ReService,
+
+    /// <summary>
+    /// Static dissipater additive
+    /// </summary>
+    StaticDissipaterAdditive,
+
+    /// <summary>
+    /// Corrosion inhibitor
+    /// </summary>
+    CorrosionInhibitor,
+
+    /// <summary>
+    /// Airport fees
+    /// </summary>
+    AirportFees,
+
+    /// <summary>
+    /// Overtime fees
+    /// </summary>
+    OvertimeFees,
+
+    /// <summary>
+    /// IT bladder
+    /// </summary>
+    ItBladder,
+
+    /// <summary>
+    /// Ground equipment service fees
+    /// </summary>
+    GroundEquipmentServiceFees,
+
+    /// <summary>
+    /// Secure fees
+    /// </summary>
+    SecureFees,
+
+    /// <summary>
+    /// Flow fee
+    /// </summary>
+    FlowFee,
+
+    /// <summary>
+    /// General automotive merchandise
+    /// </summary>
+    GeneralAutomotiveMerchandise,
+
+    /// <summary>
+    /// Oil filter
+    /// </summary>
+    OilFilter,
+
+    /// <summary>
+    /// Work order
+    /// </summary>
+    WorkOrder,
+
+    /// <summary>
+    /// Antifreeze
+    /// </summary>
+    AntiFreeze,
+
+    /// <summary>
+    /// Washer fluid
+    /// </summary>
+    WasherFluid,
+
+    /// <summary>
+    /// Brake fluid
+    /// </summary>
+    BrakeFluid,
+
+    /// <summary>
+    /// Federal excise tax on tires
+    /// </summary>
+    FederalExciseTaxTires,
+
+    /// <summary>
+    /// Tire rotation
+    /// </summary>
+    TireRotation,
+
+    /// <summary>
+    /// Lube
+    /// </summary>
+    Lube,
+
+    /// <summary>
+    /// Inspection
+    /// </summary>
+    Inspection,
+
+    /// <summary>
+    /// Labor
+    /// </summary>
+    Labor,
+
+    /// <summary>
+    /// Towing
+    /// </summary>
+    Towing,
+
+    /// <summary>
+    /// Road service
+    /// </summary>
+    RoadService,
+
+    /// <summary>
+    /// Vehicle parts
+    /// </summary>
+    VehicleParts,
+
+    /// <summary>
+    /// Preventative maintenance
+    /// </summary>
+    PreventativeMaintenance,
+
+    /// <summary>
+    /// Air conditioning service
+    /// </summary>
+    AirConditioningService,
+
+    /// <summary>
+    /// Exhaust service
+    /// </summary>
+    ExhaustService,
+
+    /// <summary>
+    /// Body work
+    /// </summary>
+    BodyWork,
+
+    /// <summary>
+    /// Synthetic oil
+    /// </summary>
+    SyntheticOil,
+
+    /// <summary>
+    /// Lamps
+    /// </summary>
+    Lamps,
+
+    /// <summary>
+    /// Wipers
+    /// </summary>
+    Wipers,
+
+    /// <summary>
+    /// Hoses
+    /// </summary>
+    Hoses,
+
+    /// <summary>
+    /// Tire-related services, such as wheel balancing and valve stems
+    /// </summary>
+    TireRelatedWheelBalanceValveStem,
+
+    /// <summary>
+    /// Service package
+    /// </summary>
+    ServicePackage,
+
+    /// <summary>
+    /// Vehicle parking
+    /// </summary>
+    VehicleParking,
+
+    /// <summary>
+    /// Truck tank cleaning
+    /// </summary>
+    TruckTankCleaning,
+
+    /// <summary>
+    /// Other lubricants
+    /// </summary>
+    OtherLubricants,
+
+    /// <summary>
+    /// Injected vehicle fuel additives or treatment
+    /// </summary>
+    VehicleFuelAdditivesTreatmentInjected,
+
+    /// <summary>
+    /// Vehicle rental
+    /// </summary>
+    VehicleRental,
+
+    /// <summary>
+    /// Air filter
+    /// </summary>
+    AirFilter,
+
+    /// <summary>
+    /// Vehicle preparation
+    /// </summary>
+    VehiclePreparation,
+
+    /// <summary>
+    /// Fuel system
+    /// </summary>
+    FuelSystem,
+
+    /// <summary>
+    /// Miscellaneous vehicle products and services
+    /// </summary>
+    MiscellaneousVehicleProductsServices,
+
+    /// <summary>
+    /// General dispensed beverage
+    /// </summary>
+    GeneralDispensedBeverage,
+
+    /// <summary>
+    /// Hot dispensed beverages
+    /// </summary>
+    HotDispensedBeverages,
+
+    /// <summary>
+    /// Cold dispensed beverages
+    /// </summary>
+    ColdDispensedBeverages,
+
+    /// <summary>
+    /// Frozen dispensed beverages
+    /// </summary>
+    FrozenDispensedBeverages,
+
+    /// <summary>
+    /// Other dispensed beverages
+    /// </summary>
+    OtherDispensedBeverages,
+
+    /// <summary>
+    /// General snacks
+    /// </summary>
+    GeneralSnacks,
+
+    /// <summary>
+    /// Salty snacks
+    /// </summary>
+    SaltySnacks,
+
+    /// <summary>
+    /// Alternative snacks
+    /// </summary>
+    AlternativeSnacks,
+
+    /// <summary>
+    /// Packaged sweet snacks
+    /// </summary>
+    SweetSnacksPackaged,
+
+    /// <summary>
+    /// General candy
+    /// </summary>
+    GeneralCandy,
+
+    /// <summary>
+    /// Fluid milk products
+    /// </summary>
+    FluidMilkProducts,
+
+    /// <summary>
+    /// Packaged ice cream and novelties
+    /// </summary>
+    PackagedIceCreamNovelties,
+
+    /// <summary>
+    /// Other dairy
+    /// </summary>
+    OtherDairy,
+
+    /// <summary>
+    /// Edible groceries
+    /// </summary>
+    GroceriesEdible,
+
+    /// <summary>
+    /// Non-edible groceries
+    /// </summary>
+    GroceriesNonEdible,
+
+    /// <summary>
+    /// Perishable groceries
+    /// </summary>
+    GroceriesPerishable,
+
+    /// <summary>
+    /// Packaged bread
+    /// </summary>
+    BreadPackaged,
+
+    /// <summary>
+    /// Frozen foods
+    /// </summary>
+    FrozenFoods,
+
+    /// <summary>
+    /// General alcohol
+    /// </summary>
+    GeneralAlcohol,
+
+    /// <summary>
+    /// Non-alcoholic beer
+    /// </summary>
+    BeerNonAlcoholic,
+
+    /// <summary>
+    /// Wine
+    /// </summary>
+    Wine,
+
+    /// <summary>
+    /// Liquor
+    /// </summary>
+    Liquor,
+
+    /// <summary>
+    /// General deli
+    /// </summary>
+    GeneralDeli,
+
+    /// <summary>
+    /// Packaged sandwiches and deli products
+    /// </summary>
+    PackagedSandwichesDeliProducts,
+
+    /// <summary>
+    /// Prepared foods
+    /// </summary>
+    PreparedFoods,
+
+    /// <summary>
+    /// Deli items
+    /// </summary>
+    DeliItems,
+
+    /// <summary>
+    /// General food service
+    /// </summary>
+    GeneralFoodservice,
+
+    /// <summary>
+    /// General lottery
+    /// </summary>
+    GeneralLottery,
+
+    /// <summary>
+    /// Instant lottery
+    /// </summary>
+    LotteryInstant,
+
+    /// <summary>
+    /// Online lottery
+    /// </summary>
+    LotteryOnline,
+
+    /// <summary>
+    /// Other lottery
+    /// </summary>
+    LotteryOther,
+
+    /// <summary>
+    /// General money order
+    /// </summary>
+    GeneralMoneyOrder,
+
+    /// <summary>
+    /// Vendor payment money order
+    /// </summary>
+    MoneyOrderVendorPayment,
+
+    /// <summary>
+    /// Payroll check money order
+    /// </summary>
+    MoneyOrderPayrollCheck,
+
+    /// <summary>
+    /// Gift certificate money order
+    /// </summary>
+    MoneyOrderGiftCertificate,
+
+    /// <summary>
+    /// Refund check money order
+    /// </summary>
+    MoneyOrderRefundCheck,
+
+    /// <summary>
+    /// Official check money order
+    /// </summary>
+    MoneyOrderOfficialCheck,
+
+    /// <summary>
+    /// Rebate check money order
+    /// </summary>
+    MoneyOrderRebateCheck,
+
+    /// <summary>
+    /// Dividend check money order
+    /// </summary>
+    MoneyOrderDividendCheck,
+
+    /// <summary>
+    /// Utility check money order
+    /// </summary>
+    MoneyOrderUtilityCheck,
+
+    /// <summary>
+    /// General store service
+    /// </summary>
+    GeneralStoreService,
+
+    /// <summary>
+    /// Home delivery
+    /// </summary>
+    HomeDelivery,
+
+    /// <summary>
+    /// Prepaid card purchase
+    /// </summary>
+    PrepaidCardsPurchase,
+
+    /// <summary>
+    /// Prepaid card activation or recharge
+    /// </summary>
+    PrepaidCardsActivationRecharge,
+
+    /// <summary>
+    /// Membership or loyalty
+    /// </summary>
+    MembershipLoyalty,
+
+    /// <summary>
+    /// General publications
+    /// </summary>
+    GeneralPublications,
+
+    /// <summary>
+    /// PIN activation of a prepaid card
+    /// </summary>
+    PinActivatePrepaidCard,
+
+    /// <summary>
+    /// PIN return of a prepaid card
+    /// </summary>
+    PinReturnPrepaidCard,
+
+    /// <summary>
+    /// Enable device or handset unlock
+    /// </summary>
+    EnableDeviceHandsetUnlock,
+
+    /// <summary>
+    /// Disable device or handset lock
+    /// </summary>
+    DisableDeviceHandsetLock,
+
+    /// <summary>
+    /// Third-party prepaid card activation
+    /// </summary>
+    ThirdPartyPrepaidCardActivate,
+
+    /// <summary>
+    /// Third-party prepaid card reload
+    /// </summary>
+    ThirdPartyPrepaidCardReload,
+
+    /// <summary>
+    /// Financial prepaid card activation
+    /// </summary>
+    FinancialPrepaidCardActivate,
+
+    /// <summary>
+    /// Financial prepaid card reload
+    /// </summary>
+    FinancialPrepaidCardReload,
+
+    /// <summary>
+    /// Proprietary prepaid card activation
+    /// </summary>
+    ProprietaryPrepaidCardActivate,
+
+    /// <summary>
+    /// Proprietary prepaid card reload
+    /// </summary>
+    ProprietaryPrepaidCardReload,
+
+    /// <summary>
+    /// General purpose card activation
+    /// </summary>
+    GeneralPurposeActivate,
+
+    /// <summary>
+    /// General purpose card reload
+    /// </summary>
+    GeneralPurposeReload,
+
+    /// <summary>
+    /// Real-time recharge
+    /// </summary>
+    RealTimeRecharge,
+
+    /// <summary>
+    /// Wireless real-time recharge
+    /// </summary>
+    WirelessRealTimeRecharge,
+
+    /// <summary>
+    /// Single payee bill pay
+    /// </summary>
+    SinglePayeeBillPay,
+
+    /// <summary>
+    /// Multiple payee bill pay
+    /// </summary>
+    MultiplePayeeBillPay,
+
+    /// <summary>
+    /// Packaged diesel exhaust fluid
+    /// </summary>
+    PackagedDieselExhaustFluid,
+
+    /// <summary>
+    /// Packaged B99 biodiesel
+    /// </summary>
+    PackagedB99,
+
+    /// <summary>
+    /// Packaged B100 biodiesel
+    /// </summary>
+    PackagedB100,
+
+    /// <summary>
+    /// Packaged additive
+    /// </summary>
+    PackagedAdditive,
+
+    /// <summary>
+    /// Packaged kerosene
+    /// </summary>
+    PackagedKerosene,
+
+    /// <summary>
+    /// Packaged propane
+    /// </summary>
+    PackagedPropane,
+
+    /// <summary>
+    /// Miscellaneous packaged fuels
+    /// </summary>
+    MiscellaneousPackagedFuels,
+
+    /// <summary>
+    /// Marine service
+    /// </summary>
+    MarineService,
+
+    /// <summary>
+    /// Marine labor
+    /// </summary>
+    MarineLabor,
+
+    /// <summary>
+    /// Marine work order
+    /// </summary>
+    MarineWorkOrder,
+
+    /// <summary>
+    /// Launch fee
+    /// </summary>
+    LaunchFee,
+
+    /// <summary>
+    /// Slip rental
+    /// </summary>
+    SlipRental,
+
+    /// <summary>
+    /// Miscellaneous marine products and services
+    /// </summary>
+    MiscellaneousMarineProductsServices,
+
+    /// <summary>
+    /// Scales
+    /// </summary>
+    Scales,
+
+    /// <summary>
+    /// Shower
+    /// </summary>
+    Shower,
+
+    /// <summary>
+    /// Tire repair
+    /// </summary>
+    TireRepair,
+
+    /// <summary>
+    /// Lodging
+    /// </summary>
+    Lodging,
+
+    /// <summary>
+    /// Wash out
+    /// </summary>
+    WashOut,
+
+    /// <summary>
+    /// Trailer wash
+    /// </summary>
+    TrailerWash,
+
+    /// <summary>
+    /// Recreational vehicle dump fee
+    /// </summary>
+    RecreationalVehicleDumpFee,
+
+    /// <summary>
+    /// Electric vehicle charging fee
+    /// </summary>
+    ElectricVehicleChargingFee,
+
+    /// <summary>
+    /// Electric vehicle battery exchanges
+    /// </summary>
+    ElectricVehicleBatteryExchanges,
+
+    /// <summary>
+    /// Toll payments
+    /// </summary>
+    TollPayments,
+
+    /// <summary>
+    /// Self service car wash
+    /// </summary>
+    SelfServiceCarWash,
+
+    /// <summary>
+    /// Car care and detailing
+    /// </summary>
+    CarCareDetailing,
+
+    /// <summary>
+    /// Cannabidiol
+    /// </summary>
+    Cannabidiol,
+
+    /// <summary>
+    /// Discount
+    /// </summary>
+    Discount,
+
+    /// <summary>
+    /// Coupon
+    /// </summary>
+    Coupon,
+
+    /// <summary>
+    /// Instant lottery pay out
+    /// </summary>
+    LotteryPayOutInstant,
+
+    /// <summary>
+    /// Online lottery pay out
+    /// </summary>
+    LotteryPayOutOnline,
+
+    /// <summary>
+    /// Other lottery pay out
+    /// </summary>
+    LotteryPayOutOther,
+
+    /// <summary>
+    /// Split tender
+    /// </summary>
+    SplitTender,
+
+    /// <summary>
+    /// Tax discount or forgiven tax
+    /// </summary>
+    TaxDiscountForgiven,
+
+    /// <summary>
+    /// Local discount
+    /// </summary>
+    LocalDiscount,
+
+    /// <summary>
+    /// Point-of-sale loyalty reserved discount
+    /// </summary>
+    PointOfSaleLoyaltyReservedDiscount,
+
+    /// <summary>
+    /// Bottle deposit refund
+    /// </summary>
+    BottleDepositRefund,
+
+    /// <summary>
+    /// Miscellaneous negative administrative item
+    /// </summary>
+    MiscellaneousNegativeAdministrative,
+
+    /// <summary>
+    /// Tax
+    /// </summary>
+    Tax,
+
+    /// <summary>
+    /// Cash back
+    /// </summary>
+    CashBack,
+
+    /// <summary>
+    /// Cash back fee
+    /// </summary>
+    CashBackFee,
+
+    /// <summary>
+    /// Fee
+    /// </summary>
+    Fee,
+
+    /// <summary>
+    /// Miscellaneous aviation tax
+    /// </summary>
+    MiscellaneousAviationTax,
+
+    /// <summary>
+    /// Canadian Goods and Services Tax, Harmonized Sales Tax, or value-added tax
+    /// </summary>
+    CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax,
+
+    /// <summary>
+    /// Canadian Provincial Sales Tax, Quebec Sales Tax, or value-added tax
+    /// </summary>
+    CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax,
+
+    /// <summary>
+    /// Canadian SWT rate
+    /// </summary>
+    SwtRateCanadian,
+
+    /// <summary>
+    /// Jet fuel federal excise tax
+    /// </summary>
+    JetFederalExciseTax,
+
+    /// <summary>
+    /// Aviation gasoline federal excise tax
+    /// </summary>
+    AviationGasolineFederalExciseTax,
+
+    /// <summary>
+    /// Charity
+    /// </summary>
+    Charity,
+
+    /// <summary>
+    /// Gratuity
+    /// </summary>
+    Gratuity,
+
+    /// <summary>
+    /// Bottle deposit
+    /// </summary>
+    BottleDeposit,
+
+    /// <summary>
+    /// Miscellaneous administrative item
+    /// </summary>
+    MiscellaneousAdministrative,
+
+    /// <summary>
+    /// General merchandise
+    /// </summary>
+    GeneralMerchandise,
+
+    /// <summary>
+    /// General ice
+    /// </summary>
+    GeneralIce,
+
+    /// <summary>
+    /// General tobacco
+    /// </summary>
+    GeneralTobacco,
+
+    /// <summary>
+    /// Cigarettes
+    /// </summary>
+    Cigarettes,
+
+    /// <summary>
+    /// Other tobacco
+    /// </summary>
+    TobaccoOther,
+
+    /// <summary>
+    /// General packaged beverage
+    /// </summary>
+    GeneralPackagedBeverage,
+
+    /// <summary>
+    /// Non-alcoholic packaged beverages
+    /// </summary>
+    PackagedBeveragesNonAlcoholic,
+
+    /// <summary>
+    /// Packaged juice
+    /// </summary>
+    PackagedJuice,
+
+    /// <summary>
+    /// Other packaged beverages
+    /// </summary>
+    OtherPackagedBeverages,
+
+    /// <summary>
+    /// Unknown
+    /// </summary>
+    Unknown,
+}
+
+sealed class CardSettlementPurchaseDetailsFleetNonFuelProductCodeConverter
+    : JsonConverter<CardSettlementPurchaseDetailsFleetNonFuelProductCode>
+{
+    public override CardSettlementPurchaseDetailsFleetNonFuelProductCode Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "motor_oil" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil,
+            "oil_change" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilChange,
+            "engine_service" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.EngineService,
+            "transmission_service" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TransmissionService,
+            "brake_service" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeService,
+            "repairs" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Repairs,
+            "tires_batteries_and_accessories" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TiresBatteriesAndAccessories,
+            "tires" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tires,
+            "batteries" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Batteries,
+            "vehicle_accessories" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleAccessories,
+            "vehicle_glass" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleGlass,
+            "car_wash" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarWash,
+            "de_icing" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeIcing,
+            "auxiliary_power_unit_or_aircraft_jump_seat" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat,
+            "hangar_fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.HangarFee,
+            "landing_fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.LandingFee,
+            "ramp_fees" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.RampFees,
+            "call_out_fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.CallOutFee,
+            "aircraft_rental" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftRental,
+            "instruction_fee" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.InstructionFee,
+            "miscellaneous_aviation_products_services" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationProductsServices,
+            "flight_planning_fees" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlanningFees,
+            "weather_fees" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.WeatherFees,
+            "charter_fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.CharterFee,
+            "aircraft_ground_hauling" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundHauling,
+            "communication_fee" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CommunicationFee,
+            "aircraft_cleaning" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftCleaning,
+            "cargo_handling" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.CargoHandling,
+            "aircraft_accessories" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftAccessories,
+            "avionics" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Avionics,
+            "aircraft_maintenance" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftMaintenance,
+            "aircraft_fuel_additive" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftFuelAdditive,
+            "catering" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Catering,
+            "general_health_beauty_care" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralHealthBeautyCare,
+            "general_grocery" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralGrocery,
+            "soda" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Soda,
+            "beer_alcoholic" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerAlcoholic,
+            "general_dairy" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDairy,
+            "miscellaneous" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Miscellaneous,
+            "sales_tax" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.SalesTax,
+            "storage" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Storage,
+            "aircraft_ground_power_unit" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundPowerUnit,
+            "aircraft_labor" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftLabor,
+            "aircraft_work_order" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftWorkOrder,
+            "aircraft_service" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftService,
+            "transportation" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Transportation,
+            "flight_plans_weather_brief" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlansWeatherBrief,
+            "pilot_supplies" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.PilotSupplies,
+            "aircraft_parking_fees" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParkingFees,
+            "aircraft_tie_down_fees" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftTieDownFees,
+            "aircraft_sanitation_fees" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftSanitationFees,
+            "aircraft_parts" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParts,
+            "oxygen" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Oxygen,
+            "de_fuel" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeFuel,
+            "re_service" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.ReService,
+            "static_dissipater_additive" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.StaticDissipaterAdditive,
+            "corrosion_inhibitor" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CorrosionInhibitor,
+            "airport_fees" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirportFees,
+            "overtime_fees" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.OvertimeFees,
+            "it_bladder" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.ItBladder,
+            "ground_equipment_service_fees" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroundEquipmentServiceFees,
+            "secure_fees" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.SecureFees,
+            "flow_fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlowFee,
+            "general_automotive_merchandise" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAutomotiveMerchandise,
+            "oil_filter" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilFilter,
+            "work_order" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.WorkOrder,
+            "anti_freeze" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.AntiFreeze,
+            "washer_fluid" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.WasherFluid,
+            "brake_fluid" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeFluid,
+            "federal_excise_tax_tires" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FederalExciseTaxTires,
+            "tire_rotation" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRotation,
+            "lube" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lube,
+            "inspection" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Inspection,
+            "labor" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Labor,
+            "towing" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Towing,
+            "road_service" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.RoadService,
+            "vehicle_parts" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParts,
+            "preventative_maintenance" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreventativeMaintenance,
+            "air_conditioning_service" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirConditioningService,
+            "exhaust_service" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ExhaustService,
+            "body_work" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.BodyWork,
+            "synthetic_oil" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.SyntheticOil,
+            "lamps" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lamps,
+            "wipers" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wipers,
+            "hoses" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Hoses,
+            "tire_related_wheel_balance_valve_stem" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem,
+            "service_package" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ServicePackage,
+            "vehicle_parking" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParking,
+            "truck_tank_cleaning" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TruckTankCleaning,
+            "other_lubricants" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherLubricants,
+            "vehicle_fuel_additives_treatment_injected" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected,
+            "vehicle_rental" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleRental,
+            "air_filter" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirFilter,
+            "vehicle_preparation" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehiclePreparation,
+            "fuel_system" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.FuelSystem,
+            "miscellaneous_vehicle_products_services" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousVehicleProductsServices,
+            "general_dispensed_beverage" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDispensedBeverage,
+            "hot_dispensed_beverages" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.HotDispensedBeverages,
+            "cold_dispensed_beverages" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ColdDispensedBeverages,
+            "frozen_dispensed_beverages" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenDispensedBeverages,
+            "other_dispensed_beverages" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDispensedBeverages,
+            "general_snacks" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralSnacks,
+            "salty_snacks" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.SaltySnacks,
+            "alternative_snacks" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AlternativeSnacks,
+            "sweet_snacks_packaged" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SweetSnacksPackaged,
+            "general_candy" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralCandy,
+            "fluid_milk_products" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FluidMilkProducts,
+            "packaged_ice_cream_novelties" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedIceCreamNovelties,
+            "other_dairy" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDairy,
+            "groceries_edible" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesEdible,
+            "groceries_non_edible" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesNonEdible,
+            "groceries_perishable" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesPerishable,
+            "bread_packaged" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.BreadPackaged,
+            "frozen_foods" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenFoods,
+            "general_alcohol" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAlcohol,
+            "beer_non_alcoholic" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerNonAlcoholic,
+            "wine" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wine,
+            "liquor" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Liquor,
+            "general_deli" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDeli,
+            "packaged_sandwiches_deli_products" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedSandwichesDeliProducts,
+            "prepared_foods" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreparedFoods,
+            "deli_items" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeliItems,
+            "general_foodservice" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralFoodservice,
+            "general_lottery" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralLottery,
+            "lottery_instant" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryInstant,
+            "lottery_online" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOnline,
+            "lottery_other" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOther,
+            "general_money_order" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMoneyOrder,
+            "money_order_vendor_payment" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderVendorPayment,
+            "money_order_payroll_check" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderPayrollCheck,
+            "money_order_gift_certificate" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderGiftCertificate,
+            "money_order_refund_check" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRefundCheck,
+            "money_order_official_check" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderOfficialCheck,
+            "money_order_rebate_check" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRebateCheck,
+            "money_order_dividend_check" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderDividendCheck,
+            "money_order_utility_check" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderUtilityCheck,
+            "general_store_service" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralStoreService,
+            "home_delivery" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.HomeDelivery,
+            "prepaid_cards_purchase" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsPurchase,
+            "prepaid_cards_activation_recharge" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsActivationRecharge,
+            "membership_loyalty" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MembershipLoyalty,
+            "general_publications" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPublications,
+            "pin_activate_prepaid_card" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinActivatePrepaidCard,
+            "pin_return_prepaid_card" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinReturnPrepaidCard,
+            "enable_device_handset_unlock" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.EnableDeviceHandsetUnlock,
+            "disable_device_handset_lock" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.DisableDeviceHandsetLock,
+            "third_party_prepaid_card_activate" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate,
+            "third_party_prepaid_card_reload" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardReload,
+            "financial_prepaid_card_activate" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardActivate,
+            "financial_prepaid_card_reload" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardReload,
+            "proprietary_prepaid_card_activate" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardActivate,
+            "proprietary_prepaid_card_reload" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardReload,
+            "general_purpose_activate" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeActivate,
+            "general_purpose_reload" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeReload,
+            "real_time_recharge" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.RealTimeRecharge,
+            "wireless_real_time_recharge" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.WirelessRealTimeRecharge,
+            "single_payee_bill_pay" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SinglePayeeBillPay,
+            "multiple_payee_bill_pay" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MultiplePayeeBillPay,
+            "packaged_diesel_exhaust_fluid" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedDieselExhaustFluid,
+            "packaged_b99" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB99,
+            "packaged_b100" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB100,
+            "packaged_additive" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedAdditive,
+            "packaged_kerosene" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedKerosene,
+            "packaged_propane" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedPropane,
+            "miscellaneous_packaged_fuels" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousPackagedFuels,
+            "marine_service" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineService,
+            "marine_labor" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineLabor,
+            "marine_work_order" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineWorkOrder,
+            "launch_fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.LaunchFee,
+            "slip_rental" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.SlipRental,
+            "miscellaneous_marine_products_services" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousMarineProductsServices,
+            "scales" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Scales,
+            "shower" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Shower,
+            "tire_repair" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRepair,
+            "lodging" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lodging,
+            "wash_out" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.WashOut,
+            "trailer_wash" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.TrailerWash,
+            "recreational_vehicle_dump_fee" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.RecreationalVehicleDumpFee,
+            "electric_vehicle_charging_fee" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleChargingFee,
+            "electric_vehicle_battery_exchanges" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleBatteryExchanges,
+            "toll_payments" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.TollPayments,
+            "self_service_car_wash" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SelfServiceCarWash,
+            "car_care_detailing" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarCareDetailing,
+            "cannabidiol" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cannabidiol,
+            "discount" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Discount,
+            "coupon" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Coupon,
+            "lottery_pay_out_instant" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutInstant,
+            "lottery_pay_out_online" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOnline,
+            "lottery_pay_out_other" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOther,
+            "split_tender" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.SplitTender,
+            "tax_discount_forgiven" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TaxDiscountForgiven,
+            "local_discount" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.LocalDiscount,
+            "point_of_sale_loyalty_reserved_discount" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount,
+            "bottle_deposit_refund" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDepositRefund,
+            "miscellaneous_negative_administrative" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousNegativeAdministrative,
+            "tax" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tax,
+            "cash_back" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBack,
+            "cash_back_fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBackFee,
+            "fee" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Fee,
+            "miscellaneous_aviation_tax" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationTax,
+            "canadian_goods_and_services_tax_or_harmonized_sales_tax_or_value_added_tax" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax,
+            "canadian_provincial_sales_tax_or_quebec_sales_tax_or_value_added_tax" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax,
+            "swt_rate_canadian" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SwtRateCanadian,
+            "jet_federal_excise_tax" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.JetFederalExciseTax,
+            "aviation_gasoline_federal_excise_tax" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AviationGasolineFederalExciseTax,
+            "charity" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Charity,
+            "gratuity" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Gratuity,
+            "bottle_deposit" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDeposit,
+            "miscellaneous_administrative" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAdministrative,
+            "general_merchandise" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMerchandise,
+            "general_ice" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralIce,
+            "general_tobacco" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralTobacco,
+            "cigarettes" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cigarettes,
+            "tobacco_other" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.TobaccoOther,
+            "general_packaged_beverage" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPackagedBeverage,
+            "packaged_beverages_non_alcoholic" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic,
+            "packaged_juice" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedJuice,
+            "other_packaged_beverages" =>
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherPackagedBeverages,
+            "unknown" => CardSettlementPurchaseDetailsFleetNonFuelProductCode.Unknown,
+            _ => (CardSettlementPurchaseDetailsFleetNonFuelProductCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        CardSettlementPurchaseDetailsFleetNonFuelProductCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MotorOil => "motor_oil",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilChange => "oil_change",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.EngineService =>
+                    "engine_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TransmissionService =>
+                    "transmission_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeService =>
+                    "brake_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Repairs => "repairs",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TiresBatteriesAndAccessories =>
+                    "tires_batteries_and_accessories",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tires => "tires",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Batteries => "batteries",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleAccessories =>
+                    "vehicle_accessories",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleGlass =>
+                    "vehicle_glass",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarWash => "car_wash",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeIcing => "de_icing",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat =>
+                    "auxiliary_power_unit_or_aircraft_jump_seat",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.HangarFee => "hangar_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LandingFee => "landing_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.RampFees => "ramp_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CallOutFee => "call_out_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftRental =>
+                    "aircraft_rental",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.InstructionFee =>
+                    "instruction_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationProductsServices =>
+                    "miscellaneous_aviation_products_services",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlanningFees =>
+                    "flight_planning_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.WeatherFees => "weather_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CharterFee => "charter_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundHauling =>
+                    "aircraft_ground_hauling",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CommunicationFee =>
+                    "communication_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftCleaning =>
+                    "aircraft_cleaning",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CargoHandling =>
+                    "cargo_handling",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftAccessories =>
+                    "aircraft_accessories",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Avionics => "avionics",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftMaintenance =>
+                    "aircraft_maintenance",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftFuelAdditive =>
+                    "aircraft_fuel_additive",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Catering => "catering",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralHealthBeautyCare =>
+                    "general_health_beauty_care",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralGrocery =>
+                    "general_grocery",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Soda => "soda",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerAlcoholic =>
+                    "beer_alcoholic",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDairy =>
+                    "general_dairy",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Miscellaneous =>
+                    "miscellaneous",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SalesTax => "sales_tax",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Storage => "storage",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftGroundPowerUnit =>
+                    "aircraft_ground_power_unit",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftLabor =>
+                    "aircraft_labor",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftWorkOrder =>
+                    "aircraft_work_order",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftService =>
+                    "aircraft_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Transportation =>
+                    "transportation",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlightPlansWeatherBrief =>
+                    "flight_plans_weather_brief",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PilotSupplies =>
+                    "pilot_supplies",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParkingFees =>
+                    "aircraft_parking_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftTieDownFees =>
+                    "aircraft_tie_down_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftSanitationFees =>
+                    "aircraft_sanitation_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AircraftParts =>
+                    "aircraft_parts",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Oxygen => "oxygen",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeFuel => "de_fuel",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ReService => "re_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.StaticDissipaterAdditive =>
+                    "static_dissipater_additive",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CorrosionInhibitor =>
+                    "corrosion_inhibitor",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirportFees => "airport_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OvertimeFees =>
+                    "overtime_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ItBladder => "it_bladder",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroundEquipmentServiceFees =>
+                    "ground_equipment_service_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SecureFees => "secure_fees",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FlowFee => "flow_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAutomotiveMerchandise =>
+                    "general_automotive_merchandise",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OilFilter => "oil_filter",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.WorkOrder => "work_order",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AntiFreeze => "anti_freeze",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.WasherFluid => "washer_fluid",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BrakeFluid => "brake_fluid",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FederalExciseTaxTires =>
+                    "federal_excise_tax_tires",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRotation =>
+                    "tire_rotation",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lube => "lube",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Inspection => "inspection",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Labor => "labor",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Towing => "towing",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.RoadService => "road_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParts =>
+                    "vehicle_parts",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreventativeMaintenance =>
+                    "preventative_maintenance",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirConditioningService =>
+                    "air_conditioning_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ExhaustService =>
+                    "exhaust_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BodyWork => "body_work",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SyntheticOil =>
+                    "synthetic_oil",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lamps => "lamps",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wipers => "wipers",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Hoses => "hoses",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem =>
+                    "tire_related_wheel_balance_valve_stem",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ServicePackage =>
+                    "service_package",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleParking =>
+                    "vehicle_parking",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TruckTankCleaning =>
+                    "truck_tank_cleaning",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherLubricants =>
+                    "other_lubricants",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected =>
+                    "vehicle_fuel_additives_treatment_injected",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehicleRental =>
+                    "vehicle_rental",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AirFilter => "air_filter",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.VehiclePreparation =>
+                    "vehicle_preparation",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FuelSystem => "fuel_system",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousVehicleProductsServices =>
+                    "miscellaneous_vehicle_products_services",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDispensedBeverage =>
+                    "general_dispensed_beverage",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.HotDispensedBeverages =>
+                    "hot_dispensed_beverages",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ColdDispensedBeverages =>
+                    "cold_dispensed_beverages",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenDispensedBeverages =>
+                    "frozen_dispensed_beverages",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDispensedBeverages =>
+                    "other_dispensed_beverages",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralSnacks =>
+                    "general_snacks",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SaltySnacks => "salty_snacks",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AlternativeSnacks =>
+                    "alternative_snacks",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SweetSnacksPackaged =>
+                    "sweet_snacks_packaged",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralCandy =>
+                    "general_candy",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FluidMilkProducts =>
+                    "fluid_milk_products",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedIceCreamNovelties =>
+                    "packaged_ice_cream_novelties",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherDairy => "other_dairy",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesEdible =>
+                    "groceries_edible",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesNonEdible =>
+                    "groceries_non_edible",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GroceriesPerishable =>
+                    "groceries_perishable",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BreadPackaged =>
+                    "bread_packaged",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FrozenFoods => "frozen_foods",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralAlcohol =>
+                    "general_alcohol",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BeerNonAlcoholic =>
+                    "beer_non_alcoholic",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Wine => "wine",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Liquor => "liquor",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralDeli => "general_deli",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedSandwichesDeliProducts =>
+                    "packaged_sandwiches_deli_products",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PreparedFoods =>
+                    "prepared_foods",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.DeliItems => "deli_items",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralFoodservice =>
+                    "general_foodservice",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralLottery =>
+                    "general_lottery",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryInstant =>
+                    "lottery_instant",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOnline =>
+                    "lottery_online",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryOther =>
+                    "lottery_other",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMoneyOrder =>
+                    "general_money_order",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderVendorPayment =>
+                    "money_order_vendor_payment",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderPayrollCheck =>
+                    "money_order_payroll_check",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderGiftCertificate =>
+                    "money_order_gift_certificate",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRefundCheck =>
+                    "money_order_refund_check",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderOfficialCheck =>
+                    "money_order_official_check",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderRebateCheck =>
+                    "money_order_rebate_check",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderDividendCheck =>
+                    "money_order_dividend_check",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MoneyOrderUtilityCheck =>
+                    "money_order_utility_check",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralStoreService =>
+                    "general_store_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.HomeDelivery =>
+                    "home_delivery",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsPurchase =>
+                    "prepaid_cards_purchase",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PrepaidCardsActivationRecharge =>
+                    "prepaid_cards_activation_recharge",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MembershipLoyalty =>
+                    "membership_loyalty",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPublications =>
+                    "general_publications",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinActivatePrepaidCard =>
+                    "pin_activate_prepaid_card",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PinReturnPrepaidCard =>
+                    "pin_return_prepaid_card",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.EnableDeviceHandsetUnlock =>
+                    "enable_device_handset_unlock",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.DisableDeviceHandsetLock =>
+                    "disable_device_handset_lock",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate =>
+                    "third_party_prepaid_card_activate",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardReload =>
+                    "third_party_prepaid_card_reload",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardActivate =>
+                    "financial_prepaid_card_activate",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardReload =>
+                    "financial_prepaid_card_reload",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardActivate =>
+                    "proprietary_prepaid_card_activate",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardReload =>
+                    "proprietary_prepaid_card_reload",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeActivate =>
+                    "general_purpose_activate",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPurposeReload =>
+                    "general_purpose_reload",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.RealTimeRecharge =>
+                    "real_time_recharge",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.WirelessRealTimeRecharge =>
+                    "wireless_real_time_recharge",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SinglePayeeBillPay =>
+                    "single_payee_bill_pay",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MultiplePayeeBillPay =>
+                    "multiple_payee_bill_pay",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedDieselExhaustFluid =>
+                    "packaged_diesel_exhaust_fluid",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB99 => "packaged_b99",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedB100 =>
+                    "packaged_b100",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedAdditive =>
+                    "packaged_additive",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedKerosene =>
+                    "packaged_kerosene",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedPropane =>
+                    "packaged_propane",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousPackagedFuels =>
+                    "miscellaneous_packaged_fuels",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineService =>
+                    "marine_service",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineLabor => "marine_labor",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MarineWorkOrder =>
+                    "marine_work_order",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LaunchFee => "launch_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SlipRental => "slip_rental",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousMarineProductsServices =>
+                    "miscellaneous_marine_products_services",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Scales => "scales",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Shower => "shower",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TireRepair => "tire_repair",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Lodging => "lodging",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.WashOut => "wash_out",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TrailerWash => "trailer_wash",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.RecreationalVehicleDumpFee =>
+                    "recreational_vehicle_dump_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleChargingFee =>
+                    "electric_vehicle_charging_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.ElectricVehicleBatteryExchanges =>
+                    "electric_vehicle_battery_exchanges",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TollPayments =>
+                    "toll_payments",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SelfServiceCarWash =>
+                    "self_service_car_wash",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CarCareDetailing =>
+                    "car_care_detailing",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cannabidiol => "cannabidiol",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Discount => "discount",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Coupon => "coupon",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutInstant =>
+                    "lottery_pay_out_instant",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOnline =>
+                    "lottery_pay_out_online",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOther =>
+                    "lottery_pay_out_other",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SplitTender => "split_tender",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TaxDiscountForgiven =>
+                    "tax_discount_forgiven",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.LocalDiscount =>
+                    "local_discount",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount =>
+                    "point_of_sale_loyalty_reserved_discount",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDepositRefund =>
+                    "bottle_deposit_refund",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousNegativeAdministrative =>
+                    "miscellaneous_negative_administrative",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Tax => "tax",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBack => "cash_back",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CashBackFee => "cash_back_fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Fee => "fee",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationTax =>
+                    "miscellaneous_aviation_tax",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax =>
+                    "canadian_goods_and_services_tax_or_harmonized_sales_tax_or_value_added_tax",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax =>
+                    "canadian_provincial_sales_tax_or_quebec_sales_tax_or_value_added_tax",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.SwtRateCanadian =>
+                    "swt_rate_canadian",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.JetFederalExciseTax =>
+                    "jet_federal_excise_tax",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.AviationGasolineFederalExciseTax =>
+                    "aviation_gasoline_federal_excise_tax",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Charity => "charity",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Gratuity => "gratuity",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.BottleDeposit =>
+                    "bottle_deposit",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.MiscellaneousAdministrative =>
+                    "miscellaneous_administrative",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralMerchandise =>
+                    "general_merchandise",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralIce => "general_ice",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralTobacco =>
+                    "general_tobacco",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Cigarettes => "cigarettes",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.TobaccoOther =>
+                    "tobacco_other",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.GeneralPackagedBeverage =>
+                    "general_packaged_beverage",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic =>
+                    "packaged_beverages_non_alcoholic",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.PackagedJuice =>
+                    "packaged_juice",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.OtherPackagedBeverages =>
+                    "other_packaged_beverages",
+                CardSettlementPurchaseDetailsFleetNonFuelProductCode.Unknown => "unknown",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -18236,6 +21760,12 @@ public enum CardSettlementSchemeFeeFeeType
     VisaBusinessDebitAcceptanceFee,
 
     /// <summary>
+    /// The Business Credit Acceptance Fee is charged to issuers and is based on the
+    /// monthly sales volume on Business Credit card transactions.
+    /// </summary>
+    VisaBusinessCreditAcceptanceFee,
+
+    /// <summary>
     /// The Purchasing Card Acceptance Fee is charged to issuers and is based on the
     /// monthly sales volume on Commercial and Government Debit, Prepaid, Credit,
     /// Charge, or Deferred Debit card transactions.
@@ -18378,6 +21908,8 @@ sealed class CardSettlementSchemeFeeFeeTypeConverter : JsonConverter<CardSettlem
                 CardSettlementSchemeFeeFeeType.VisaConsumerDebitAcceptanceFee,
             "visa_business_debit_acceptance_fee" =>
                 CardSettlementSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee,
+            "visa_business_credit_acceptance_fee" =>
+                CardSettlementSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee,
             "visa_purchasing_acceptance_fee" =>
                 CardSettlementSchemeFeeFeeType.VisaPurchasingAcceptanceFee,
             "visa_purchase_domestic" => CardSettlementSchemeFeeFeeType.VisaPurchaseDomestic,
@@ -18452,6 +21984,8 @@ sealed class CardSettlementSchemeFeeFeeTypeConverter : JsonConverter<CardSettlem
                     "visa_consumer_debit_acceptance_fee",
                 CardSettlementSchemeFeeFeeType.VisaBusinessDebitAcceptanceFee =>
                     "visa_business_debit_acceptance_fee",
+                CardSettlementSchemeFeeFeeType.VisaBusinessCreditAcceptanceFee =>
+                    "visa_business_credit_acceptance_fee",
                 CardSettlementSchemeFeeFeeType.VisaPurchasingAcceptanceFee =>
                     "visa_purchasing_acceptance_fee",
                 CardSettlementSchemeFeeFeeType.VisaPurchaseDomestic => "visa_purchase_domestic",
