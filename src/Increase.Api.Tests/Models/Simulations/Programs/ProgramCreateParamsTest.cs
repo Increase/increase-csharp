@@ -15,14 +15,14 @@ public class ProgramCreateParamsTest : TestBase
         {
             Name = "For Benefit Of",
             Bank = Bank.CoreBank,
-            LendingMaximumExtendableCredit = 0,
+            LendingMaximumExtendableCredit = 1,
             LoanAccountsRequireLoanOffers = true,
             ReserveAccountID = "reserve_account_id",
         };
 
         string expectedName = "For Benefit Of";
         ApiEnum<string, Bank> expectedBank = Bank.CoreBank;
-        long expectedLendingMaximumExtendableCredit = 0;
+        long expectedLendingMaximumExtendableCredit = 1;
         bool expectedLoanAccountsRequireLoanOffers = true;
         string expectedReserveAccountID = "reserve_account_id";
 
@@ -97,7 +97,7 @@ public class ProgramCreateParamsTest : TestBase
         {
             Name = "For Benefit Of",
             Bank = Bank.CoreBank,
-            LendingMaximumExtendableCredit = 0,
+            LendingMaximumExtendableCredit = 1,
             LoanAccountsRequireLoanOffers = true,
             ReserveAccountID = "reserve_account_id",
         };
