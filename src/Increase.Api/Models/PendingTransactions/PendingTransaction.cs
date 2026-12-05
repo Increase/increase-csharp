@@ -4673,6 +4673,12 @@ public enum FeeType
     VisaBusinessDebitAcceptanceFee,
 
     /// <summary>
+    /// The Business Credit Acceptance Fee is charged to issuers and is based on the
+    /// monthly sales volume on Business Credit card transactions.
+    /// </summary>
+    VisaBusinessCreditAcceptanceFee,
+
+    /// <summary>
     /// The Purchasing Card Acceptance Fee is charged to issuers and is based on the
     /// monthly sales volume on Commercial and Government Debit, Prepaid, Credit,
     /// Charge, or Deferred Debit card transactions.
@@ -4808,6 +4814,7 @@ sealed class FeeTypeConverter : JsonConverter<FeeType>
             "visa_corporate_acceptance_fee" => FeeType.VisaCorporateAcceptanceFee,
             "visa_consumer_debit_acceptance_fee" => FeeType.VisaConsumerDebitAcceptanceFee,
             "visa_business_debit_acceptance_fee" => FeeType.VisaBusinessDebitAcceptanceFee,
+            "visa_business_credit_acceptance_fee" => FeeType.VisaBusinessCreditAcceptanceFee,
             "visa_purchasing_acceptance_fee" => FeeType.VisaPurchasingAcceptanceFee,
             "visa_purchase_domestic" => FeeType.VisaPurchaseDomestic,
             "visa_purchase_international" => FeeType.VisaPurchaseInternational,
@@ -4864,6 +4871,7 @@ sealed class FeeTypeConverter : JsonConverter<FeeType>
                 FeeType.VisaCorporateAcceptanceFee => "visa_corporate_acceptance_fee",
                 FeeType.VisaConsumerDebitAcceptanceFee => "visa_consumer_debit_acceptance_fee",
                 FeeType.VisaBusinessDebitAcceptanceFee => "visa_business_debit_acceptance_fee",
+                FeeType.VisaBusinessCreditAcceptanceFee => "visa_business_credit_acceptance_fee",
                 FeeType.VisaPurchasingAcceptanceFee => "visa_purchasing_acceptance_fee",
                 FeeType.VisaPurchaseDomestic => "visa_purchase_domestic",
                 FeeType.VisaPurchaseInternational => "visa_purchase_international",

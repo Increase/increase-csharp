@@ -16,7 +16,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
             ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
             AccountID = "account_in71c4amph0vgo2qllky",
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            EmailAddress = null,
+            EmailAddress = "user@example.com",
             IdempotencyKey = null,
             IntrafiID = "01234abcd",
             Status = IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling,
@@ -26,6 +26,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
         string expectedID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75";
         string expectedAccountID = "account_in71c4amph0vgo2qllky";
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        string expectedEmailAddress = "user@example.com";
         string expectedIntrafiID = "01234abcd";
         ApiEnum<string, IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus> expectedStatus =
             IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling;
@@ -35,7 +36,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
         Assert.Equal(expectedID, model.ID);
         Assert.Equal(expectedAccountID, model.AccountID);
         Assert.Equal(expectedCreatedAt, model.CreatedAt);
-        Assert.Null(model.EmailAddress);
+        Assert.Equal(expectedEmailAddress, model.EmailAddress);
         Assert.Null(model.IdempotencyKey);
         Assert.Equal(expectedIntrafiID, model.IntrafiID);
         Assert.Equal(expectedStatus, model.Status);
@@ -50,7 +51,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
             ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
             AccountID = "account_in71c4amph0vgo2qllky",
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            EmailAddress = null,
+            EmailAddress = "user@example.com",
             IdempotencyKey = null,
             IntrafiID = "01234abcd",
             Status = IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling,
@@ -75,7 +76,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
             ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
             AccountID = "account_in71c4amph0vgo2qllky",
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            EmailAddress = null,
+            EmailAddress = "user@example.com",
             IdempotencyKey = null,
             IntrafiID = "01234abcd",
             Status = IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling,
@@ -93,6 +94,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
         string expectedID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75";
         string expectedAccountID = "account_in71c4amph0vgo2qllky";
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        string expectedEmailAddress = "user@example.com";
         string expectedIntrafiID = "01234abcd";
         ApiEnum<string, IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus> expectedStatus =
             IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling;
@@ -102,7 +104,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
         Assert.Equal(expectedID, deserialized.ID);
         Assert.Equal(expectedAccountID, deserialized.AccountID);
         Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
-        Assert.Null(deserialized.EmailAddress);
+        Assert.Equal(expectedEmailAddress, deserialized.EmailAddress);
         Assert.Null(deserialized.IdempotencyKey);
         Assert.Equal(expectedIntrafiID, deserialized.IntrafiID);
         Assert.Equal(expectedStatus, deserialized.Status);
@@ -117,7 +119,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
             ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
             AccountID = "account_in71c4amph0vgo2qllky",
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            EmailAddress = null,
+            EmailAddress = "user@example.com",
             IdempotencyKey = null,
             IntrafiID = "01234abcd",
             Status = IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling,
@@ -135,7 +137,7 @@ public class IntrafiAccountEnrollmentTest : TestBase
             ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
             AccountID = "account_in71c4amph0vgo2qllky",
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            EmailAddress = null,
+            EmailAddress = "user@example.com",
             IdempotencyKey = null,
             IntrafiID = "01234abcd",
             Status = IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling,
