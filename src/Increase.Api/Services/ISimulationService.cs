@@ -32,6 +32,10 @@ public interface ISimulationService
 
     Simulations::ICardBalanceInquiryService CardBalanceInquiries { get; }
 
+    Simulations::ICardValidationService CardValidations { get; }
+
+    Simulations::ICardFinancialService CardFinancials { get; }
+
     Simulations::ICardAuthorizationExpirationService CardAuthorizationExpirations { get; }
 
     Simulations::ICardSettlementService CardSettlements { get; }
@@ -119,6 +123,10 @@ public interface ISimulationServiceWithRawResponse
     Simulations::ICardAuthorizationServiceWithRawResponse CardAuthorizations { get; }
 
     Simulations::ICardBalanceInquiryServiceWithRawResponse CardBalanceInquiries { get; }
+
+    Simulations::ICardValidationServiceWithRawResponse CardValidations { get; }
+
+    Simulations::ICardFinancialServiceWithRawResponse CardFinancials { get; }
 
     Simulations::ICardAuthorizationExpirationServiceWithRawResponse CardAuthorizationExpirations { get; }
 

@@ -32,7 +32,7 @@ public class CardUpdateParamsTest : TestBase
                                 Interval =
                                     CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                                 SettlementAmount = 0,
-                                MerchantCategoryCodes = [new("x")],
+                                MerchantCategoryCodes = [new("0253")],
                             },
                         ],
                     },
@@ -83,7 +83,7 @@ public class CardUpdateParamsTest : TestBase
                             Interval =
                                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -211,7 +211,7 @@ public class CardUpdateParamsTest : TestBase
                                 Interval =
                                     CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                                 SettlementAmount = 0,
-                                MerchantCategoryCodes = [new("x")],
+                                MerchantCategoryCodes = [new("0253")],
                             },
                         ],
                     },
@@ -272,7 +272,7 @@ public class CardUpdateParamsAuthorizationControlsTest : TestBase
                             Interval =
                                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -308,7 +308,7 @@ public class CardUpdateParamsAuthorizationControlsTest : TestBase
                         Interval =
                             CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -348,7 +348,7 @@ public class CardUpdateParamsAuthorizationControlsTest : TestBase
                             Interval =
                                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -392,7 +392,7 @@ public class CardUpdateParamsAuthorizationControlsTest : TestBase
                             Interval =
                                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -435,7 +435,7 @@ public class CardUpdateParamsAuthorizationControlsTest : TestBase
                         Interval =
                             CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -475,7 +475,7 @@ public class CardUpdateParamsAuthorizationControlsTest : TestBase
                             Interval =
                                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -573,7 +573,7 @@ public class CardUpdateParamsAuthorizationControlsTest : TestBase
                             Interval =
                                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                             SettlementAmount = 0,
-                            MerchantCategoryCodes = [new("x")],
+                            MerchantCategoryCodes = [new("0253")],
                         },
                     ],
                 },
@@ -1589,7 +1589,7 @@ public class CardUpdateParamsAuthorizationControlsUsageTest : TestBase
                         Interval =
                             CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1614,7 +1614,7 @@ public class CardUpdateParamsAuthorizationControlsUsageTest : TestBase
                     Interval =
                         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1647,7 +1647,7 @@ public class CardUpdateParamsAuthorizationControlsUsageTest : TestBase
                         Interval =
                             CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1685,7 +1685,7 @@ public class CardUpdateParamsAuthorizationControlsUsageTest : TestBase
                         Interval =
                             CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1717,7 +1717,7 @@ public class CardUpdateParamsAuthorizationControlsUsageTest : TestBase
                     Interval =
                         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1750,7 +1750,7 @@ public class CardUpdateParamsAuthorizationControlsUsageTest : TestBase
                         Interval =
                             CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1840,7 +1840,7 @@ public class CardUpdateParamsAuthorizationControlsUsageTest : TestBase
                         Interval =
                             CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                         SettlementAmount = 0,
-                        MerchantCategoryCodes = [new("x")],
+                        MerchantCategoryCodes = [new("0253")],
                     },
                 ],
             },
@@ -1930,7 +1930,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseTest : TestBase
                     Interval =
                         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1942,7 +1942,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseTest : TestBase
                 Interval =
                     CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                 SettlementAmount = 0,
-                MerchantCategoryCodes = [new("x")],
+                MerchantCategoryCodes = [new("0253")],
             },
         ];
 
@@ -1966,7 +1966,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseTest : TestBase
                     Interval =
                         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -1993,7 +1993,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseTest : TestBase
                     Interval =
                         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -2013,7 +2013,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseTest : TestBase
                 Interval =
                     CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                 SettlementAmount = 0,
-                MerchantCategoryCodes = [new("x")],
+                MerchantCategoryCodes = [new("0253")],
             },
         ];
 
@@ -2037,7 +2037,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseTest : TestBase
                     Interval =
                         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -2099,7 +2099,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseTest : TestBase
                     Interval =
                         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
                     SettlementAmount = 0,
-                    MerchantCategoryCodes = [new("x")],
+                    MerchantCategoryCodes = [new("0253")],
                 },
             ],
         };
@@ -2120,7 +2120,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitTest
             Interval =
                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         ApiEnum<
@@ -2131,7 +2131,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitTest
         long expectedSettlementAmount = 0;
         List<CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode> expectedMerchantCategoryCodes =
         [
-            new("x"),
+            new("0253"),
         ];
 
         Assert.Equal(expectedInterval, model.Interval);
@@ -2152,7 +2152,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitTest
             Interval =
                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2173,7 +2173,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitTest
             Interval =
                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2192,7 +2192,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitTest
         long expectedSettlementAmount = 0;
         List<CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode> expectedMerchantCategoryCodes =
         [
-            new("x"),
+            new("0253"),
         ];
 
         Assert.Equal(expectedInterval, deserialized.Interval);
@@ -2213,7 +2213,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitTest
             Interval =
                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         model.Validate();
@@ -2287,7 +2287,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitTest
             Interval =
                 CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitInterval.AllTime,
             SettlementAmount = 0,
-            MerchantCategoryCodes = [new("x")],
+            MerchantCategoryCodes = [new("0253")],
         };
 
         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimit copied = new(model);
@@ -2379,10 +2379,10 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerc
         var model =
             new CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode
             {
-                Code = "x",
+                Code = "0253",
             };
 
-        string expectedCode = "x";
+        string expectedCode = "0253";
 
         Assert.Equal(expectedCode, model.Code);
     }
@@ -2393,7 +2393,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerc
         var model =
             new CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode
             {
-                Code = "x",
+                Code = "0253",
             };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2412,7 +2412,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerc
         var model =
             new CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode
             {
-                Code = "x",
+                Code = "0253",
             };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2423,7 +2423,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerc
             );
         Assert.NotNull(deserialized);
 
-        string expectedCode = "x";
+        string expectedCode = "0253";
 
         Assert.Equal(expectedCode, deserialized.Code);
     }
@@ -2434,7 +2434,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerc
         var model =
             new CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode
             {
-                Code = "x",
+                Code = "0253",
             };
 
         model.Validate();
@@ -2446,7 +2446,7 @@ public class CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerc
         var model =
             new CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode
             {
-                Code = "x",
+                Code = "0253",
             };
 
         CardUpdateParamsAuthorizationControlsUsageMultiUseSpendingLimitMerchantCategoryCode copied =
