@@ -20,7 +20,7 @@ public class IntrafiAccountEnrollmentListPageResponseTest : TestBase
                     ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
                     AccountID = "account_in71c4amph0vgo2qllky",
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-                    EmailAddress = null,
+                    EmailAddress = "user@example.com",
                     IdempotencyKey = null,
                     IntrafiID = "01234abcd",
                     Status =
@@ -38,7 +38,7 @@ public class IntrafiAccountEnrollmentListPageResponseTest : TestBase
                 ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
                 AccountID = "account_in71c4amph0vgo2qllky",
                 CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-                EmailAddress = null,
+                EmailAddress = "user@example.com",
                 IdempotencyKey = null,
                 IntrafiID = "01234abcd",
                 Status = IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling,
@@ -67,7 +67,7 @@ public class IntrafiAccountEnrollmentListPageResponseTest : TestBase
                     ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
                     AccountID = "account_in71c4amph0vgo2qllky",
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-                    EmailAddress = null,
+                    EmailAddress = "user@example.com",
                     IdempotencyKey = null,
                     IntrafiID = "01234abcd",
                     Status =
@@ -100,7 +100,7 @@ public class IntrafiAccountEnrollmentListPageResponseTest : TestBase
                     ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
                     AccountID = "account_in71c4amph0vgo2qllky",
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-                    EmailAddress = null,
+                    EmailAddress = "user@example.com",
                     IdempotencyKey = null,
                     IntrafiID = "01234abcd",
                     Status =
@@ -126,7 +126,7 @@ public class IntrafiAccountEnrollmentListPageResponseTest : TestBase
                 ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
                 AccountID = "account_in71c4amph0vgo2qllky",
                 CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-                EmailAddress = null,
+                EmailAddress = "user@example.com",
                 IdempotencyKey = null,
                 IntrafiID = "01234abcd",
                 Status = IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus.PendingEnrolling,
@@ -155,7 +155,7 @@ public class IntrafiAccountEnrollmentListPageResponseTest : TestBase
                     ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
                     AccountID = "account_in71c4amph0vgo2qllky",
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-                    EmailAddress = null,
+                    EmailAddress = "user@example.com",
                     IdempotencyKey = null,
                     IntrafiID = "01234abcd",
                     Status =
@@ -181,7 +181,7 @@ public class IntrafiAccountEnrollmentListPageResponseTest : TestBase
                     ID = "intrafi_account_enrollment_w8l97znzreopkwf2tg75",
                     AccountID = "account_in71c4amph0vgo2qllky",
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-                    EmailAddress = null,
+                    EmailAddress = "user@example.com",
                     IdempotencyKey = null,
                     IntrafiID = "01234abcd",
                     Status =

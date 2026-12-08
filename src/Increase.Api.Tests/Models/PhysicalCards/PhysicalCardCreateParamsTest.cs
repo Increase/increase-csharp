@@ -32,6 +32,7 @@ public class PhysicalCardCreateParamsTest : TestBase
                 Method = Method.Usps,
                 Schedule = Schedule.NextDay,
             },
+            CompanyName = "company_name",
             PhysicalCardProfileID = "physical_card_profile_id",
         };
 
@@ -54,11 +55,13 @@ public class PhysicalCardCreateParamsTest : TestBase
             Method = Method.Usps,
             Schedule = Schedule.NextDay,
         };
+        string expectedCompanyName = "company_name";
         string expectedPhysicalCardProfileID = "physical_card_profile_id";
 
         Assert.Equal(expectedCardID, parameters.CardID);
         Assert.Equal(expectedCardholder, parameters.Cardholder);
         Assert.Equal(expectedShipment, parameters.Shipment);
+        Assert.Equal(expectedCompanyName, parameters.CompanyName);
         Assert.Equal(expectedPhysicalCardProfileID, parameters.PhysicalCardProfileID);
     }
 
@@ -88,6 +91,8 @@ public class PhysicalCardCreateParamsTest : TestBase
             },
         };
 
+        Assert.Null(parameters.CompanyName);
+        Assert.False(parameters.RawBodyData.ContainsKey("company_name"));
         Assert.Null(parameters.PhysicalCardProfileID);
         Assert.False(parameters.RawBodyData.ContainsKey("physical_card_profile_id"));
     }
@@ -118,9 +123,12 @@ public class PhysicalCardCreateParamsTest : TestBase
             },
 
             // Null should be interpreted as omitted for these properties
+            CompanyName = null,
             PhysicalCardProfileID = null,
         };
 
+        Assert.Null(parameters.CompanyName);
+        Assert.False(parameters.RawBodyData.ContainsKey("company_name"));
         Assert.Null(parameters.PhysicalCardProfileID);
         Assert.False(parameters.RawBodyData.ContainsKey("physical_card_profile_id"));
     }
@@ -180,6 +188,7 @@ public class PhysicalCardCreateParamsTest : TestBase
                 Method = Method.Usps,
                 Schedule = Schedule.NextDay,
             },
+            CompanyName = "company_name",
             PhysicalCardProfileID = "physical_card_profile_id",
         };
 
