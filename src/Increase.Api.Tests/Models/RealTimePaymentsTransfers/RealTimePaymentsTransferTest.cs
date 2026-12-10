@@ -1526,6 +1526,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.RecipientConnectionNotAvailable)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.RealTimePaymentsSuspended)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.InstructedAgentSignedOff)]
+    [InlineData(RealTimePaymentsTransfers::RejectReasonCode.InstructedAgentSuspended)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.ProcessingError)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.Other)]
     public void Validation_Works(RealTimePaymentsTransfers::RejectReasonCode rawValue)
@@ -1568,6 +1569,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.RecipientConnectionNotAvailable)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.RealTimePaymentsSuspended)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.InstructedAgentSignedOff)]
+    [InlineData(RealTimePaymentsTransfers::RejectReasonCode.InstructedAgentSuspended)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.ProcessingError)]
     [InlineData(RealTimePaymentsTransfers::RejectReasonCode.Other)]
     public void SerializationRoundtrip_Works(RealTimePaymentsTransfers::RejectReasonCode rawValue)

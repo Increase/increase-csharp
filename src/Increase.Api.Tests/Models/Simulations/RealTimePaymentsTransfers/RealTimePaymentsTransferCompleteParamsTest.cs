@@ -168,6 +168,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(RejectReasonCode.RecipientConnectionNotAvailable)]
     [InlineData(RejectReasonCode.RealTimePaymentsSuspended)]
     [InlineData(RejectReasonCode.InstructedAgentSignedOff)]
+    [InlineData(RejectReasonCode.InstructedAgentSuspended)]
     [InlineData(RejectReasonCode.ProcessingError)]
     [InlineData(RejectReasonCode.Other)]
     public void Validation_Works(RejectReasonCode rawValue)
@@ -209,6 +210,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(RejectReasonCode.RecipientConnectionNotAvailable)]
     [InlineData(RejectReasonCode.RealTimePaymentsSuspended)]
     [InlineData(RejectReasonCode.InstructedAgentSignedOff)]
+    [InlineData(RejectReasonCode.InstructedAgentSuspended)]
     [InlineData(RejectReasonCode.ProcessingError)]
     [InlineData(RejectReasonCode.Other)]
     public void SerializationRoundtrip_Works(RejectReasonCode rawValue)
