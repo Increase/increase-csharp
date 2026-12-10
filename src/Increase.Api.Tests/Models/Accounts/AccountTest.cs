@@ -556,7 +556,6 @@ public class AccountLoanStatementPaymentTypeTest : TestBase
 {
     [Theory]
     [InlineData(Accounts::AccountLoanStatementPaymentType.Balance)]
-    [InlineData(Accounts::AccountLoanStatementPaymentType.InterestUntilMaturity)]
     public void Validation_Works(Accounts::AccountLoanStatementPaymentType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -577,7 +576,6 @@ public class AccountLoanStatementPaymentTypeTest : TestBase
 
     [Theory]
     [InlineData(Accounts::AccountLoanStatementPaymentType.Balance)]
-    [InlineData(Accounts::AccountLoanStatementPaymentType.InterestUntilMaturity)]
     public void SerializationRoundtrip_Works(Accounts::AccountLoanStatementPaymentType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
