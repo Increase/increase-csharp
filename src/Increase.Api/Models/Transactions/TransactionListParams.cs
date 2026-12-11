@@ -522,6 +522,16 @@ public enum In
     SepaInstantTransferAcceptance,
 
     /// <summary>
+    /// Loan Purchase Offer Purchase: details will be under the `loan_purchase` object.
+    /// </summary>
+    LoanPurchase,
+
+    /// <summary>
+    /// Loan Distribution: details will be under the `loan_distribution` object.
+    /// </summary>
+    LoanDistribution,
+
+    /// <summary>
     /// The Transaction was made for an undocumented or deprecated reason.
     /// </summary>
     Other,
@@ -583,6 +593,8 @@ sealed class InConverter : JsonConverter<In>
             "uk_faster_payment_system_transfer_acceptance" =>
                 In.UkFasterPaymentSystemTransferAcceptance,
             "sepa_instant_transfer_acceptance" => In.SepaInstantTransferAcceptance,
+            "loan_purchase" => In.LoanPurchase,
+            "loan_distribution" => In.LoanDistribution,
             "other" => In.Other,
             _ => (In)(-1),
         };
@@ -640,6 +652,8 @@ sealed class InConverter : JsonConverter<In>
                 In.UkFasterPaymentSystemTransferAcceptance =>
                     "uk_faster_payment_system_transfer_acceptance",
                 In.SepaInstantTransferAcceptance => "sepa_instant_transfer_acceptance",
+                In.LoanPurchase => "loan_purchase",
+                In.LoanDistribution => "loan_distribution",
                 In.Other => "other",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
