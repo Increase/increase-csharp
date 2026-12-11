@@ -372,6 +372,12 @@ public enum RejectReasonCode
     InstructedAgentSignedOff,
 
     /// <summary>
+    /// The destination financial institution is currently suspended from Real-Time
+    /// Payments. Corresponds to the Real-Time Payments reason code "9947".
+    /// </summary>
+    InstructedAgentSuspended,
+
+    /// <summary>
     /// The transfer was rejected due to an internal Increase issue. We have been notified.
     /// </summary>
     ProcessingError,
@@ -413,6 +419,7 @@ sealed class RejectReasonCodeConverter : JsonConverter<RejectReasonCode>
                 RejectReasonCode.RecipientConnectionNotAvailable,
             "real_time_payments_suspended" => RejectReasonCode.RealTimePaymentsSuspended,
             "instructed_agent_signed_off" => RejectReasonCode.InstructedAgentSignedOff,
+            "instructed_agent_suspended" => RejectReasonCode.InstructedAgentSuspended,
             "processing_error" => RejectReasonCode.ProcessingError,
             "other" => RejectReasonCode.Other,
             _ => (RejectReasonCode)(-1),
@@ -451,6 +458,7 @@ sealed class RejectReasonCodeConverter : JsonConverter<RejectReasonCode>
                     "recipient_connection_not_available",
                 RejectReasonCode.RealTimePaymentsSuspended => "real_time_payments_suspended",
                 RejectReasonCode.InstructedAgentSignedOff => "instructed_agent_signed_off",
+                RejectReasonCode.InstructedAgentSuspended => "instructed_agent_suspended",
                 RejectReasonCode.ProcessingError => "processing_error",
                 RejectReasonCode.Other => "other",
                 _ => throw new IncreaseInvalidDataException(

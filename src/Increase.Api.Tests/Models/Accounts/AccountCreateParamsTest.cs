@@ -365,7 +365,6 @@ public class StatementPaymentTypeTest : TestBase
 {
     [Theory]
     [InlineData(StatementPaymentType.Balance)]
-    [InlineData(StatementPaymentType.InterestUntilMaturity)]
     public void Validation_Works(StatementPaymentType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -387,7 +386,6 @@ public class StatementPaymentTypeTest : TestBase
 
     [Theory]
     [InlineData(StatementPaymentType.Balance)]
-    [InlineData(StatementPaymentType.InterestUntilMaturity)]
     public void SerializationRoundtrip_Works(StatementPaymentType rawValue)
     {
         // force implicit conversion because Theory can't do that for us

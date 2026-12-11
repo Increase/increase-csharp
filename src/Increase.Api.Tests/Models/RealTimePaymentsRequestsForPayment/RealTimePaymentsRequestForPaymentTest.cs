@@ -1305,6 +1305,7 @@ public class RejectReasonCodeTest : TestBase
     )]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.RealTimePaymentsSuspended)]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.InstructedAgentSignedOff)]
+    [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.InstructedAgentSuspended)]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.ProcessingError)]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.Other)]
     public void Validation_Works(RealTimePaymentsRequestsForPayment::RejectReasonCode rawValue)
@@ -1351,6 +1352,7 @@ public class RejectReasonCodeTest : TestBase
     )]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.RealTimePaymentsSuspended)]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.InstructedAgentSignedOff)]
+    [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.InstructedAgentSuspended)]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.ProcessingError)]
     [InlineData(RealTimePaymentsRequestsForPayment::RejectReasonCode.Other)]
     public void SerializationRoundtrip_Works(
