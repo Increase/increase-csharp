@@ -476,11 +476,6 @@ public enum StatementPaymentType
     /// The borrower must pay the full balance of the loan at the end of the statement period.
     /// </summary>
     Balance,
-
-    /// <summary>
-    /// The borrower must pay the accrued interest at the end of the statement period.
-    /// </summary>
-    InterestUntilMaturity,
 }
 
 sealed class StatementPaymentTypeConverter : JsonConverter<StatementPaymentType>
@@ -494,7 +489,6 @@ sealed class StatementPaymentTypeConverter : JsonConverter<StatementPaymentType>
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "balance" => StatementPaymentType.Balance,
-            "interest_until_maturity" => StatementPaymentType.InterestUntilMaturity,
             _ => (StatementPaymentType)(-1),
         };
     }
@@ -510,7 +504,6 @@ sealed class StatementPaymentTypeConverter : JsonConverter<StatementPaymentType>
             value switch
             {
                 StatementPaymentType.Balance => "balance",
-                StatementPaymentType.InterestUntilMaturity => "interest_until_maturity",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

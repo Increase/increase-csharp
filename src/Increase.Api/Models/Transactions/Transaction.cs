@@ -927,6 +927,37 @@ public sealed record class Source : JsonModel
     }
 
     /// <summary>
+    /// A Loan Distribution object. This field will be present in the JSON response
+    /// if and only if `category` is equal to `loan_distribution`. A Loan Distribution
+    /// returns collected funds on purchased receivables to the owner of those receivables.
+    /// </summary>
+    public LoanDistribution? LoanDistribution
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<LoanDistribution>("loan_distribution");
+        }
+        init { this._rawData.Set("loan_distribution", value); }
+    }
+
+    /// <summary>
+    /// A Loan Purchase Offer Purchase object. This field will be present in the JSON
+    /// response if and only if `category` is equal to `loan_purchase`. A Loan Purchase
+    /// Offer Purchase is created when a Loan Purchase Offer is purchased. Increase
+    /// moves the funds out of the source Account.
+    /// </summary>
+    public LoanPurchase? LoanPurchase
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<LoanPurchase>("loan_purchase");
+        }
+        init { this._rawData.Set("loan_purchase", value); }
+    }
+
+    /// <summary>
     /// If the category of this Transaction source is equal to `other`, this field
     /// will contain an empty object, otherwise it will contain null.
     /// </summary>
@@ -1094,6 +1125,8 @@ public sealed record class Source : JsonModel
         this.InboundWireTransferReversal?.Validate();
         this.InterestPayment?.Validate();
         this.InternalSource?.Validate();
+        this.LoanDistribution?.Validate();
+        this.LoanPurchase?.Validate();
         this.Other?.Validate();
         this.RealTimePaymentsTransferAcknowledgement?.Validate();
         this.SampleFunds?.Validate();
@@ -1366,6 +1399,16 @@ public enum SourceCategory
     SepaInstantTransferAcceptance,
 
     /// <summary>
+    /// Loan Purchase Offer Purchase: details will be under the `loan_purchase` object.
+    /// </summary>
+    LoanPurchase,
+
+    /// <summary>
+    /// Loan Distribution: details will be under the `loan_distribution` object.
+    /// </summary>
+    LoanDistribution,
+
+    /// <summary>
     /// The Transaction was made for an undocumented or deprecated reason.
     /// </summary>
     Other,
@@ -1432,6 +1475,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
             "uk_faster_payment_system_transfer_acceptance" =>
                 SourceCategory.UkFasterPaymentSystemTransferAcceptance,
             "sepa_instant_transfer_acceptance" => SourceCategory.SepaInstantTransferAcceptance,
+            "loan_purchase" => SourceCategory.LoanPurchase,
+            "loan_distribution" => SourceCategory.LoanDistribution,
             "other" => SourceCategory.Other,
             _ => (SourceCategory)(-1),
         };
@@ -1498,6 +1543,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
                 SourceCategory.UkFasterPaymentSystemTransferAcceptance =>
                     "uk_faster_payment_system_transfer_acceptance",
                 SourceCategory.SepaInstantTransferAcceptance => "sepa_instant_transfer_acceptance",
+                SourceCategory.LoanPurchase => "loan_purchase",
+                SourceCategory.LoanDistribution => "loan_distribution",
                 SourceCategory.Other => "other",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
@@ -26122,6 +26169,307 @@ sealed class InternalSourceReasonConverter : JsonConverter<InternalSourceReason>
             options
         );
     }
+}
+
+/// <summary>
+/// A Loan Distribution object. This field will be present in the JSON response if
+/// and only if `category` is equal to `loan_distribution`. A Loan Distribution returns
+/// collected funds on purchased receivables to the owner of those receivables.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<LoanDistribution, LoanDistributionFromRaw>))]
+public sealed record class LoanDistribution : JsonModel
+{
+    /// <summary>
+    /// The Loan Distribution identifier.
+    /// </summary>
+    public required string ID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("id");
+        }
+        init { this._rawData.Set("id", value); }
+    }
+
+    /// <summary>
+    /// The amount of the distribution in the minor unit of the currency. For dollars,
+    /// this is cents.
+    /// </summary>
+    public required long Amount
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<long>("amount");
+        }
+        init { this._rawData.Set("amount", value); }
+    }
+
+    /// <summary>
+    /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date and time at which
+    /// the Loan Distribution was created.
+    /// </summary>
+    public required System::DateTimeOffset CreatedAt
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<System::DateTimeOffset>("created_at");
+        }
+        init { this._rawData.Set("created_at", value); }
+    }
+
+    /// <summary>
+    /// The identifier of the Account the funds were distributed to.
+    /// </summary>
+    public required string DestinationAccountID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("destination_account_id");
+        }
+        init { this._rawData.Set("destination_account_id", value); }
+    }
+
+    /// <summary>
+    /// The identifier of the loan Account the distribution relates to.
+    /// </summary>
+    public required string LoanAccountID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("loan_account_id");
+        }
+        init { this._rawData.Set("loan_account_id", value); }
+    }
+
+    /// <summary>
+    /// The identifier of the Transaction created on the destination Account.
+    /// </summary>
+    public required string? TransactionID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("transaction_id");
+        }
+        init { this._rawData.Set("transaction_id", value); }
+    }
+
+    /// <summary>
+    /// A constant representing the object's type. For this resource it will always
+    /// be `loan_distribution`.
+    /// </summary>
+    public required ApiEnum<string, LoanDistributionType> Type
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, LoanDistributionType>>("type");
+        }
+        init { this._rawData.Set("type", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.ID;
+        _ = this.Amount;
+        _ = this.CreatedAt;
+        _ = this.DestinationAccountID;
+        _ = this.LoanAccountID;
+        _ = this.TransactionID;
+        this.Type.Validate();
+    }
+
+    public LoanDistribution() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public LoanDistribution(LoanDistribution loanDistribution)
+        : base(loanDistribution) { }
+#pragma warning restore CS8618
+
+    public LoanDistribution(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    LoanDistribution(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="LoanDistributionFromRaw.FromRawUnchecked"/>
+    public static LoanDistribution FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class LoanDistributionFromRaw : IFromRawJson<LoanDistribution>
+{
+    /// <inheritdoc/>
+    public LoanDistribution FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        LoanDistribution.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// A constant representing the object's type. For this resource it will always be `loan_distribution`.
+/// </summary>
+[JsonConverter(typeof(LoanDistributionTypeConverter))]
+public enum LoanDistributionType
+{
+    LoanDistribution,
+}
+
+sealed class LoanDistributionTypeConverter : JsonConverter<LoanDistributionType>
+{
+    public override LoanDistributionType Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "loan_distribution" => LoanDistributionType.LoanDistribution,
+            _ => (LoanDistributionType)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        LoanDistributionType value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                LoanDistributionType.LoanDistribution => "loan_distribution",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// A Loan Purchase Offer Purchase object. This field will be present in the JSON
+/// response if and only if `category` is equal to `loan_purchase`. A Loan Purchase
+/// Offer Purchase is created when a Loan Purchase Offer is purchased. Increase moves
+/// the funds out of the source Account.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<LoanPurchase, LoanPurchaseFromRaw>))]
+public sealed record class LoanPurchase : JsonModel
+{
+    /// <summary>
+    /// The identifier of the Loan Purchase Offer that was purchased.
+    /// </summary>
+    public required string LoanPurchaseOfferID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("loan_purchase_offer_id");
+        }
+        init { this._rawData.Set("loan_purchase_offer_id", value); }
+    }
+
+    /// <summary>
+    /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date and time at which
+    /// the Loan Purchase Offer was purchased.
+    /// </summary>
+    public required System::DateTimeOffset PurchasedAt
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<System::DateTimeOffset>("purchased_at");
+        }
+        init { this._rawData.Set("purchased_at", value); }
+    }
+
+    /// <summary>
+    /// The identifier of the Account that funded the purchase.
+    /// </summary>
+    public required string SourceAccountID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("source_account_id");
+        }
+        init { this._rawData.Set("source_account_id", value); }
+    }
+
+    /// <summary>
+    /// The identifier of the Transaction created on the source Account.
+    /// </summary>
+    public required string TransactionID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("transaction_id");
+        }
+        init { this._rawData.Set("transaction_id", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.LoanPurchaseOfferID;
+        _ = this.PurchasedAt;
+        _ = this.SourceAccountID;
+        _ = this.TransactionID;
+    }
+
+    public LoanPurchase() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public LoanPurchase(LoanPurchase loanPurchase)
+        : base(loanPurchase) { }
+#pragma warning restore CS8618
+
+    public LoanPurchase(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    LoanPurchase(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="LoanPurchaseFromRaw.FromRawUnchecked"/>
+    public static LoanPurchase FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class LoanPurchaseFromRaw : IFromRawJson<LoanPurchase>
+{
+    /// <inheritdoc/>
+    public LoanPurchase FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        LoanPurchase.FromRawUnchecked(rawData);
 }
 
 /// <summary>

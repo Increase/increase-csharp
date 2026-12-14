@@ -721,6 +721,23 @@ public class TransactionTest : TestBase
                     Currency = Transactions::InternalSourceCurrency.Usd,
                     Reason = Transactions::InternalSourceReason.SampleFunds,
                 },
+                LoanDistribution = new()
+                {
+                    ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                    Amount = 100,
+                    CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                    LoanAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                    Type = Transactions::LoanDistributionType.LoanDistribution,
+                },
+                LoanPurchase = new()
+                {
+                    LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                    PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    SourceAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                },
                 Other = new(),
                 RealTimePaymentsTransferAcknowledgement = new()
                 {
@@ -1452,6 +1469,23 @@ public class TransactionTest : TestBase
                 Amount = 100,
                 Currency = Transactions::InternalSourceCurrency.Usd,
                 Reason = Transactions::InternalSourceReason.SampleFunds,
+            },
+            LoanDistribution = new()
+            {
+                ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                Amount = 100,
+                CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                LoanAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                Type = Transactions::LoanDistributionType.LoanDistribution,
+            },
+            LoanPurchase = new()
+            {
+                LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                SourceAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
             },
             Other = new(),
             RealTimePaymentsTransferAcknowledgement = new()
@@ -2211,6 +2245,23 @@ public class TransactionTest : TestBase
                     Currency = Transactions::InternalSourceCurrency.Usd,
                     Reason = Transactions::InternalSourceReason.SampleFunds,
                 },
+                LoanDistribution = new()
+                {
+                    ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                    Amount = 100,
+                    CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                    LoanAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                    Type = Transactions::LoanDistributionType.LoanDistribution,
+                },
+                LoanPurchase = new()
+                {
+                    LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                    PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    SourceAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                },
                 Other = new(),
                 RealTimePaymentsTransferAcknowledgement = new()
                 {
@@ -2966,6 +3017,23 @@ public class TransactionTest : TestBase
                     Currency = Transactions::InternalSourceCurrency.Usd,
                     Reason = Transactions::InternalSourceReason.SampleFunds,
                 },
+                LoanDistribution = new()
+                {
+                    ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                    Amount = 100,
+                    CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                    LoanAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                    Type = Transactions::LoanDistributionType.LoanDistribution,
+                },
+                LoanPurchase = new()
+                {
+                    LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                    PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    SourceAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                },
                 Other = new(),
                 RealTimePaymentsTransferAcknowledgement = new()
                 {
@@ -3704,6 +3772,23 @@ public class TransactionTest : TestBase
                 Amount = 100,
                 Currency = Transactions::InternalSourceCurrency.Usd,
                 Reason = Transactions::InternalSourceReason.SampleFunds,
+            },
+            LoanDistribution = new()
+            {
+                ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                Amount = 100,
+                CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                LoanAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                Type = Transactions::LoanDistributionType.LoanDistribution,
+            },
+            LoanPurchase = new()
+            {
+                LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                SourceAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
             },
             Other = new(),
             RealTimePaymentsTransferAcknowledgement = new()
@@ -4463,6 +4548,23 @@ public class TransactionTest : TestBase
                     Currency = Transactions::InternalSourceCurrency.Usd,
                     Reason = Transactions::InternalSourceReason.SampleFunds,
                 },
+                LoanDistribution = new()
+                {
+                    ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                    Amount = 100,
+                    CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                    LoanAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                    Type = Transactions::LoanDistributionType.LoanDistribution,
+                },
+                LoanPurchase = new()
+                {
+                    LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                    PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    SourceAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                },
                 Other = new(),
                 RealTimePaymentsTransferAcknowledgement = new()
                 {
@@ -5211,6 +5313,23 @@ public class TransactionTest : TestBase
                     Amount = 100,
                     Currency = Transactions::InternalSourceCurrency.Usd,
                     Reason = Transactions::InternalSourceReason.SampleFunds,
+                },
+                LoanDistribution = new()
+                {
+                    ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                    Amount = 100,
+                    CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                    LoanAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                    Type = Transactions::LoanDistributionType.LoanDistribution,
+                },
+                LoanPurchase = new()
+                {
+                    LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                    PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                    SourceAccountID = "account_in71c4amph0vgo2qllky",
+                    TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 },
                 Other = new(),
                 RealTimePaymentsTransferAcknowledgement = new()
@@ -6062,6 +6181,23 @@ public class SourceTest : TestBase
                 Currency = Transactions::InternalSourceCurrency.Usd,
                 Reason = Transactions::InternalSourceReason.SampleFunds,
             },
+            LoanDistribution = new()
+            {
+                ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                Amount = 100,
+                CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                LoanAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                Type = Transactions::LoanDistributionType.LoanDistribution,
+            },
+            LoanPurchase = new()
+            {
+                LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                SourceAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            },
             Other = new(),
             RealTimePaymentsTransferAcknowledgement = new()
             {
@@ -6788,6 +6924,23 @@ public class SourceTest : TestBase
             Currency = Transactions::InternalSourceCurrency.Usd,
             Reason = Transactions::InternalSourceReason.SampleFunds,
         };
+        Transactions::LoanDistribution expectedLoanDistribution = new()
+        {
+            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+            Amount = 100,
+            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+            LoanAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            Type = Transactions::LoanDistributionType.LoanDistribution,
+        };
+        Transactions::LoanPurchase expectedLoanPurchase = new()
+        {
+            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            SourceAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+        };
         Transactions::Other expectedOther = new();
         Transactions::RealTimePaymentsTransferAcknowledgement expectedRealTimePaymentsTransferAcknowledgement =
             new()
@@ -6882,6 +7035,8 @@ public class SourceTest : TestBase
         Assert.Equal(expectedInboundWireTransferReversal, model.InboundWireTransferReversal);
         Assert.Equal(expectedInterestPayment, model.InterestPayment);
         Assert.Equal(expectedInternalSource, model.InternalSource);
+        Assert.Equal(expectedLoanDistribution, model.LoanDistribution);
+        Assert.Equal(expectedLoanPurchase, model.LoanPurchase);
         Assert.Equal(expectedOther, model.Other);
         Assert.Equal(
             expectedRealTimePaymentsTransferAcknowledgement,
@@ -7589,6 +7744,23 @@ public class SourceTest : TestBase
                 Amount = 100,
                 Currency = Transactions::InternalSourceCurrency.Usd,
                 Reason = Transactions::InternalSourceReason.SampleFunds,
+            },
+            LoanDistribution = new()
+            {
+                ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                Amount = 100,
+                CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                LoanAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                Type = Transactions::LoanDistributionType.LoanDistribution,
+            },
+            LoanPurchase = new()
+            {
+                LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                SourceAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
             },
             Other = new(),
             RealTimePaymentsTransferAcknowledgement = new()
@@ -8323,6 +8495,23 @@ public class SourceTest : TestBase
                 Currency = Transactions::InternalSourceCurrency.Usd,
                 Reason = Transactions::InternalSourceReason.SampleFunds,
             },
+            LoanDistribution = new()
+            {
+                ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                Amount = 100,
+                CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                LoanAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                Type = Transactions::LoanDistributionType.LoanDistribution,
+            },
+            LoanPurchase = new()
+            {
+                LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                SourceAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            },
             Other = new(),
             RealTimePaymentsTransferAcknowledgement = new()
             {
@@ -9056,6 +9245,23 @@ public class SourceTest : TestBase
             Currency = Transactions::InternalSourceCurrency.Usd,
             Reason = Transactions::InternalSourceReason.SampleFunds,
         };
+        Transactions::LoanDistribution expectedLoanDistribution = new()
+        {
+            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+            Amount = 100,
+            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+            LoanAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            Type = Transactions::LoanDistributionType.LoanDistribution,
+        };
+        Transactions::LoanPurchase expectedLoanPurchase = new()
+        {
+            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            SourceAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+        };
         Transactions::Other expectedOther = new();
         Transactions::RealTimePaymentsTransferAcknowledgement expectedRealTimePaymentsTransferAcknowledgement =
             new()
@@ -9156,6 +9362,8 @@ public class SourceTest : TestBase
         Assert.Equal(expectedInboundWireTransferReversal, deserialized.InboundWireTransferReversal);
         Assert.Equal(expectedInterestPayment, deserialized.InterestPayment);
         Assert.Equal(expectedInternalSource, deserialized.InternalSource);
+        Assert.Equal(expectedLoanDistribution, deserialized.LoanDistribution);
+        Assert.Equal(expectedLoanPurchase, deserialized.LoanPurchase);
         Assert.Equal(expectedOther, deserialized.Other);
         Assert.Equal(
             expectedRealTimePaymentsTransferAcknowledgement,
@@ -9867,6 +10075,23 @@ public class SourceTest : TestBase
                 Currency = Transactions::InternalSourceCurrency.Usd,
                 Reason = Transactions::InternalSourceReason.SampleFunds,
             },
+            LoanDistribution = new()
+            {
+                ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                Amount = 100,
+                CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                LoanAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                Type = Transactions::LoanDistributionType.LoanDistribution,
+            },
+            LoanPurchase = new()
+            {
+                LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                SourceAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            },
             Other = new(),
             RealTimePaymentsTransferAcknowledgement = new()
             {
@@ -9980,6 +10205,10 @@ public class SourceTest : TestBase
         Assert.False(model.RawData.ContainsKey("interest_payment"));
         Assert.Null(model.InternalSource);
         Assert.False(model.RawData.ContainsKey("internal_source"));
+        Assert.Null(model.LoanDistribution);
+        Assert.False(model.RawData.ContainsKey("loan_distribution"));
+        Assert.Null(model.LoanPurchase);
+        Assert.False(model.RawData.ContainsKey("loan_purchase"));
         Assert.Null(model.Other);
         Assert.False(model.RawData.ContainsKey("other"));
         Assert.Null(model.RealTimePaymentsTransferAcknowledgement);
@@ -10051,6 +10280,8 @@ public class SourceTest : TestBase
             InboundWireTransferReversal = null,
             InterestPayment = null,
             InternalSource = null,
+            LoanDistribution = null,
+            LoanPurchase = null,
             Other = null,
             RealTimePaymentsTransferAcknowledgement = null,
             SampleFunds = null,
@@ -10131,6 +10362,10 @@ public class SourceTest : TestBase
         Assert.True(model.RawData.ContainsKey("interest_payment"));
         Assert.Null(model.InternalSource);
         Assert.True(model.RawData.ContainsKey("internal_source"));
+        Assert.Null(model.LoanDistribution);
+        Assert.True(model.RawData.ContainsKey("loan_distribution"));
+        Assert.Null(model.LoanPurchase);
+        Assert.True(model.RawData.ContainsKey("loan_purchase"));
         Assert.Null(model.Other);
         Assert.True(model.RawData.ContainsKey("other"));
         Assert.Null(model.RealTimePaymentsTransferAcknowledgement);
@@ -10191,6 +10426,8 @@ public class SourceTest : TestBase
             InboundWireTransferReversal = null,
             InterestPayment = null,
             InternalSource = null,
+            LoanDistribution = null,
+            LoanPurchase = null,
             Other = null,
             RealTimePaymentsTransferAcknowledgement = null,
             SampleFunds = null,
@@ -10896,6 +11133,23 @@ public class SourceTest : TestBase
                 Currency = Transactions::InternalSourceCurrency.Usd,
                 Reason = Transactions::InternalSourceReason.SampleFunds,
             },
+            LoanDistribution = new()
+            {
+                ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                Amount = 100,
+                CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                LoanAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                Type = Transactions::LoanDistributionType.LoanDistribution,
+            },
+            LoanPurchase = new()
+            {
+                LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                SourceAccountID = "account_in71c4amph0vgo2qllky",
+                TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            },
             Other = new(),
             RealTimePaymentsTransferAcknowledgement = new()
             {
@@ -10979,6 +11233,8 @@ public class SourceCategoryTest : TestBase
     [InlineData(Transactions::SourceCategory.BlockchainOfframpTransferSettlement)]
     [InlineData(Transactions::SourceCategory.UkFasterPaymentSystemTransferAcceptance)]
     [InlineData(Transactions::SourceCategory.SepaInstantTransferAcceptance)]
+    [InlineData(Transactions::SourceCategory.LoanPurchase)]
+    [InlineData(Transactions::SourceCategory.LoanDistribution)]
     [InlineData(Transactions::SourceCategory.Other)]
     public void Validation_Works(Transactions::SourceCategory rawValue)
     {
@@ -11042,6 +11298,8 @@ public class SourceCategoryTest : TestBase
     [InlineData(Transactions::SourceCategory.BlockchainOfframpTransferSettlement)]
     [InlineData(Transactions::SourceCategory.UkFasterPaymentSystemTransferAcceptance)]
     [InlineData(Transactions::SourceCategory.SepaInstantTransferAcceptance)]
+    [InlineData(Transactions::SourceCategory.LoanPurchase)]
+    [InlineData(Transactions::SourceCategory.LoanDistribution)]
     [InlineData(Transactions::SourceCategory.Other)]
     public void SerializationRoundtrip_Works(Transactions::SourceCategory rawValue)
     {
@@ -33889,6 +34147,297 @@ public class InternalSourceReasonTest : TestBase
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class LoanDistributionTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Transactions::LoanDistribution
+        {
+            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+            Amount = 100,
+            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+            LoanAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            Type = Transactions::LoanDistributionType.LoanDistribution,
+        };
+
+        string expectedID = "loan_distribution_h7z0rzz6ytwk285yg312";
+        long expectedAmount = 100;
+        DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        string expectedDestinationAccountID = "account_in71c4amph0vgo2qllky";
+        string expectedLoanAccountID = "account_in71c4amph0vgo2qllky";
+        string expectedTransactionID = "transaction_uyrp7fld2ium70oa7oi";
+        ApiEnum<string, Transactions::LoanDistributionType> expectedType =
+            Transactions::LoanDistributionType.LoanDistribution;
+
+        Assert.Equal(expectedID, model.ID);
+        Assert.Equal(expectedAmount, model.Amount);
+        Assert.Equal(expectedCreatedAt, model.CreatedAt);
+        Assert.Equal(expectedDestinationAccountID, model.DestinationAccountID);
+        Assert.Equal(expectedLoanAccountID, model.LoanAccountID);
+        Assert.Equal(expectedTransactionID, model.TransactionID);
+        Assert.Equal(expectedType, model.Type);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Transactions::LoanDistribution
+        {
+            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+            Amount = 100,
+            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+            LoanAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            Type = Transactions::LoanDistributionType.LoanDistribution,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Transactions::LoanDistribution>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Transactions::LoanDistribution
+        {
+            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+            Amount = 100,
+            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+            LoanAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            Type = Transactions::LoanDistributionType.LoanDistribution,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Transactions::LoanDistribution>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedID = "loan_distribution_h7z0rzz6ytwk285yg312";
+        long expectedAmount = 100;
+        DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        string expectedDestinationAccountID = "account_in71c4amph0vgo2qllky";
+        string expectedLoanAccountID = "account_in71c4amph0vgo2qllky";
+        string expectedTransactionID = "transaction_uyrp7fld2ium70oa7oi";
+        ApiEnum<string, Transactions::LoanDistributionType> expectedType =
+            Transactions::LoanDistributionType.LoanDistribution;
+
+        Assert.Equal(expectedID, deserialized.ID);
+        Assert.Equal(expectedAmount, deserialized.Amount);
+        Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
+        Assert.Equal(expectedDestinationAccountID, deserialized.DestinationAccountID);
+        Assert.Equal(expectedLoanAccountID, deserialized.LoanAccountID);
+        Assert.Equal(expectedTransactionID, deserialized.TransactionID);
+        Assert.Equal(expectedType, deserialized.Type);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Transactions::LoanDistribution
+        {
+            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+            Amount = 100,
+            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+            LoanAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            Type = Transactions::LoanDistributionType.LoanDistribution,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Transactions::LoanDistribution
+        {
+            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+            Amount = 100,
+            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+            LoanAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+            Type = Transactions::LoanDistributionType.LoanDistribution,
+        };
+
+        Transactions::LoanDistribution copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class LoanDistributionTypeTest : TestBase
+{
+    [Theory]
+    [InlineData(Transactions::LoanDistributionType.LoanDistribution)]
+    public void Validation_Works(Transactions::LoanDistributionType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Transactions::LoanDistributionType> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Transactions::LoanDistributionType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Transactions::LoanDistributionType.LoanDistribution)]
+    public void SerializationRoundtrip_Works(Transactions::LoanDistributionType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Transactions::LoanDistributionType> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::LoanDistributionType>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Transactions::LoanDistributionType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Transactions::LoanDistributionType>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class LoanPurchaseTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Transactions::LoanPurchase
+        {
+            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            SourceAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+        };
+
+        string expectedLoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya";
+        DateTimeOffset expectedPurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        string expectedSourceAccountID = "account_in71c4amph0vgo2qllky";
+        string expectedTransactionID = "transaction_uyrp7fld2ium70oa7oi";
+
+        Assert.Equal(expectedLoanPurchaseOfferID, model.LoanPurchaseOfferID);
+        Assert.Equal(expectedPurchasedAt, model.PurchasedAt);
+        Assert.Equal(expectedSourceAccountID, model.SourceAccountID);
+        Assert.Equal(expectedTransactionID, model.TransactionID);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Transactions::LoanPurchase
+        {
+            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            SourceAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Transactions::LoanPurchase>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Transactions::LoanPurchase
+        {
+            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            SourceAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Transactions::LoanPurchase>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedLoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya";
+        DateTimeOffset expectedPurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        string expectedSourceAccountID = "account_in71c4amph0vgo2qllky";
+        string expectedTransactionID = "transaction_uyrp7fld2ium70oa7oi";
+
+        Assert.Equal(expectedLoanPurchaseOfferID, deserialized.LoanPurchaseOfferID);
+        Assert.Equal(expectedPurchasedAt, deserialized.PurchasedAt);
+        Assert.Equal(expectedSourceAccountID, deserialized.SourceAccountID);
+        Assert.Equal(expectedTransactionID, deserialized.TransactionID);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Transactions::LoanPurchase
+        {
+            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            SourceAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Transactions::LoanPurchase
+        {
+            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            SourceAccountID = "account_in71c4amph0vgo2qllky",
+            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+        };
+
+        Transactions::LoanPurchase copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
