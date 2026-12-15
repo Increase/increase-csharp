@@ -85,6 +85,7 @@ public class StateTest : TestBase
     [InlineData(State.Fl)]
     [InlineData(State.Dc)]
     [InlineData(State.In)]
+    [InlineData(State.Nc)]
     public void Validation_Works(State rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -111,6 +112,7 @@ public class StateTest : TestBase
     [InlineData(State.Fl)]
     [InlineData(State.Dc)]
     [InlineData(State.In)]
+    [InlineData(State.Nc)]
     public void SerializationRoundtrip_Works(State rawValue)
     {
         // force implicit conversion because Theory can't do that for us

@@ -308,6 +308,8 @@ public class InTest : TestBase
     [InlineData(In.BlockchainOfframpTransferSettlement)]
     [InlineData(In.UkFasterPaymentSystemTransferAcceptance)]
     [InlineData(In.SepaInstantTransferAcceptance)]
+    [InlineData(In.LoanPurchase)]
+    [InlineData(In.LoanDistribution)]
     [InlineData(In.Other)]
     public void Validation_Works(In rawValue)
     {
@@ -371,6 +373,8 @@ public class InTest : TestBase
     [InlineData(In.BlockchainOfframpTransferSettlement)]
     [InlineData(In.UkFasterPaymentSystemTransferAcceptance)]
     [InlineData(In.SepaInstantTransferAcceptance)]
+    [InlineData(In.LoanPurchase)]
+    [InlineData(In.LoanDistribution)]
     [InlineData(In.Other)]
     public void SerializationRoundtrip_Works(In rawValue)
     {

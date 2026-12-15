@@ -254,6 +254,20 @@ public sealed record class CheckTransfer : JsonModel
     }
 
     /// <summary>
+    /// If the check cannot be delivered and is returned to an Increase-managed return
+    /// address, this will contain additional details.
+    /// </summary>
+    public required ReturnedToSender? ReturnedToSender
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ReturnedToSender>("returned_to_sender");
+        }
+        init { this._rawData.Set("returned_to_sender", value); }
+    }
+
+    /// <summary>
     /// The routing number printed on the check.
     /// </summary>
     public required string RoutingNumber
@@ -383,6 +397,7 @@ public sealed record class CheckTransfer : JsonModel
         this.Mailing?.Validate();
         _ = this.PendingTransactionID;
         this.PhysicalCheck?.Validate();
+        this.ReturnedToSender?.Validate();
         _ = this.RoutingNumber;
         _ = this.SourceAccountNumberID;
         this.Status.Validate();
@@ -2256,6 +2271,78 @@ sealed class TrackingUpdateCategoryConverter : JsonConverter<TrackingUpdateCateg
             options
         );
     }
+}
+
+/// <summary>
+/// If the check cannot be delivered and is returned to an Increase-managed return
+/// address, this will contain additional details.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<ReturnedToSender, ReturnedToSenderFromRaw>))]
+public sealed record class ReturnedToSender : JsonModel
+{
+    /// <summary>
+    /// A scan of the returned check and its envelope. Occasionally, this will include
+    /// information related to a forwarding address or alternate instructions to process
+    /// the payment.
+    /// </summary>
+    public required string ScanFileID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("scan_file_id");
+        }
+        init { this._rawData.Set("scan_file_id", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.ScanFileID;
+    }
+
+    public ReturnedToSender() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public ReturnedToSender(ReturnedToSender returnedToSender)
+        : base(returnedToSender) { }
+#pragma warning restore CS8618
+
+    public ReturnedToSender(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ReturnedToSender(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="ReturnedToSenderFromRaw.FromRawUnchecked"/>
+    public static ReturnedToSender FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public ReturnedToSender(string scanFileID)
+        : this()
+    {
+        this.ScanFileID = scanFileID;
+    }
+}
+
+class ReturnedToSenderFromRaw : IFromRawJson<ReturnedToSender>
+{
+    /// <inheritdoc/>
+    public ReturnedToSender FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        ReturnedToSender.FromRawUnchecked(rawData);
 }
 
 /// <summary>

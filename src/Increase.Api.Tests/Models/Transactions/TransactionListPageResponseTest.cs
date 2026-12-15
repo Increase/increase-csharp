@@ -380,7 +380,7 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
                             PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
@@ -742,6 +742,23 @@ public class TransactionListPageResponseTest : TestBase
                             Amount = 100,
                             Currency = Transactions::InternalSourceCurrency.Usd,
                             Reason = Transactions::InternalSourceReason.SampleFunds,
+                        },
+                        LoanDistribution = new()
+                        {
+                            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                            Amount = 100,
+                            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                            LoanAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                            Type = Transactions::LoanDistributionType.LoanDistribution,
+                        },
+                        LoanPurchase = new()
+                        {
+                            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            SourceAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                         },
                         Other = new(),
                         RealTimePaymentsTransferAcknowledgement = new()
@@ -1139,7 +1156,7 @@ public class TransactionListPageResponseTest : TestBase
                     {
                         Amount = 100,
                         Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
                         PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
                         TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                     },
@@ -1495,6 +1512,23 @@ public class TransactionListPageResponseTest : TestBase
                         Amount = 100,
                         Currency = Transactions::InternalSourceCurrency.Usd,
                         Reason = Transactions::InternalSourceReason.SampleFunds,
+                    },
+                    LoanDistribution = new()
+                    {
+                        ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                        Amount = 100,
+                        CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                        DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                        LoanAccountID = "account_in71c4amph0vgo2qllky",
+                        TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                        Type = Transactions::LoanDistributionType.LoanDistribution,
+                    },
+                    LoanPurchase = new()
+                    {
+                        LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                        PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                        SourceAccountID = "account_in71c4amph0vgo2qllky",
+                        TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                     },
                     Other = new(),
                     RealTimePaymentsTransferAcknowledgement = new()
@@ -1912,7 +1946,7 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
                             PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
@@ -2274,6 +2308,23 @@ public class TransactionListPageResponseTest : TestBase
                             Amount = 100,
                             Currency = Transactions::InternalSourceCurrency.Usd,
                             Reason = Transactions::InternalSourceReason.SampleFunds,
+                        },
+                        LoanDistribution = new()
+                        {
+                            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                            Amount = 100,
+                            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                            LoanAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                            Type = Transactions::LoanDistributionType.LoanDistribution,
+                        },
+                        LoanPurchase = new()
+                        {
+                            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            SourceAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                         },
                         Other = new(),
                         RealTimePaymentsTransferAcknowledgement = new()
@@ -2693,7 +2744,7 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
                             PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
@@ -3055,6 +3106,23 @@ public class TransactionListPageResponseTest : TestBase
                             Amount = 100,
                             Currency = Transactions::InternalSourceCurrency.Usd,
                             Reason = Transactions::InternalSourceReason.SampleFunds,
+                        },
+                        LoanDistribution = new()
+                        {
+                            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                            Amount = 100,
+                            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                            LoanAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                            Type = Transactions::LoanDistributionType.LoanDistribution,
+                        },
+                        LoanPurchase = new()
+                        {
+                            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            SourceAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                         },
                         Other = new(),
                         RealTimePaymentsTransferAcknowledgement = new()
@@ -3459,7 +3527,7 @@ public class TransactionListPageResponseTest : TestBase
                     {
                         Amount = 100,
                         Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
                         PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
                         TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                     },
@@ -3815,6 +3883,23 @@ public class TransactionListPageResponseTest : TestBase
                         Amount = 100,
                         Currency = Transactions::InternalSourceCurrency.Usd,
                         Reason = Transactions::InternalSourceReason.SampleFunds,
+                    },
+                    LoanDistribution = new()
+                    {
+                        ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                        Amount = 100,
+                        CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                        DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                        LoanAccountID = "account_in71c4amph0vgo2qllky",
+                        TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                        Type = Transactions::LoanDistributionType.LoanDistribution,
+                    },
+                    LoanPurchase = new()
+                    {
+                        LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                        PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                        SourceAccountID = "account_in71c4amph0vgo2qllky",
+                        TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                     },
                     Other = new(),
                     RealTimePaymentsTransferAcknowledgement = new()
@@ -4232,7 +4317,7 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
                             PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
@@ -4594,6 +4679,23 @@ public class TransactionListPageResponseTest : TestBase
                             Amount = 100,
                             Currency = Transactions::InternalSourceCurrency.Usd,
                             Reason = Transactions::InternalSourceReason.SampleFunds,
+                        },
+                        LoanDistribution = new()
+                        {
+                            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                            Amount = 100,
+                            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                            LoanAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                            Type = Transactions::LoanDistributionType.LoanDistribution,
+                        },
+                        LoanPurchase = new()
+                        {
+                            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            SourceAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                         },
                         Other = new(),
                         RealTimePaymentsTransferAcknowledgement = new()
@@ -5007,7 +5109,7 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
                             PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
@@ -5369,6 +5471,23 @@ public class TransactionListPageResponseTest : TestBase
                             Amount = 100,
                             Currency = Transactions::InternalSourceCurrency.Usd,
                             Reason = Transactions::InternalSourceReason.SampleFunds,
+                        },
+                        LoanDistribution = new()
+                        {
+                            ID = "loan_distribution_h7z0rzz6ytwk285yg312",
+                            Amount = 100,
+                            CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            DestinationAccountID = "account_in71c4amph0vgo2qllky",
+                            LoanAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
+                            Type = Transactions::LoanDistributionType.LoanDistribution,
+                        },
+                        LoanPurchase = new()
+                        {
+                            LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
+                            PurchasedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+                            SourceAccountID = "account_in71c4amph0vgo2qllky",
+                            TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                         },
                         Other = new(),
                         RealTimePaymentsTransferAcknowledgement = new()
