@@ -31,8 +31,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccountRevenuePayment = new()
                         {
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         AccountTransferIntention = new()
                         {
@@ -380,8 +380,8 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
                         CardSettlement = new()
@@ -581,8 +581,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                             Amount = 100,
                             Currency = Transactions::CashbackPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         CheckDepositAcceptance = new()
                         {
@@ -734,8 +734,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                             Amount = 100,
                             Currency = Transactions::InterestPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         InternalSource = new()
                         {
@@ -815,8 +815,8 @@ public class TransactionListPageResponseTest : TestBase
                     AccountRevenuePayment = new()
                     {
                         AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     },
                     AccountTransferIntention = new()
                     {
@@ -1156,8 +1156,8 @@ public class TransactionListPageResponseTest : TestBase
                     {
                         Amount = 100,
                         Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                     },
                     CardSettlement = new()
@@ -1354,8 +1354,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                         Amount = 100,
                         Currency = Transactions::CashbackPaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     },
                     CheckDepositAcceptance = new()
                     {
@@ -1504,8 +1504,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                         Amount = 100,
                         Currency = Transactions::InterestPaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     },
                     InternalSource = new()
                     {
@@ -1597,8 +1597,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccountRevenuePayment = new()
                         {
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         AccountTransferIntention = new()
                         {
@@ -1946,8 +1946,8 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
                         CardSettlement = new()
@@ -2147,8 +2147,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                             Amount = 100,
                             Currency = Transactions::CashbackPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         CheckDepositAcceptance = new()
                         {
@@ -2300,8 +2300,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                             Amount = 100,
                             Currency = Transactions::InterestPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         InternalSource = new()
                         {
@@ -2395,8 +2395,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccountRevenuePayment = new()
                         {
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         AccountTransferIntention = new()
                         {
@@ -2744,8 +2744,8 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
                         CardSettlement = new()
@@ -2945,8 +2945,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                             Amount = 100,
                             Currency = Transactions::CashbackPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         CheckDepositAcceptance = new()
                         {
@@ -3098,8 +3098,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                             Amount = 100,
                             Currency = Transactions::InterestPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         InternalSource = new()
                         {
@@ -3186,8 +3186,8 @@ public class TransactionListPageResponseTest : TestBase
                     AccountRevenuePayment = new()
                     {
                         AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     },
                     AccountTransferIntention = new()
                     {
@@ -3527,8 +3527,8 @@ public class TransactionListPageResponseTest : TestBase
                     {
                         Amount = 100,
                         Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                     },
                     CardSettlement = new()
@@ -3725,8 +3725,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                         Amount = 100,
                         Currency = Transactions::CashbackPaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     },
                     CheckDepositAcceptance = new()
                     {
@@ -3875,8 +3875,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                         Amount = 100,
                         Currency = Transactions::InterestPaymentCurrency.Usd,
-                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                        PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                        PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     },
                     InternalSource = new()
                     {
@@ -3968,8 +3968,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccountRevenuePayment = new()
                         {
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         AccountTransferIntention = new()
                         {
@@ -4317,8 +4317,8 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
                         CardSettlement = new()
@@ -4518,8 +4518,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                             Amount = 100,
                             Currency = Transactions::CashbackPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         CheckDepositAcceptance = new()
                         {
@@ -4671,8 +4671,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                             Amount = 100,
                             Currency = Transactions::InterestPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         InternalSource = new()
                         {
@@ -4760,8 +4760,8 @@ public class TransactionListPageResponseTest : TestBase
                         AccountRevenuePayment = new()
                         {
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         AccountTransferIntention = new()
                         {
@@ -5109,8 +5109,8 @@ public class TransactionListPageResponseTest : TestBase
                         {
                             Amount = 100,
                             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                         },
                         CardSettlement = new()
@@ -5310,8 +5310,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                             Amount = 100,
                             Currency = Transactions::CashbackPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         CheckDepositAcceptance = new()
                         {
@@ -5463,8 +5463,8 @@ public class TransactionListPageResponseTest : TestBase
                             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                             Amount = 100,
                             Currency = Transactions::InterestPaymentCurrency.Usd,
-                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                         },
                         InternalSource = new()
                         {
