@@ -221,6 +221,11 @@ public enum State
     /// Indiana
     /// </summary>
     In,
+
+    /// <summary>
+    /// North Carolina
+    /// </summary>
+    Nc,
 }
 
 sealed class StateConverter : JsonConverter<State>
@@ -239,6 +244,7 @@ sealed class StateConverter : JsonConverter<State>
             "FL" => State.Fl,
             "DC" => State.Dc,
             "IN" => State.In,
+            "NC" => State.Nc,
             _ => (State)(-1),
         };
     }
@@ -255,6 +261,7 @@ sealed class StateConverter : JsonConverter<State>
                 State.Fl => "FL",
                 State.Dc => "DC",
                 State.In => "IN",
+                State.Nc => "NC",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

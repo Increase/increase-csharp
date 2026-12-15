@@ -1121,6 +1121,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Transactions::InterestPaymentCurrency>(),
             new ApiEnumConverter<string, Transactions::InternalSourceCurrency>(),
             new ApiEnumConverter<string, Transactions::InternalSourceReason>(),
+            new ApiEnumConverter<string, Transactions::LoanDistributionType>(),
             new ApiEnumConverter<string, Transactions::TransactionType>(),
             new ApiEnumConverter<string, Transactions::In>(),
             new ApiEnumConverter<string, PendingTransactions::Currency>(),

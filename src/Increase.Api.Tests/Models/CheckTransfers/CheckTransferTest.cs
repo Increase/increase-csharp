@@ -91,6 +91,7 @@ public class CheckTransferTest : TestBase
                     },
                 ],
             },
+            ReturnedToSender = new("scan_file_id"),
             RoutingNumber = "101050001",
             SourceAccountNumberID = "account_number_v18nkfqm6afpsrvy82b2",
             Status = CheckTransfers::CheckTransferStatus.Mailed,
@@ -195,6 +196,7 @@ public class CheckTransferTest : TestBase
                 },
             ],
         };
+        CheckTransfers::ReturnedToSender expectedReturnedToSender = new("scan_file_id");
         string expectedRoutingNumber = "101050001";
         string expectedSourceAccountNumberID = "account_number_v18nkfqm6afpsrvy82b2";
         ApiEnum<string, CheckTransfers::CheckTransferStatus> expectedStatus =
@@ -242,6 +244,7 @@ public class CheckTransferTest : TestBase
         Assert.Equal(expectedMailing, model.Mailing);
         Assert.Equal(expectedPendingTransactionID, model.PendingTransactionID);
         Assert.Equal(expectedPhysicalCheck, model.PhysicalCheck);
+        Assert.Equal(expectedReturnedToSender, model.ReturnedToSender);
         Assert.Equal(expectedRoutingNumber, model.RoutingNumber);
         Assert.Equal(expectedSourceAccountNumberID, model.SourceAccountNumberID);
         Assert.Equal(expectedStatus, model.Status);
@@ -334,6 +337,7 @@ public class CheckTransferTest : TestBase
                     },
                 ],
             },
+            ReturnedToSender = new("scan_file_id"),
             RoutingNumber = "101050001",
             SourceAccountNumberID = "account_number_v18nkfqm6afpsrvy82b2",
             Status = CheckTransfers::CheckTransferStatus.Mailed,
@@ -455,6 +459,7 @@ public class CheckTransferTest : TestBase
                     },
                 ],
             },
+            ReturnedToSender = new("scan_file_id"),
             RoutingNumber = "101050001",
             SourceAccountNumberID = "account_number_v18nkfqm6afpsrvy82b2",
             Status = CheckTransfers::CheckTransferStatus.Mailed,
@@ -566,6 +571,7 @@ public class CheckTransferTest : TestBase
                 },
             ],
         };
+        CheckTransfers::ReturnedToSender expectedReturnedToSender = new("scan_file_id");
         string expectedRoutingNumber = "101050001";
         string expectedSourceAccountNumberID = "account_number_v18nkfqm6afpsrvy82b2";
         ApiEnum<string, CheckTransfers::CheckTransferStatus> expectedStatus =
@@ -616,6 +622,7 @@ public class CheckTransferTest : TestBase
         Assert.Equal(expectedMailing, deserialized.Mailing);
         Assert.Equal(expectedPendingTransactionID, deserialized.PendingTransactionID);
         Assert.Equal(expectedPhysicalCheck, deserialized.PhysicalCheck);
+        Assert.Equal(expectedReturnedToSender, deserialized.ReturnedToSender);
         Assert.Equal(expectedRoutingNumber, deserialized.RoutingNumber);
         Assert.Equal(expectedSourceAccountNumberID, deserialized.SourceAccountNumberID);
         Assert.Equal(expectedStatus, deserialized.Status);
@@ -708,6 +715,7 @@ public class CheckTransferTest : TestBase
                     },
                 ],
             },
+            ReturnedToSender = new("scan_file_id"),
             RoutingNumber = "101050001",
             SourceAccountNumberID = "account_number_v18nkfqm6afpsrvy82b2",
             Status = CheckTransfers::CheckTransferStatus.Mailed,
@@ -823,6 +831,7 @@ public class CheckTransferTest : TestBase
                     },
                 ],
             },
+            ReturnedToSender = new("scan_file_id"),
             RoutingNumber = "101050001",
             SourceAccountNumberID = "account_number_v18nkfqm6afpsrvy82b2",
             Status = CheckTransfers::CheckTransferStatus.Mailed,
@@ -2820,6 +2829,68 @@ public class TrackingUpdateCategoryTest : TestBase
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class ReturnedToSenderTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CheckTransfers::ReturnedToSender { ScanFileID = "scan_file_id" };
+
+        string expectedScanFileID = "scan_file_id";
+
+        Assert.Equal(expectedScanFileID, model.ScanFileID);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CheckTransfers::ReturnedToSender { ScanFileID = "scan_file_id" };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<CheckTransfers::ReturnedToSender>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CheckTransfers::ReturnedToSender { ScanFileID = "scan_file_id" };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<CheckTransfers::ReturnedToSender>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedScanFileID = "scan_file_id";
+
+        Assert.Equal(expectedScanFileID, deserialized.ScanFileID);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CheckTransfers::ReturnedToSender { ScanFileID = "scan_file_id" };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CheckTransfers::ReturnedToSender { ScanFileID = "scan_file_id" };
+
+        CheckTransfers::ReturnedToSender copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
