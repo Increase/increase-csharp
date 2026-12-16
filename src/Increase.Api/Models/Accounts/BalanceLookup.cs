@@ -57,19 +57,6 @@ public sealed record class BalanceLookup : JsonModel
     }
 
     /// <summary>
-    /// The loan balances for the Account.
-    /// </summary>
-    public required BalanceLookupLoan? Loan
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<BalanceLookupLoan>("loan");
-        }
-        init { this._rawData.Set("loan", value); }
-    }
-
-    /// <summary>
     /// A constant representing the object's type. For this resource it will always
     /// be `balance_lookup`.
     /// </summary>
@@ -89,7 +76,6 @@ public sealed record class BalanceLookup : JsonModel
         _ = this.AccountID;
         _ = this.AvailableBalance;
         _ = this.CurrentBalance;
-        this.Loan?.Validate();
         this.Type.Validate();
     }
 
@@ -126,138 +112,6 @@ class BalanceLookupFromRaw : IFromRawJson<BalanceLookup>
     /// <inheritdoc/>
     public BalanceLookup FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         BalanceLookup.FromRawUnchecked(rawData);
-}
-
-/// <summary>
-/// The loan balances for the Account.
-/// </summary>
-[JsonConverter(typeof(JsonModelConverter<BalanceLookupLoan, BalanceLookupLoanFromRaw>))]
-public sealed record class BalanceLookupLoan : JsonModel
-{
-    /// <summary>
-    /// The fees on the loan that are due and unpaid.
-    /// </summary>
-    public required long? DueFees
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("due_fees");
-        }
-        init { this._rawData.Set("due_fees", value); }
-    }
-
-    /// <summary>
-    /// The interest on the loan that is due and unpaid.
-    /// </summary>
-    public required long? DueInterest
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("due_interest");
-        }
-        init { this._rawData.Set("due_interest", value); }
-    }
-
-    /// <summary>
-    /// The principal on the loan that is due and unpaid.
-    /// </summary>
-    public required long? DuePrincipal
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("due_principal");
-        }
-        init { this._rawData.Set("due_principal", value); }
-    }
-
-    /// <summary>
-    /// The fees on the loan that are not yet due.
-    /// </summary>
-    public required long? NotDueFees
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("not_due_fees");
-        }
-        init { this._rawData.Set("not_due_fees", value); }
-    }
-
-    /// <summary>
-    /// The interest on the loan that is not yet due.
-    /// </summary>
-    public required long? NotDueInterest
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("not_due_interest");
-        }
-        init { this._rawData.Set("not_due_interest", value); }
-    }
-
-    /// <summary>
-    /// The principal on the loan that is not yet due.
-    /// </summary>
-    public required long? NotDuePrincipal
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("not_due_principal");
-        }
-        init { this._rawData.Set("not_due_principal", value); }
-    }
-
-    /// <inheritdoc/>
-    public override void Validate()
-    {
-        _ = this.DueFees;
-        _ = this.DueInterest;
-        _ = this.DuePrincipal;
-        _ = this.NotDueFees;
-        _ = this.NotDueInterest;
-        _ = this.NotDuePrincipal;
-    }
-
-    public BalanceLookupLoan() { }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    public BalanceLookupLoan(BalanceLookupLoan balanceLookupLoan)
-        : base(balanceLookupLoan) { }
-#pragma warning restore CS8618
-
-    public BalanceLookupLoan(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    BalanceLookupLoan(FrozenDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-#pragma warning restore CS8618
-
-    /// <inheritdoc cref="BalanceLookupLoanFromRaw.FromRawUnchecked"/>
-    public static BalanceLookupLoan FromRawUnchecked(
-        IReadOnlyDictionary<string, JsonElement> rawData
-    )
-    {
-        return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-}
-
-class BalanceLookupLoanFromRaw : IFromRawJson<BalanceLookupLoan>
-{
-    /// <inheritdoc/>
-    public BalanceLookupLoan FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
-        BalanceLookupLoan.FromRawUnchecked(rawData);
 }
 
 /// <summary>
