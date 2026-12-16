@@ -6584,6 +6584,29 @@ public sealed record class ChargebackConsumerMerchandiseNotReceived : JsonModel
     }
 
     /// <summary>
+    /// Never delivered. Required if and only if `delivery_issue` is `never_delivered`.
+    /// </summary>
+    public ChargebackConsumerMerchandiseNotReceivedNeverDelivered? NeverDelivered
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ChargebackConsumerMerchandiseNotReceivedNeverDelivered>(
+                "never_delivered"
+            );
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("never_delivered", value);
+        }
+    }
+
+    /// <summary>
     /// No cancellation. Required if and only if `cancellation_outcome` is `no_cancellation`.
     /// </summary>
     public ChargebackConsumerMerchandiseNotReceivedNoCancellation? NoCancellation
@@ -6618,6 +6641,7 @@ public sealed record class ChargebackConsumerMerchandiseNotReceived : JsonModel
         this.Delayed?.Validate();
         this.DeliveredToWrongLocation?.Validate();
         this.MerchantCancellation?.Validate();
+        this.NeverDelivered?.Validate();
         this.NoCancellation?.Validate();
     }
 
@@ -6739,14 +6763,20 @@ sealed class ChargebackConsumerMerchandiseNotReceivedCancellationOutcomeConverte
 public enum ChargebackConsumerMerchandiseNotReceivedDeliveryIssue
 {
     /// <summary>
-    /// Delayed.
+    /// The merchandise was delivered, but after the last expected receipt date.
     /// </summary>
     Delayed,
 
     /// <summary>
-    /// Delivered to wrong location.
+    /// The merchandise was delivered to a location other than the one agreed with
+    /// the merchant.
     /// </summary>
     DeliveredToWrongLocation,
+
+    /// <summary>
+    /// The merchandise was not delivered by the last expected receipt date.
+    /// </summary>
+    NeverDelivered,
 }
 
 sealed class ChargebackConsumerMerchandiseNotReceivedDeliveryIssueConverter
@@ -6763,6 +6793,8 @@ sealed class ChargebackConsumerMerchandiseNotReceivedDeliveryIssueConverter
             "delayed" => ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.Delayed,
             "delivered_to_wrong_location" =>
                 ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.DeliveredToWrongLocation,
+            "never_delivered" =>
+                ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.NeverDelivered,
             _ => (ChargebackConsumerMerchandiseNotReceivedDeliveryIssue)(-1),
         };
     }
@@ -6780,6 +6812,8 @@ sealed class ChargebackConsumerMerchandiseNotReceivedDeliveryIssueConverter
                 ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.Delayed => "delayed",
                 ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.DeliveredToWrongLocation =>
                     "delivered_to_wrong_location",
+                ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.NeverDelivered =>
+                    "never_delivered",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -7587,6 +7621,65 @@ class ChargebackConsumerMerchandiseNotReceivedMerchantCancellationFromRaw
     public ChargebackConsumerMerchandiseNotReceivedMerchantCancellation FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => ChargebackConsumerMerchandiseNotReceivedMerchantCancellation.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Never delivered. Required if and only if `delivery_issue` is `never_delivered`.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        ChargebackConsumerMerchandiseNotReceivedNeverDelivered,
+        ChargebackConsumerMerchandiseNotReceivedNeverDeliveredFromRaw
+    >)
+)]
+public sealed record class ChargebackConsumerMerchandiseNotReceivedNeverDelivered : JsonModel
+{
+    /// <inheritdoc/>
+    public override void Validate() { }
+
+    public ChargebackConsumerMerchandiseNotReceivedNeverDelivered() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public ChargebackConsumerMerchandiseNotReceivedNeverDelivered(
+        ChargebackConsumerMerchandiseNotReceivedNeverDelivered chargebackConsumerMerchandiseNotReceivedNeverDelivered
+    )
+        : base(chargebackConsumerMerchandiseNotReceivedNeverDelivered) { }
+#pragma warning restore CS8618
+
+    public ChargebackConsumerMerchandiseNotReceivedNeverDelivered(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ChargebackConsumerMerchandiseNotReceivedNeverDelivered(
+        FrozenDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="ChargebackConsumerMerchandiseNotReceivedNeverDeliveredFromRaw.FromRawUnchecked"/>
+    public static ChargebackConsumerMerchandiseNotReceivedNeverDelivered FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class ChargebackConsumerMerchandiseNotReceivedNeverDeliveredFromRaw
+    : IFromRawJson<ChargebackConsumerMerchandiseNotReceivedNeverDelivered>
+{
+    /// <inheritdoc/>
+    public ChargebackConsumerMerchandiseNotReceivedNeverDelivered FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => ChargebackConsumerMerchandiseNotReceivedNeverDelivered.FromRawUnchecked(rawData);
 }
 
 /// <summary>

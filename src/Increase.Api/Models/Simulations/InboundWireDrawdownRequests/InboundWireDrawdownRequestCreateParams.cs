@@ -244,7 +244,8 @@ public record class InboundWireDrawdownRequestCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// A free-form address field set by the sender.
+    /// A free-form address field set by the sender representing the third line of
+    /// the debtor's address.
     /// </summary>
     public string? DebtorAddressLine3
     {

@@ -5993,6 +5993,27 @@ public sealed record class ConsumerMerchandiseNotReceived : JsonModel
     }
 
     /// <summary>
+    /// Never delivered. Required if and only if `delivery_issue` is `never_delivered`.
+    /// </summary>
+    public NeverDelivered? NeverDelivered
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<NeverDelivered>("never_delivered");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("never_delivered", value);
+        }
+    }
+
+    /// <summary>
     /// No cancellation. Required if and only if `cancellation_outcome` is `no_cancellation`.
     /// </summary>
     public NoCancellation? NoCancellation
@@ -6025,6 +6046,7 @@ public sealed record class ConsumerMerchandiseNotReceived : JsonModel
         this.Delayed?.Validate();
         this.DeliveredToWrongLocation?.Validate();
         this.MerchantCancellation?.Validate();
+        this.NeverDelivered?.Validate();
         this.NoCancellation?.Validate();
     }
 
@@ -6138,14 +6160,20 @@ sealed class CancellationOutcomeConverter : JsonConverter<CancellationOutcome>
 public enum DeliveryIssue
 {
     /// <summary>
-    /// Delayed.
+    /// The merchandise was delivered, but after the last expected receipt date.
     /// </summary>
     Delayed,
 
     /// <summary>
-    /// Delivered to wrong location.
+    /// The merchandise was delivered to a location other than the one agreed with
+    /// the merchant.
     /// </summary>
     DeliveredToWrongLocation,
+
+    /// <summary>
+    /// The merchandise was not delivered by the last expected receipt date.
+    /// </summary>
+    NeverDelivered,
 }
 
 sealed class DeliveryIssueConverter : JsonConverter<DeliveryIssue>
@@ -6160,6 +6188,7 @@ sealed class DeliveryIssueConverter : JsonConverter<DeliveryIssue>
         {
             "delayed" => DeliveryIssue.Delayed,
             "delivered_to_wrong_location" => DeliveryIssue.DeliveredToWrongLocation,
+            "never_delivered" => DeliveryIssue.NeverDelivered,
             _ => (DeliveryIssue)(-1),
         };
     }
@@ -6176,6 +6205,7 @@ sealed class DeliveryIssueConverter : JsonConverter<DeliveryIssue>
             {
                 DeliveryIssue.Delayed => "delayed",
                 DeliveryIssue.DeliveredToWrongLocation => "delivered_to_wrong_location",
+                DeliveryIssue.NeverDelivered => "never_delivered",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -6878,6 +6908,50 @@ class MerchantCancellationFromRaw : IFromRawJson<MerchantCancellation>
     public MerchantCancellation FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => MerchantCancellation.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Never delivered. Required if and only if `delivery_issue` is `never_delivered`.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<NeverDelivered, NeverDeliveredFromRaw>))]
+public sealed record class NeverDelivered : JsonModel
+{
+    /// <inheritdoc/>
+    public override void Validate() { }
+
+    public NeverDelivered() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public NeverDelivered(NeverDelivered neverDelivered)
+        : base(neverDelivered) { }
+#pragma warning restore CS8618
+
+    public NeverDelivered(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    NeverDelivered(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="NeverDeliveredFromRaw.FromRawUnchecked"/>
+    public static NeverDelivered FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class NeverDeliveredFromRaw : IFromRawJson<NeverDelivered>
+{
+    /// <inheritdoc/>
+    public NeverDelivered FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        NeverDelivered.FromRawUnchecked(rawData);
 }
 
 /// <summary>

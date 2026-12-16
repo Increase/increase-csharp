@@ -532,6 +532,16 @@ public enum In
     LoanDistribution,
 
     /// <summary>
+    /// Loan Draw Account Settlement: details will be under the `loan_draw` object.
+    /// </summary>
+    LoanDraw,
+
+    /// <summary>
+    /// Loan Payment Account Settlement: details will be under the `loan_payment` object.
+    /// </summary>
+    LoanPayment,
+
+    /// <summary>
     /// The Transaction was made for an undocumented or deprecated reason.
     /// </summary>
     Other,
@@ -595,6 +605,8 @@ sealed class InConverter : JsonConverter<In>
             "sepa_instant_transfer_acceptance" => In.SepaInstantTransferAcceptance,
             "loan_purchase" => In.LoanPurchase,
             "loan_distribution" => In.LoanDistribution,
+            "loan_draw" => In.LoanDraw,
+            "loan_payment" => In.LoanPayment,
             "other" => In.Other,
             _ => (In)(-1),
         };
@@ -654,6 +666,8 @@ sealed class InConverter : JsonConverter<In>
                 In.SepaInstantTransferAcceptance => "sepa_instant_transfer_acceptance",
                 In.LoanPurchase => "loan_purchase",
                 In.LoanDistribution => "loan_distribution",
+                In.LoanDraw => "loan_draw",
+                In.LoanPayment => "loan_payment",
                 In.Other => "other",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))

@@ -327,6 +327,12 @@ public enum RejectReasonCode
     Timeout,
 
     /// <summary>
+    /// The destination financial institution is currently signed off of FedNow.
+    /// Corresponds to the FedNow reason code `E998`.
+    /// </summary>
+    InstructedAgentSignedOff,
+
+    /// <summary>
     /// The transfer was rejected due to an internal Increase issue. We have been notified.
     /// </summary>
     ProcessingError,
@@ -361,6 +367,7 @@ sealed class RejectReasonCodeConverter : JsonConverter<RejectReasonCode>
             "invalid_creditor_address" => RejectReasonCode.InvalidCreditorAddress,
             "invalid_debtor_address" => RejectReasonCode.InvalidDebtorAddress,
             "timeout" => RejectReasonCode.Timeout,
+            "instructed_agent_signed_off" => RejectReasonCode.InstructedAgentSignedOff,
             "processing_error" => RejectReasonCode.ProcessingError,
             "other" => RejectReasonCode.Other,
             _ => (RejectReasonCode)(-1),
@@ -391,6 +398,7 @@ sealed class RejectReasonCodeConverter : JsonConverter<RejectReasonCode>
                 RejectReasonCode.InvalidCreditorAddress => "invalid_creditor_address",
                 RejectReasonCode.InvalidDebtorAddress => "invalid_debtor_address",
                 RejectReasonCode.Timeout => "timeout",
+                RejectReasonCode.InstructedAgentSignedOff => "instructed_agent_signed_off",
                 RejectReasonCode.ProcessingError => "processing_error",
                 RejectReasonCode.Other => "other",
                 _ => throw new IncreaseInvalidDataException(

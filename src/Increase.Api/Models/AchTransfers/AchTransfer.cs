@@ -2835,7 +2835,7 @@ public sealed record class Return : JsonModel
 
     /// <summary>
     /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date and time at which
-    /// the transfer was created.
+    /// the return was created.
     /// </summary>
     public required System::DateTimeOffset CreatedAt
     {

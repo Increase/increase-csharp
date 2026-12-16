@@ -48,7 +48,7 @@ public record class CardBalanceInquiryCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The identifier of the Card to be authorized.
+    /// The identifier of the Card to make the balance inquiry on.
     /// </summary>
     public string? CardID
     {
@@ -92,7 +92,7 @@ public record class CardBalanceInquiryCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The identifier of the Digital Wallet Token to be authorized.
+    /// The identifier of the Digital Wallet Token to make the balance inquiry on.
     /// </summary>
     public string? DigitalWalletTokenID
     {
@@ -308,7 +308,7 @@ public record class CardBalanceInquiryCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The identifier of the Physical Card to be authorized.
+    /// The identifier of the Physical Card to make the balance inquiry on.
     /// </summary>
     public string? PhysicalCardID
     {

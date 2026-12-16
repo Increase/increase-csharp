@@ -150,6 +150,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -251,6 +256,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -344,6 +354,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -439,6 +454,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -503,6 +523,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -642,10 +688,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -656,8 +703,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -1015,6 +1064,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1200,6 +1254,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1301,6 +1360,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1394,6 +1458,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1489,6 +1558,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1553,6 +1627,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -1692,10 +1792,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -1706,8 +1807,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -2065,6 +2168,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2250,6 +2358,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2351,6 +2464,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2444,6 +2562,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2539,6 +2662,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2603,6 +2731,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -2742,10 +2896,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -2756,8 +2911,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -3115,6 +3272,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -3300,6 +3462,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -3401,6 +3568,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -3494,6 +3666,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -3589,6 +3766,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -3653,6 +3835,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -3792,10 +4000,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -3806,8 +4015,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -4165,6 +4376,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -4369,6 +4585,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -4469,6 +4690,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -4562,6 +4788,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -4657,6 +4888,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -4721,6 +4957,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -4860,10 +5121,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -4874,8 +5136,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -5229,6 +5492,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -5412,6 +5680,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -5512,6 +5785,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -5605,6 +5883,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -5700,6 +5983,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -5764,6 +6052,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -5903,10 +6216,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -5917,8 +6231,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -6272,6 +6587,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -6455,6 +6775,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -6555,6 +6880,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -6648,6 +6978,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -6743,6 +7078,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -6807,6 +7147,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -6946,10 +7311,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -6960,8 +7326,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -7315,6 +7682,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -7498,6 +7870,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -7598,6 +7975,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -7691,6 +8073,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -7786,6 +8173,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -7850,6 +8242,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -7989,10 +8406,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -8003,8 +8421,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -8358,6 +8777,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -8584,6 +9008,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -8685,6 +9114,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -8778,6 +9212,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -8873,6 +9312,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -8937,6 +9381,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -9076,10 +9546,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -9090,8 +9561,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -9449,6 +9922,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -9634,6 +10112,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -9735,6 +10218,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -9828,6 +10316,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -9923,6 +10416,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -9987,6 +10485,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -10126,10 +10650,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -10140,8 +10665,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -10499,6 +11026,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -10684,6 +11216,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -10785,6 +11322,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -10878,6 +11420,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -10973,6 +11520,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -11037,6 +11589,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -11176,10 +11754,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -11190,8 +11769,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -11549,6 +12130,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -11734,6 +12320,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -11835,6 +12426,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -11928,6 +12524,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -12023,6 +12624,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -12087,6 +12693,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -12226,10 +12858,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -12240,8 +12873,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -12599,6 +13234,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -12820,6 +13460,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -12921,6 +13566,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -13014,6 +13664,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -13109,6 +13764,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -13173,6 +13833,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -13312,10 +13998,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -13326,8 +14013,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -13685,6 +14374,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -13870,6 +14564,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -13971,6 +14670,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -14064,6 +14768,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -14159,6 +14868,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -14223,6 +14937,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -14362,10 +15102,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -14376,8 +15117,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -14735,6 +15478,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -14920,6 +15668,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -15021,6 +15774,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -15114,6 +15872,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -15209,6 +15972,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -15273,6 +16041,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -15412,10 +16206,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -15426,8 +16221,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -15785,6 +16582,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -15970,6 +16772,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -16071,6 +16878,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -16164,6 +16976,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -16259,6 +17076,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -16323,6 +17145,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -16462,10 +17310,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -16476,8 +17325,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -16835,6 +17686,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -17046,6 +17902,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -17146,6 +18007,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -17239,6 +18105,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -17334,6 +18205,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -17398,6 +18274,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -17537,10 +18438,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -17551,8 +18453,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -17906,6 +18809,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -18089,6 +18997,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -18189,6 +19102,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -18282,6 +19200,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -18377,6 +19300,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -18441,6 +19369,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -18580,10 +19533,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -18594,8 +19548,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -18949,6 +19904,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -19132,6 +20092,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -19232,6 +20197,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -19325,6 +20295,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -19420,6 +20395,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -19484,6 +20464,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -19623,10 +20628,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -19637,8 +20643,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -19992,6 +20999,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -20175,6 +21187,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -20275,6 +21292,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -20368,6 +21390,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -20463,6 +21490,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -20527,6 +21559,31 @@ public class CardPaymentTest : TestBase
                     CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                     Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                     Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                    NetworkDetails = new()
+                    {
+                        Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                        Pulse = new(),
+                        Visa = new(
+                            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                            {
+                                DriverOrVehicleIdentifier = null,
+                                FuelQuantity = "11.436",
+                                FuelType = CardPayments::FuelType.Regular,
+                                FuelUnitCostAmount = 529,
+                                FuelUnitCostCurrency = "USD",
+                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                GrossFuelPriceAmount = 6060,
+                                GrossFuelPriceCurrency = "USD",
+                                GrossNonFuelPriceAmount = null,
+                                GrossNonFuelPriceCurrency = "USD",
+                                NetNonFuelPriceAmount = null,
+                                NetNonFuelPriceCurrency = "USD",
+                                OdometerReading = null,
+                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                ServiceType = CardPayments::ServiceType.SelfService,
+                            }
+                        ),
+                    },
                     NetworkIdentifiers = new()
                     {
                         AuthorizationIdentificationResponse = null,
@@ -20666,10 +21723,11 @@ public class CardPaymentTest : TestBase
                         {
                             EmployeeNumber = "employee_number",
                             FuelQuantity = "-16699",
-                            FuelType = CardPayments::FuelType.Regular,
+                            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                             FuelUnitCostAmount = 0,
                             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                            FuelUnitOfMeasure =
+                                CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                             GrossFuelPriceAmount = 0,
                             GrossFuelPriceCurrency = "gross_fuel_price_currency",
                             GrossNonFuelPriceAmount = 0,
@@ -20680,8 +21738,9 @@ public class CardPaymentTest : TestBase
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
-                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                            ServiceType = CardPayments::ServiceType.FullService,
+                            PurchaseType =
+                                CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                             TrailerNumber = "trailer_number",
                         },
                         LocalTaxAmount = null,
@@ -21035,6 +22094,11 @@ public class CardPaymentTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -21261,6 +22325,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -21362,6 +22431,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -21455,6 +22529,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -21550,6 +22629,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -21614,6 +22698,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -21753,10 +22863,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -21767,8 +22878,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -22126,6 +23239,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -22311,6 +23429,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -22412,6 +23535,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -22505,6 +23633,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -22600,6 +23733,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -22664,6 +23802,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -22803,10 +23967,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -22817,8 +23982,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -23176,6 +24343,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -23361,6 +24533,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -23462,6 +24639,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -23555,6 +24737,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -23650,6 +24837,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -23714,6 +24906,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -23853,10 +25071,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -23867,8 +25086,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -24226,6 +25447,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -24411,6 +25637,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -24512,6 +25743,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -24605,6 +25841,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -24700,6 +25941,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -24764,6 +26010,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -24903,10 +26175,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -24917,8 +26190,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -25276,6 +26551,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -25491,6 +26771,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -25592,6 +26877,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -25685,6 +26975,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -25780,6 +27075,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -25844,6 +27144,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -25983,10 +27309,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -25997,8 +27324,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -26356,6 +27685,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -26541,6 +27875,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -26642,6 +27981,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -26735,6 +28079,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -26830,6 +28179,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -26894,6 +28248,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -27033,10 +28413,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -27047,8 +28428,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -27406,6 +28789,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -27591,6 +28979,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -27692,6 +29085,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -27785,6 +29183,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -27880,6 +29283,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -27944,6 +29352,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -28083,10 +29517,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -28097,8 +29532,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -28456,6 +29893,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -28641,6 +30083,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -28742,6 +30189,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -28835,6 +30287,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -28930,6 +30387,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -28994,6 +30456,32 @@ public class CardPaymentTest : TestBase
                         CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                         Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                         Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                        NetworkDetails = new()
+                        {
+                            Category =
+                                CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                            Pulse = new(),
+                            Visa = new(
+                                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                                {
+                                    DriverOrVehicleIdentifier = null,
+                                    FuelQuantity = "11.436",
+                                    FuelType = CardPayments::FuelType.Regular,
+                                    FuelUnitCostAmount = 529,
+                                    FuelUnitCostCurrency = "USD",
+                                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                                    GrossFuelPriceAmount = 6060,
+                                    GrossFuelPriceCurrency = "USD",
+                                    GrossNonFuelPriceAmount = null,
+                                    GrossNonFuelPriceCurrency = "USD",
+                                    NetNonFuelPriceAmount = null,
+                                    NetNonFuelPriceCurrency = "USD",
+                                    OdometerReading = null,
+                                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                                    ServiceType = CardPayments::ServiceType.SelfService,
+                                }
+                            ),
+                        },
                         NetworkIdentifiers = new()
                         {
                             AuthorizationIdentificationResponse = null,
@@ -29133,10 +30621,11 @@ public class CardPaymentTest : TestBase
                             {
                                 EmployeeNumber = "employee_number",
                                 FuelQuantity = "-16699",
-                                FuelType = CardPayments::FuelType.Regular,
+                                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                                 FuelUnitCostAmount = 0,
                                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                                FuelUnitOfMeasure =
+                                    CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                                 GrossFuelPriceAmount = 0,
                                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                                 GrossNonFuelPriceAmount = 0,
@@ -29147,8 +30636,10 @@ public class CardPaymentTest : TestBase
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
-                                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                                ServiceType = CardPayments::ServiceType.FullService,
+                                PurchaseType =
+                                    CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                                ServiceType =
+                                    CardPayments::PurchaseDetailsFleetServiceType.FullService,
                                 TrailerNumber = "trailer_number",
                             },
                             LocalTaxAmount = null,
@@ -29506,6 +30997,11 @@ public class CardPaymentTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -29713,6 +31209,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -29812,6 +31313,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -29905,6 +31411,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -30000,6 +31511,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -30064,6 +31580,31 @@ public class ElementTest : TestBase
                 CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                 Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                 Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                NetworkDetails = new()
+                {
+                    Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                    Pulse = new(),
+                    Visa = new(
+                        new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                        {
+                            DriverOrVehicleIdentifier = null,
+                            FuelQuantity = "11.436",
+                            FuelType = CardPayments::FuelType.Regular,
+                            FuelUnitCostAmount = 529,
+                            FuelUnitCostCurrency = "USD",
+                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                            GrossFuelPriceAmount = 6060,
+                            GrossFuelPriceCurrency = "USD",
+                            GrossNonFuelPriceAmount = null,
+                            GrossNonFuelPriceCurrency = "USD",
+                            NetNonFuelPriceAmount = null,
+                            NetNonFuelPriceCurrency = "USD",
+                            OdometerReading = null,
+                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::ServiceType.SelfService,
+                        }
+                    ),
+                },
                 NetworkIdentifiers = new()
                 {
                     AuthorizationIdentificationResponse = null,
@@ -30203,10 +31744,11 @@ public class ElementTest : TestBase
                     {
                         EmployeeNumber = "employee_number",
                         FuelQuantity = "-16699",
-                        FuelType = CardPayments::FuelType.Regular,
+                        FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                         FuelUnitCostAmount = 0,
                         FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                        FuelUnitOfMeasure =
+                            CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                         GrossFuelPriceAmount = 0,
                         GrossFuelPriceCurrency = "gross_fuel_price_currency",
                         GrossNonFuelPriceAmount = 0,
@@ -30217,8 +31759,8 @@ public class ElementTest : TestBase
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                         NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
-                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                        ServiceType = CardPayments::ServiceType.FullService,
+                        PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                         TrailerNumber = "trailer_number",
                     },
                     LocalTaxAmount = null,
@@ -30568,6 +32110,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -30748,6 +32295,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -30845,6 +32397,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -30938,6 +32495,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -31032,6 +32594,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -31096,6 +32663,31 @@ public class ElementTest : TestBase
             CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
             Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
             Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+            NetworkDetails = new()
+            {
+                Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                Pulse = new(),
+                Visa = new(
+                    new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                    {
+                        DriverOrVehicleIdentifier = null,
+                        FuelQuantity = "11.436",
+                        FuelType = CardPayments::FuelType.Regular,
+                        FuelUnitCostAmount = 529,
+                        FuelUnitCostCurrency = "USD",
+                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                        GrossFuelPriceAmount = 6060,
+                        GrossFuelPriceCurrency = "USD",
+                        GrossNonFuelPriceAmount = null,
+                        GrossNonFuelPriceCurrency = "USD",
+                        NetNonFuelPriceAmount = null,
+                        NetNonFuelPriceCurrency = "USD",
+                        OdometerReading = null,
+                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::ServiceType.SelfService,
+                    }
+                ),
+            },
             NetworkIdentifiers = new()
             {
                 AuthorizationIdentificationResponse = null,
@@ -31231,10 +32823,10 @@ public class ElementTest : TestBase
                 {
                     EmployeeNumber = "employee_number",
                     FuelQuantity = "-16699",
-                    FuelType = CardPayments::FuelType.Regular,
+                    FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                     FuelUnitCostAmount = 0,
                     FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                     GrossFuelPriceAmount = 0,
                     GrossFuelPriceCurrency = "gross_fuel_price_currency",
                     GrossNonFuelPriceAmount = 0,
@@ -31245,8 +32837,8 @@ public class ElementTest : TestBase
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                     NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
-                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                    ServiceType = CardPayments::ServiceType.FullService,
+                    PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                     TrailerNumber = "trailer_number",
                 },
                 LocalTaxAmount = null,
@@ -31594,6 +33186,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -31795,6 +33392,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -31894,6 +33496,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -31987,6 +33594,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -32082,6 +33694,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -32146,6 +33763,31 @@ public class ElementTest : TestBase
                 CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                 Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                 Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                NetworkDetails = new()
+                {
+                    Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                    Pulse = new(),
+                    Visa = new(
+                        new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                        {
+                            DriverOrVehicleIdentifier = null,
+                            FuelQuantity = "11.436",
+                            FuelType = CardPayments::FuelType.Regular,
+                            FuelUnitCostAmount = 529,
+                            FuelUnitCostCurrency = "USD",
+                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                            GrossFuelPriceAmount = 6060,
+                            GrossFuelPriceCurrency = "USD",
+                            GrossNonFuelPriceAmount = null,
+                            GrossNonFuelPriceCurrency = "USD",
+                            NetNonFuelPriceAmount = null,
+                            NetNonFuelPriceCurrency = "USD",
+                            OdometerReading = null,
+                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::ServiceType.SelfService,
+                        }
+                    ),
+                },
                 NetworkIdentifiers = new()
                 {
                     AuthorizationIdentificationResponse = null,
@@ -32285,10 +33927,11 @@ public class ElementTest : TestBase
                     {
                         EmployeeNumber = "employee_number",
                         FuelQuantity = "-16699",
-                        FuelType = CardPayments::FuelType.Regular,
+                        FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                         FuelUnitCostAmount = 0,
                         FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                        FuelUnitOfMeasure =
+                            CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                         GrossFuelPriceAmount = 0,
                         GrossFuelPriceCurrency = "gross_fuel_price_currency",
                         GrossNonFuelPriceAmount = 0,
@@ -32299,8 +33942,8 @@ public class ElementTest : TestBase
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                         NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
-                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                        ServiceType = CardPayments::ServiceType.FullService,
+                        PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                         TrailerNumber = "trailer_number",
                     },
                     LocalTaxAmount = null,
@@ -32650,6 +34293,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -32844,6 +34492,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -32943,6 +34596,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -33036,6 +34694,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -33131,6 +34794,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -33195,6 +34863,31 @@ public class ElementTest : TestBase
                 CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                 Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                 Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                NetworkDetails = new()
+                {
+                    Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                    Pulse = new(),
+                    Visa = new(
+                        new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                        {
+                            DriverOrVehicleIdentifier = null,
+                            FuelQuantity = "11.436",
+                            FuelType = CardPayments::FuelType.Regular,
+                            FuelUnitCostAmount = 529,
+                            FuelUnitCostCurrency = "USD",
+                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                            GrossFuelPriceAmount = 6060,
+                            GrossFuelPriceCurrency = "USD",
+                            GrossNonFuelPriceAmount = null,
+                            GrossNonFuelPriceCurrency = "USD",
+                            NetNonFuelPriceAmount = null,
+                            NetNonFuelPriceCurrency = "USD",
+                            OdometerReading = null,
+                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::ServiceType.SelfService,
+                        }
+                    ),
+                },
                 NetworkIdentifiers = new()
                 {
                     AuthorizationIdentificationResponse = null,
@@ -33334,10 +35027,11 @@ public class ElementTest : TestBase
                     {
                         EmployeeNumber = "employee_number",
                         FuelQuantity = "-16699",
-                        FuelType = CardPayments::FuelType.Regular,
+                        FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                         FuelUnitCostAmount = 0,
                         FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                        FuelUnitOfMeasure =
+                            CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                         GrossFuelPriceAmount = 0,
                         GrossFuelPriceCurrency = "gross_fuel_price_currency",
                         GrossNonFuelPriceAmount = 0,
@@ -33348,8 +35042,8 @@ public class ElementTest : TestBase
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                         NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
-                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                        ServiceType = CardPayments::ServiceType.FullService,
+                        PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                         TrailerNumber = "trailer_number",
                     },
                     LocalTaxAmount = null,
@@ -33699,6 +35393,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -33886,6 +35585,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -33983,6 +35687,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -34076,6 +35785,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -34170,6 +35884,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -34234,6 +35953,31 @@ public class ElementTest : TestBase
             CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
             Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
             Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+            NetworkDetails = new()
+            {
+                Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                Pulse = new(),
+                Visa = new(
+                    new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                    {
+                        DriverOrVehicleIdentifier = null,
+                        FuelQuantity = "11.436",
+                        FuelType = CardPayments::FuelType.Regular,
+                        FuelUnitCostAmount = 529,
+                        FuelUnitCostCurrency = "USD",
+                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                        GrossFuelPriceAmount = 6060,
+                        GrossFuelPriceCurrency = "USD",
+                        GrossNonFuelPriceAmount = null,
+                        GrossNonFuelPriceCurrency = "USD",
+                        NetNonFuelPriceAmount = null,
+                        NetNonFuelPriceCurrency = "USD",
+                        OdometerReading = null,
+                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::ServiceType.SelfService,
+                    }
+                ),
+            },
             NetworkIdentifiers = new()
             {
                 AuthorizationIdentificationResponse = null,
@@ -34369,10 +36113,10 @@ public class ElementTest : TestBase
                 {
                     EmployeeNumber = "employee_number",
                     FuelQuantity = "-16699",
-                    FuelType = CardPayments::FuelType.Regular,
+                    FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                     FuelUnitCostAmount = 0,
                     FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                     GrossFuelPriceAmount = 0,
                     GrossFuelPriceCurrency = "gross_fuel_price_currency",
                     GrossNonFuelPriceAmount = 0,
@@ -34383,8 +36127,8 @@ public class ElementTest : TestBase
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                     NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
-                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                    ServiceType = CardPayments::ServiceType.FullService,
+                    PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                     TrailerNumber = "trailer_number",
                 },
                 LocalTaxAmount = null,
@@ -34732,6 +36476,11 @@ public class ElementTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -34933,6 +36682,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -35032,6 +36786,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -35125,6 +36884,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -35220,6 +36984,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -35284,6 +37053,31 @@ public class ElementTest : TestBase
                 CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                 Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                 Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                NetworkDetails = new()
+                {
+                    Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                    Pulse = new(),
+                    Visa = new(
+                        new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                        {
+                            DriverOrVehicleIdentifier = null,
+                            FuelQuantity = "11.436",
+                            FuelType = CardPayments::FuelType.Regular,
+                            FuelUnitCostAmount = 529,
+                            FuelUnitCostCurrency = "USD",
+                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                            GrossFuelPriceAmount = 6060,
+                            GrossFuelPriceCurrency = "USD",
+                            GrossNonFuelPriceAmount = null,
+                            GrossNonFuelPriceCurrency = "USD",
+                            NetNonFuelPriceAmount = null,
+                            NetNonFuelPriceCurrency = "USD",
+                            OdometerReading = null,
+                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::ServiceType.SelfService,
+                        }
+                    ),
+                },
                 NetworkIdentifiers = new()
                 {
                     AuthorizationIdentificationResponse = null,
@@ -35423,10 +37217,11 @@ public class ElementTest : TestBase
                     {
                         EmployeeNumber = "employee_number",
                         FuelQuantity = "-16699",
-                        FuelType = CardPayments::FuelType.Regular,
+                        FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                         FuelUnitCostAmount = 0,
                         FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                        FuelUnitOfMeasure =
+                            CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                         GrossFuelPriceAmount = 0,
                         GrossFuelPriceCurrency = "gross_fuel_price_currency",
                         GrossNonFuelPriceAmount = 0,
@@ -35437,8 +37232,8 @@ public class ElementTest : TestBase
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                         NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
-                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                        ServiceType = CardPayments::ServiceType.FullService,
+                        PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                         TrailerNumber = "trailer_number",
                     },
                     LocalTaxAmount = null,
@@ -35788,6 +37583,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -36102,6 +37902,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -36201,6 +38006,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -36294,6 +38104,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -36389,6 +38204,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -36453,6 +38273,31 @@ public class ElementTest : TestBase
                 CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
                 Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
                 Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+                NetworkDetails = new()
+                {
+                    Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                    Pulse = new(),
+                    Visa = new(
+                        new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                        {
+                            DriverOrVehicleIdentifier = null,
+                            FuelQuantity = "11.436",
+                            FuelType = CardPayments::FuelType.Regular,
+                            FuelUnitCostAmount = 529,
+                            FuelUnitCostCurrency = "USD",
+                            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                            GrossFuelPriceAmount = 6060,
+                            GrossFuelPriceCurrency = "USD",
+                            GrossNonFuelPriceAmount = null,
+                            GrossNonFuelPriceCurrency = "USD",
+                            NetNonFuelPriceAmount = null,
+                            NetNonFuelPriceCurrency = "USD",
+                            OdometerReading = null,
+                            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                            ServiceType = CardPayments::ServiceType.SelfService,
+                        }
+                    ),
+                },
                 NetworkIdentifiers = new()
                 {
                     AuthorizationIdentificationResponse = null,
@@ -36592,10 +38437,11 @@ public class ElementTest : TestBase
                     {
                         EmployeeNumber = "employee_number",
                         FuelQuantity = "-16699",
-                        FuelType = CardPayments::FuelType.Regular,
+                        FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                         FuelUnitCostAmount = 0,
                         FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                        FuelUnitOfMeasure =
+                            CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                         GrossFuelPriceAmount = 0,
                         GrossFuelPriceCurrency = "gross_fuel_price_currency",
                         GrossNonFuelPriceAmount = 0,
@@ -36606,8 +38452,8 @@ public class ElementTest : TestBase
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                         NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
-                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                        ServiceType = CardPayments::ServiceType.FullService,
+                        PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                         TrailerNumber = "trailer_number",
                     },
                     LocalTaxAmount = null,
@@ -36957,6 +38803,11 @@ public class ElementTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
@@ -39564,6 +41415,11 @@ public class CardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -39657,6 +41513,11 @@ public class CardAuthorizationTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
                 TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -39787,6 +41648,11 @@ public class CardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -39892,6 +41758,11 @@ public class CardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -39992,6 +41863,11 @@ public class CardAuthorizationTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
                 TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -40122,6 +41998,11 @@ public class CardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -40221,6 +42102,11 @@ public class CardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = CardPayments::TerminalEntryCapability.MagneticStripe,
@@ -41462,6 +43348,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41474,6 +43365,11 @@ public class NetworkDetailsTest : TestBase
         CardPayments::Visa expectedVisa = new()
         {
             ElectronicCommerceIndicator = CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41495,6 +43391,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41521,6 +43422,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41540,6 +43446,11 @@ public class NetworkDetailsTest : TestBase
         CardPayments::Visa expectedVisa = new()
         {
             ElectronicCommerceIndicator = CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41561,6 +43472,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41581,6 +43497,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41709,6 +43630,11 @@ public class VisaTest : TestBase
         var model = new CardPayments::Visa
         {
             ElectronicCommerceIndicator = CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41719,6 +43645,11 @@ public class VisaTest : TestBase
             CardPayments::ElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::ElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::Fleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<string, CardPayments::PointOfServiceEntryMode> expectedPointOfServiceEntryMode =
             CardPayments::PointOfServiceEntryMode.Unknown;
         ApiEnum<string, CardPayments::StandInProcessingReason> expectedStandInProcessingReason =
@@ -41727,6 +43658,7 @@ public class VisaTest : TestBase
             CardPayments::TerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -41738,6 +43670,11 @@ public class VisaTest : TestBase
         var model = new CardPayments::Visa
         {
             ElectronicCommerceIndicator = CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41758,6 +43695,11 @@ public class VisaTest : TestBase
         var model = new CardPayments::Visa
         {
             ElectronicCommerceIndicator = CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41775,6 +43717,11 @@ public class VisaTest : TestBase
             CardPayments::ElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::ElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::Fleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<string, CardPayments::PointOfServiceEntryMode> expectedPointOfServiceEntryMode =
             CardPayments::PointOfServiceEntryMode.Unknown;
         ApiEnum<string, CardPayments::StandInProcessingReason> expectedStandInProcessingReason =
@@ -41783,6 +43730,7 @@ public class VisaTest : TestBase
             CardPayments::TerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -41794,6 +43742,11 @@ public class VisaTest : TestBase
         var model = new CardPayments::Visa
         {
             ElectronicCommerceIndicator = CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41808,6 +43761,11 @@ public class VisaTest : TestBase
         var model = new CardPayments::Visa
         {
             ElectronicCommerceIndicator = CardPayments::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = CardPayments::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = CardPayments::TerminalEntryCapability.Unknown,
@@ -41886,6 +43844,92 @@ public class ElectronicCommerceIndicatorTest : TestBase
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class FleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<CardPayments::Fleet>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<CardPayments::Fleet>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        CardPayments::Fleet copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
@@ -43551,6 +45595,11 @@ public class CardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -43639,6 +45688,11 @@ public class CardBalanceInquiryTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -43758,6 +45812,11 @@ public class CardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -43860,6 +45919,11 @@ public class CardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -43955,6 +46019,11 @@ public class CardBalanceInquiryTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -44074,6 +46143,11 @@ public class CardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -44170,6 +46244,11 @@ public class CardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -45404,6 +47483,11 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -45420,6 +47504,11 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -45444,6 +47533,11 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -45474,6 +47568,11 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -45498,6 +47597,11 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -45522,6 +47626,11 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -45545,6 +47654,11 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -45681,6 +47795,11 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -45694,6 +47813,11 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode
@@ -45711,6 +47835,7 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             CardPayments::CardBalanceInquiryNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -45723,6 +47848,11 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -45748,6 +47878,11 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -45769,6 +47904,11 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode
@@ -45786,6 +47926,7 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             CardPayments::CardBalanceInquiryNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -45798,6 +47939,11 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -45816,6 +47962,11 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -45947,6 +48098,94 @@ public class CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicatorTest
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
@@ -47512,6 +49751,11 @@ public class CardDeclineTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -47607,6 +49851,11 @@ public class CardDeclineTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -47741,6 +49990,11 @@ public class CardDeclineTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -47850,6 +50104,11 @@ public class CardDeclineTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -47952,6 +50211,11 @@ public class CardDeclineTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -48086,6 +50350,11 @@ public class CardDeclineTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -48189,6 +50458,11 @@ public class CardDeclineTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -49552,6 +51826,11 @@ public class CardDeclineNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -49568,6 +51847,11 @@ public class CardDeclineNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -49592,6 +51876,11 @@ public class CardDeclineNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -49621,6 +51910,11 @@ public class CardDeclineNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -49644,6 +51938,11 @@ public class CardDeclineNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -49668,6 +51967,11 @@ public class CardDeclineNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -49691,6 +51995,11 @@ public class CardDeclineNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -49825,6 +52134,11 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -49838,6 +52152,11 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardDeclineNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode
@@ -49855,6 +52174,7 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             CardPayments::CardDeclineNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -49867,6 +52187,11 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -49891,6 +52216,11 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -49911,6 +52241,11 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardDeclineNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode
@@ -49928,6 +52263,7 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             CardPayments::CardDeclineNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -49940,6 +52276,11 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -49958,6 +52299,11 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardDeclineNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -50069,6 +52415,94 @@ public class CardDeclineNetworkDetailsVisaElectronicCommerceIndicatorTest : Test
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardDeclineNetworkDetailsVisaFleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardDeclineNetworkDetailsVisaFleet>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardDeclineNetworkDetailsVisaFleet>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        CardPayments::CardDeclineNetworkDetailsVisaFleet copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
@@ -51674,6 +54108,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -51770,6 +54209,11 @@ public class CardFinancialTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -51901,6 +54345,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -52009,6 +54458,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -52112,6 +54566,11 @@ public class CardFinancialTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -52243,6 +54702,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -52345,6 +54809,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -53703,6 +56172,11 @@ public class CardFinancialNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -53719,6 +56193,11 @@ public class CardFinancialNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -53743,6 +56222,11 @@ public class CardFinancialNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -53772,6 +56256,11 @@ public class CardFinancialNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -53795,6 +56284,11 @@ public class CardFinancialNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -53819,6 +56313,11 @@ public class CardFinancialNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -53842,6 +56341,11 @@ public class CardFinancialNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -53978,6 +56482,11 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -53991,6 +56500,11 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardFinancialNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode
@@ -54008,6 +56522,7 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             CardPayments::CardFinancialNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -54020,6 +56535,11 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -54045,6 +56565,11 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -54066,6 +56591,11 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardFinancialNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode
@@ -54083,6 +56613,7 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             CardPayments::CardFinancialNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -54095,6 +56626,11 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -54113,6 +56649,11 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardFinancialNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -54240,6 +56781,94 @@ public class CardFinancialNetworkDetailsVisaElectronicCommerceIndicatorTest : Te
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardFinancialNetworkDetailsVisaFleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFinancialNetworkDetailsVisaFleet>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFinancialNetworkDetailsVisaFleet>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        CardPayments::CardFinancialNetworkDetailsVisaFleet copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
@@ -55744,6 +58373,31 @@ public class CardFuelConfirmationTest : TestBase
             CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
             Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
             Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+            NetworkDetails = new()
+            {
+                Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                Pulse = new(),
+                Visa = new(
+                    new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                    {
+                        DriverOrVehicleIdentifier = null,
+                        FuelQuantity = "11.436",
+                        FuelType = CardPayments::FuelType.Regular,
+                        FuelUnitCostAmount = 529,
+                        FuelUnitCostCurrency = "USD",
+                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                        GrossFuelPriceAmount = 6060,
+                        GrossFuelPriceCurrency = "USD",
+                        GrossNonFuelPriceAmount = null,
+                        GrossNonFuelPriceCurrency = "USD",
+                        NetNonFuelPriceAmount = null,
+                        NetNonFuelPriceCurrency = "USD",
+                        OdometerReading = null,
+                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::ServiceType.SelfService,
+                    }
+                ),
+            },
             NetworkIdentifiers = new()
             {
                 AuthorizationIdentificationResponse = null,
@@ -55775,6 +58429,31 @@ public class CardFuelConfirmationTest : TestBase
             CardPayments::CardFuelConfirmationCurrency.Usd;
         ApiEnum<string, CardPayments::CardFuelConfirmationNetwork> expectedNetwork =
             CardPayments::CardFuelConfirmationNetwork.Visa;
+        CardPayments::CardFuelConfirmationNetworkDetails expectedNetworkDetails = new()
+        {
+            Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+            Pulse = new(),
+            Visa = new(
+                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                {
+                    DriverOrVehicleIdentifier = null,
+                    FuelQuantity = "11.436",
+                    FuelType = CardPayments::FuelType.Regular,
+                    FuelUnitCostAmount = 529,
+                    FuelUnitCostCurrency = "USD",
+                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                    GrossFuelPriceAmount = 6060,
+                    GrossFuelPriceCurrency = "USD",
+                    GrossNonFuelPriceAmount = null,
+                    GrossNonFuelPriceCurrency = "USD",
+                    NetNonFuelPriceAmount = null,
+                    NetNonFuelPriceCurrency = "USD",
+                    OdometerReading = null,
+                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::ServiceType.SelfService,
+                }
+            ),
+        };
         CardPayments::CardFuelConfirmationNetworkIdentifiers expectedNetworkIdentifiers = new()
         {
             AuthorizationIdentificationResponse = null,
@@ -55804,6 +58483,7 @@ public class CardFuelConfirmationTest : TestBase
         Assert.Equal(expectedCardAuthorizationID, model.CardAuthorizationID);
         Assert.Equal(expectedCurrency, model.Currency);
         Assert.Equal(expectedNetwork, model.Network);
+        Assert.Equal(expectedNetworkDetails, model.NetworkDetails);
         Assert.Equal(expectedNetworkIdentifiers, model.NetworkIdentifiers);
         Assert.Equal(expectedPendingTransactionID, model.PendingTransactionID);
         Assert.Equal(expectedSchemeFees.Count, model.SchemeFees.Count);
@@ -55824,6 +58504,31 @@ public class CardFuelConfirmationTest : TestBase
             CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
             Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
             Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+            NetworkDetails = new()
+            {
+                Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                Pulse = new(),
+                Visa = new(
+                    new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                    {
+                        DriverOrVehicleIdentifier = null,
+                        FuelQuantity = "11.436",
+                        FuelType = CardPayments::FuelType.Regular,
+                        FuelUnitCostAmount = 529,
+                        FuelUnitCostCurrency = "USD",
+                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                        GrossFuelPriceAmount = 6060,
+                        GrossFuelPriceCurrency = "USD",
+                        GrossNonFuelPriceAmount = null,
+                        GrossNonFuelPriceCurrency = "USD",
+                        NetNonFuelPriceAmount = null,
+                        NetNonFuelPriceCurrency = "USD",
+                        OdometerReading = null,
+                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::ServiceType.SelfService,
+                    }
+                ),
+            },
             NetworkIdentifiers = new()
             {
                 AuthorizationIdentificationResponse = null,
@@ -55867,6 +58572,31 @@ public class CardFuelConfirmationTest : TestBase
             CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
             Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
             Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+            NetworkDetails = new()
+            {
+                Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                Pulse = new(),
+                Visa = new(
+                    new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                    {
+                        DriverOrVehicleIdentifier = null,
+                        FuelQuantity = "11.436",
+                        FuelType = CardPayments::FuelType.Regular,
+                        FuelUnitCostAmount = 529,
+                        FuelUnitCostCurrency = "USD",
+                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                        GrossFuelPriceAmount = 6060,
+                        GrossFuelPriceCurrency = "USD",
+                        GrossNonFuelPriceAmount = null,
+                        GrossNonFuelPriceCurrency = "USD",
+                        NetNonFuelPriceAmount = null,
+                        NetNonFuelPriceCurrency = "USD",
+                        OdometerReading = null,
+                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::ServiceType.SelfService,
+                    }
+                ),
+            },
             NetworkIdentifiers = new()
             {
                 AuthorizationIdentificationResponse = null,
@@ -55905,6 +58635,31 @@ public class CardFuelConfirmationTest : TestBase
             CardPayments::CardFuelConfirmationCurrency.Usd;
         ApiEnum<string, CardPayments::CardFuelConfirmationNetwork> expectedNetwork =
             CardPayments::CardFuelConfirmationNetwork.Visa;
+        CardPayments::CardFuelConfirmationNetworkDetails expectedNetworkDetails = new()
+        {
+            Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+            Pulse = new(),
+            Visa = new(
+                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                {
+                    DriverOrVehicleIdentifier = null,
+                    FuelQuantity = "11.436",
+                    FuelType = CardPayments::FuelType.Regular,
+                    FuelUnitCostAmount = 529,
+                    FuelUnitCostCurrency = "USD",
+                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                    GrossFuelPriceAmount = 6060,
+                    GrossFuelPriceCurrency = "USD",
+                    GrossNonFuelPriceAmount = null,
+                    GrossNonFuelPriceCurrency = "USD",
+                    NetNonFuelPriceAmount = null,
+                    NetNonFuelPriceCurrency = "USD",
+                    OdometerReading = null,
+                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::ServiceType.SelfService,
+                }
+            ),
+        };
         CardPayments::CardFuelConfirmationNetworkIdentifiers expectedNetworkIdentifiers = new()
         {
             AuthorizationIdentificationResponse = null,
@@ -55934,6 +58689,7 @@ public class CardFuelConfirmationTest : TestBase
         Assert.Equal(expectedCardAuthorizationID, deserialized.CardAuthorizationID);
         Assert.Equal(expectedCurrency, deserialized.Currency);
         Assert.Equal(expectedNetwork, deserialized.Network);
+        Assert.Equal(expectedNetworkDetails, deserialized.NetworkDetails);
         Assert.Equal(expectedNetworkIdentifiers, deserialized.NetworkIdentifiers);
         Assert.Equal(expectedPendingTransactionID, deserialized.PendingTransactionID);
         Assert.Equal(expectedSchemeFees.Count, deserialized.SchemeFees.Count);
@@ -55954,6 +58710,31 @@ public class CardFuelConfirmationTest : TestBase
             CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
             Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
             Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+            NetworkDetails = new()
+            {
+                Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                Pulse = new(),
+                Visa = new(
+                    new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                    {
+                        DriverOrVehicleIdentifier = null,
+                        FuelQuantity = "11.436",
+                        FuelType = CardPayments::FuelType.Regular,
+                        FuelUnitCostAmount = 529,
+                        FuelUnitCostCurrency = "USD",
+                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                        GrossFuelPriceAmount = 6060,
+                        GrossFuelPriceCurrency = "USD",
+                        GrossNonFuelPriceAmount = null,
+                        GrossNonFuelPriceCurrency = "USD",
+                        NetNonFuelPriceAmount = null,
+                        NetNonFuelPriceCurrency = "USD",
+                        OdometerReading = null,
+                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::ServiceType.SelfService,
+                    }
+                ),
+            },
             NetworkIdentifiers = new()
             {
                 AuthorizationIdentificationResponse = null,
@@ -55991,6 +58772,31 @@ public class CardFuelConfirmationTest : TestBase
             CardAuthorizationID = "card_authorization_6iqxap6ivd0fo5eu3i8x",
             Currency = CardPayments::CardFuelConfirmationCurrency.Usd,
             Network = CardPayments::CardFuelConfirmationNetwork.Visa,
+            NetworkDetails = new()
+            {
+                Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+                Pulse = new(),
+                Visa = new(
+                    new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                    {
+                        DriverOrVehicleIdentifier = null,
+                        FuelQuantity = "11.436",
+                        FuelType = CardPayments::FuelType.Regular,
+                        FuelUnitCostAmount = 529,
+                        FuelUnitCostCurrency = "USD",
+                        FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.UsGallon,
+                        GrossFuelPriceAmount = 6060,
+                        GrossFuelPriceCurrency = "USD",
+                        GrossNonFuelPriceAmount = null,
+                        GrossNonFuelPriceCurrency = "USD",
+                        NetNonFuelPriceAmount = null,
+                        NetNonFuelPriceCurrency = "USD",
+                        OdometerReading = null,
+                        PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                        ServiceType = CardPayments::ServiceType.SelfService,
+                    }
+                ),
+            },
             NetworkIdentifiers = new()
             {
                 AuthorizationIdentificationResponse = null,
@@ -56123,6 +58929,1251 @@ public class CardFuelConfirmationNetworkTest : TestBase
         var deserialized = JsonSerializer.Deserialize<
             ApiEnum<string, CardPayments::CardFuelConfirmationNetwork>
         >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardFuelConfirmationNetworkDetailsTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetails
+        {
+            Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+            Pulse = new(),
+            Visa = new(
+                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    FuelQuantity = "-16699",
+                    FuelType = CardPayments::FuelType.Regular,
+                    FuelUnitCostAmount = 0,
+                    FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    GrossFuelPriceAmount = 0,
+                    GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                    GrossNonFuelPriceAmount = 0,
+                    GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                    NetNonFuelPriceAmount = 0,
+                    NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    OdometerReading = 0,
+                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::ServiceType.FullService,
+                }
+            ),
+        };
+
+        ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory> expectedCategory =
+            CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa;
+        CardPayments::CardFuelConfirmationNetworkDetailsPulse expectedPulse = new();
+        CardPayments::CardFuelConfirmationNetworkDetailsVisa expectedVisa = new(
+            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                FuelQuantity = "-16699",
+                FuelType = CardPayments::FuelType.Regular,
+                FuelUnitCostAmount = 0,
+                FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                GrossFuelPriceAmount = 0,
+                GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                GrossNonFuelPriceAmount = 0,
+                GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                NetNonFuelPriceAmount = 0,
+                NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                OdometerReading = 0,
+                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                ServiceType = CardPayments::ServiceType.FullService,
+            }
+        );
+
+        Assert.Equal(expectedCategory, model.Category);
+        Assert.Equal(expectedPulse, model.Pulse);
+        Assert.Equal(expectedVisa, model.Visa);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetails
+        {
+            Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+            Pulse = new(),
+            Visa = new(
+                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    FuelQuantity = "-16699",
+                    FuelType = CardPayments::FuelType.Regular,
+                    FuelUnitCostAmount = 0,
+                    FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    GrossFuelPriceAmount = 0,
+                    GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                    GrossNonFuelPriceAmount = 0,
+                    GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                    NetNonFuelPriceAmount = 0,
+                    NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    OdometerReading = 0,
+                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::ServiceType.FullService,
+                }
+            ),
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetails>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetails
+        {
+            Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+            Pulse = new(),
+            Visa = new(
+                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    FuelQuantity = "-16699",
+                    FuelType = CardPayments::FuelType.Regular,
+                    FuelUnitCostAmount = 0,
+                    FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    GrossFuelPriceAmount = 0,
+                    GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                    GrossNonFuelPriceAmount = 0,
+                    GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                    NetNonFuelPriceAmount = 0,
+                    NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    OdometerReading = 0,
+                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::ServiceType.FullService,
+                }
+            ),
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetails>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory> expectedCategory =
+            CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa;
+        CardPayments::CardFuelConfirmationNetworkDetailsPulse expectedPulse = new();
+        CardPayments::CardFuelConfirmationNetworkDetailsVisa expectedVisa = new(
+            new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                FuelQuantity = "-16699",
+                FuelType = CardPayments::FuelType.Regular,
+                FuelUnitCostAmount = 0,
+                FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                GrossFuelPriceAmount = 0,
+                GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                GrossNonFuelPriceAmount = 0,
+                GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                NetNonFuelPriceAmount = 0,
+                NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                OdometerReading = 0,
+                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                ServiceType = CardPayments::ServiceType.FullService,
+            }
+        );
+
+        Assert.Equal(expectedCategory, deserialized.Category);
+        Assert.Equal(expectedPulse, deserialized.Pulse);
+        Assert.Equal(expectedVisa, deserialized.Visa);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetails
+        {
+            Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+            Pulse = new(),
+            Visa = new(
+                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    FuelQuantity = "-16699",
+                    FuelType = CardPayments::FuelType.Regular,
+                    FuelUnitCostAmount = 0,
+                    FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    GrossFuelPriceAmount = 0,
+                    GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                    GrossNonFuelPriceAmount = 0,
+                    GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                    NetNonFuelPriceAmount = 0,
+                    NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    OdometerReading = 0,
+                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::ServiceType.FullService,
+                }
+            ),
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetails
+        {
+            Category = CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa,
+            Pulse = new(),
+            Visa = new(
+                new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    FuelQuantity = "-16699",
+                    FuelType = CardPayments::FuelType.Regular,
+                    FuelUnitCostAmount = 0,
+                    FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    GrossFuelPriceAmount = 0,
+                    GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                    GrossNonFuelPriceAmount = 0,
+                    GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                    NetNonFuelPriceAmount = 0,
+                    NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                    OdometerReading = 0,
+                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::ServiceType.FullService,
+                }
+            ),
+        };
+
+        CardPayments::CardFuelConfirmationNetworkDetails copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardFuelConfirmationNetworkDetailsCategoryTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa)]
+    [InlineData(CardPayments::CardFuelConfirmationNetworkDetailsCategory.Pulse)]
+    public void Validation_Works(CardPayments::CardFuelConfirmationNetworkDetailsCategory rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::CardFuelConfirmationNetworkDetailsCategory.Visa)]
+    [InlineData(CardPayments::CardFuelConfirmationNetworkDetailsCategory.Pulse)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::CardFuelConfirmationNetworkDetailsCategory rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFuelConfirmationNetworkDetailsCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardFuelConfirmationNetworkDetailsPulseTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsPulse { };
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsPulse { };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetailsPulse>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsPulse { };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetailsPulse>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsPulse { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsPulse { };
+
+        CardPayments::CardFuelConfirmationNetworkDetailsPulse copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardFuelConfirmationNetworkDetailsVisaTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisa
+        {
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                FuelQuantity = "-16699",
+                FuelType = CardPayments::FuelType.Regular,
+                FuelUnitCostAmount = 0,
+                FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                GrossFuelPriceAmount = 0,
+                GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                GrossNonFuelPriceAmount = 0,
+                GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                NetNonFuelPriceAmount = 0,
+                NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                OdometerReading = 0,
+                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                ServiceType = CardPayments::ServiceType.FullService,
+            },
+        };
+
+        CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            FuelQuantity = "-16699",
+            FuelType = CardPayments::FuelType.Regular,
+            FuelUnitCostAmount = 0,
+            FuelUnitCostCurrency = "fuel_unit_cost_currency",
+            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            GrossFuelPriceAmount = 0,
+            GrossFuelPriceCurrency = "gross_fuel_price_currency",
+            GrossNonFuelPriceAmount = 0,
+            GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+            NetNonFuelPriceAmount = 0,
+            NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            OdometerReading = 0,
+            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+            ServiceType = CardPayments::ServiceType.FullService,
+        };
+
+        Assert.Equal(expectedFleet, model.Fleet);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisa
+        {
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                FuelQuantity = "-16699",
+                FuelType = CardPayments::FuelType.Regular,
+                FuelUnitCostAmount = 0,
+                FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                GrossFuelPriceAmount = 0,
+                GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                GrossNonFuelPriceAmount = 0,
+                GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                NetNonFuelPriceAmount = 0,
+                NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                OdometerReading = 0,
+                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                ServiceType = CardPayments::ServiceType.FullService,
+            },
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetailsVisa>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisa
+        {
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                FuelQuantity = "-16699",
+                FuelType = CardPayments::FuelType.Regular,
+                FuelUnitCostAmount = 0,
+                FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                GrossFuelPriceAmount = 0,
+                GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                GrossNonFuelPriceAmount = 0,
+                GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                NetNonFuelPriceAmount = 0,
+                NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                OdometerReading = 0,
+                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                ServiceType = CardPayments::ServiceType.FullService,
+            },
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetailsVisa>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            FuelQuantity = "-16699",
+            FuelType = CardPayments::FuelType.Regular,
+            FuelUnitCostAmount = 0,
+            FuelUnitCostCurrency = "fuel_unit_cost_currency",
+            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            GrossFuelPriceAmount = 0,
+            GrossFuelPriceCurrency = "gross_fuel_price_currency",
+            GrossNonFuelPriceAmount = 0,
+            GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+            NetNonFuelPriceAmount = 0,
+            NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            OdometerReading = 0,
+            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+            ServiceType = CardPayments::ServiceType.FullService,
+        };
+
+        Assert.Equal(expectedFleet, deserialized.Fleet);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisa
+        {
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                FuelQuantity = "-16699",
+                FuelType = CardPayments::FuelType.Regular,
+                FuelUnitCostAmount = 0,
+                FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                GrossFuelPriceAmount = 0,
+                GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                GrossNonFuelPriceAmount = 0,
+                GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                NetNonFuelPriceAmount = 0,
+                NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                OdometerReading = 0,
+                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                ServiceType = CardPayments::ServiceType.FullService,
+            },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisa
+        {
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                FuelQuantity = "-16699",
+                FuelType = CardPayments::FuelType.Regular,
+                FuelUnitCostAmount = 0,
+                FuelUnitCostCurrency = "fuel_unit_cost_currency",
+                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                GrossFuelPriceAmount = 0,
+                GrossFuelPriceCurrency = "gross_fuel_price_currency",
+                GrossNonFuelPriceAmount = 0,
+                GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+                NetNonFuelPriceAmount = 0,
+                NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+                OdometerReading = 0,
+                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+                ServiceType = CardPayments::ServiceType.FullService,
+            },
+        };
+
+        CardPayments::CardFuelConfirmationNetworkDetailsVisa copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardFuelConfirmationNetworkDetailsVisaFleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            FuelQuantity = "-16699",
+            FuelType = CardPayments::FuelType.Regular,
+            FuelUnitCostAmount = 0,
+            FuelUnitCostCurrency = "fuel_unit_cost_currency",
+            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            GrossFuelPriceAmount = 0,
+            GrossFuelPriceCurrency = "gross_fuel_price_currency",
+            GrossNonFuelPriceAmount = 0,
+            GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+            NetNonFuelPriceAmount = 0,
+            NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            OdometerReading = 0,
+            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+            ServiceType = CardPayments::ServiceType.FullService,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        string expectedFuelQuantity = "-16699";
+        ApiEnum<string, CardPayments::FuelType> expectedFuelType = CardPayments::FuelType.Regular;
+        long expectedFuelUnitCostAmount = 0;
+        string expectedFuelUnitCostCurrency = "fuel_unit_cost_currency";
+        ApiEnum<string, CardPayments::FuelUnitOfMeasure> expectedFuelUnitOfMeasure =
+            CardPayments::FuelUnitOfMeasure.Liter;
+        long expectedGrossFuelPriceAmount = 0;
+        string expectedGrossFuelPriceCurrency = "gross_fuel_price_currency";
+        long expectedGrossNonFuelPriceAmount = 0;
+        string expectedGrossNonFuelPriceCurrency = "gross_non_fuel_price_currency";
+        long expectedNetNonFuelPriceAmount = 0;
+        string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
+        long expectedOdometerReading = 0;
+        ApiEnum<string, CardPayments::PurchaseType> expectedPurchaseType =
+            CardPayments::PurchaseType.FuelPurchase;
+        ApiEnum<string, CardPayments::ServiceType> expectedServiceType =
+            CardPayments::ServiceType.FullService;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedFuelQuantity, model.FuelQuantity);
+        Assert.Equal(expectedFuelType, model.FuelType);
+        Assert.Equal(expectedFuelUnitCostAmount, model.FuelUnitCostAmount);
+        Assert.Equal(expectedFuelUnitCostCurrency, model.FuelUnitCostCurrency);
+        Assert.Equal(expectedFuelUnitOfMeasure, model.FuelUnitOfMeasure);
+        Assert.Equal(expectedGrossFuelPriceAmount, model.GrossFuelPriceAmount);
+        Assert.Equal(expectedGrossFuelPriceCurrency, model.GrossFuelPriceCurrency);
+        Assert.Equal(expectedGrossNonFuelPriceAmount, model.GrossNonFuelPriceAmount);
+        Assert.Equal(expectedGrossNonFuelPriceCurrency, model.GrossNonFuelPriceCurrency);
+        Assert.Equal(expectedNetNonFuelPriceAmount, model.NetNonFuelPriceAmount);
+        Assert.Equal(expectedNetNonFuelPriceCurrency, model.NetNonFuelPriceCurrency);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+        Assert.Equal(expectedPurchaseType, model.PurchaseType);
+        Assert.Equal(expectedServiceType, model.ServiceType);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            FuelQuantity = "-16699",
+            FuelType = CardPayments::FuelType.Regular,
+            FuelUnitCostAmount = 0,
+            FuelUnitCostCurrency = "fuel_unit_cost_currency",
+            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            GrossFuelPriceAmount = 0,
+            GrossFuelPriceCurrency = "gross_fuel_price_currency",
+            GrossNonFuelPriceAmount = 0,
+            GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+            NetNonFuelPriceAmount = 0,
+            NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            OdometerReading = 0,
+            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+            ServiceType = CardPayments::ServiceType.FullService,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            FuelQuantity = "-16699",
+            FuelType = CardPayments::FuelType.Regular,
+            FuelUnitCostAmount = 0,
+            FuelUnitCostCurrency = "fuel_unit_cost_currency",
+            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            GrossFuelPriceAmount = 0,
+            GrossFuelPriceCurrency = "gross_fuel_price_currency",
+            GrossNonFuelPriceAmount = 0,
+            GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+            NetNonFuelPriceAmount = 0,
+            NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            OdometerReading = 0,
+            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+            ServiceType = CardPayments::ServiceType.FullService,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        string expectedFuelQuantity = "-16699";
+        ApiEnum<string, CardPayments::FuelType> expectedFuelType = CardPayments::FuelType.Regular;
+        long expectedFuelUnitCostAmount = 0;
+        string expectedFuelUnitCostCurrency = "fuel_unit_cost_currency";
+        ApiEnum<string, CardPayments::FuelUnitOfMeasure> expectedFuelUnitOfMeasure =
+            CardPayments::FuelUnitOfMeasure.Liter;
+        long expectedGrossFuelPriceAmount = 0;
+        string expectedGrossFuelPriceCurrency = "gross_fuel_price_currency";
+        long expectedGrossNonFuelPriceAmount = 0;
+        string expectedGrossNonFuelPriceCurrency = "gross_non_fuel_price_currency";
+        long expectedNetNonFuelPriceAmount = 0;
+        string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
+        long expectedOdometerReading = 0;
+        ApiEnum<string, CardPayments::PurchaseType> expectedPurchaseType =
+            CardPayments::PurchaseType.FuelPurchase;
+        ApiEnum<string, CardPayments::ServiceType> expectedServiceType =
+            CardPayments::ServiceType.FullService;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedFuelQuantity, deserialized.FuelQuantity);
+        Assert.Equal(expectedFuelType, deserialized.FuelType);
+        Assert.Equal(expectedFuelUnitCostAmount, deserialized.FuelUnitCostAmount);
+        Assert.Equal(expectedFuelUnitCostCurrency, deserialized.FuelUnitCostCurrency);
+        Assert.Equal(expectedFuelUnitOfMeasure, deserialized.FuelUnitOfMeasure);
+        Assert.Equal(expectedGrossFuelPriceAmount, deserialized.GrossFuelPriceAmount);
+        Assert.Equal(expectedGrossFuelPriceCurrency, deserialized.GrossFuelPriceCurrency);
+        Assert.Equal(expectedGrossNonFuelPriceAmount, deserialized.GrossNonFuelPriceAmount);
+        Assert.Equal(expectedGrossNonFuelPriceCurrency, deserialized.GrossNonFuelPriceCurrency);
+        Assert.Equal(expectedNetNonFuelPriceAmount, deserialized.NetNonFuelPriceAmount);
+        Assert.Equal(expectedNetNonFuelPriceCurrency, deserialized.NetNonFuelPriceCurrency);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+        Assert.Equal(expectedPurchaseType, deserialized.PurchaseType);
+        Assert.Equal(expectedServiceType, deserialized.ServiceType);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            FuelQuantity = "-16699",
+            FuelType = CardPayments::FuelType.Regular,
+            FuelUnitCostAmount = 0,
+            FuelUnitCostCurrency = "fuel_unit_cost_currency",
+            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            GrossFuelPriceAmount = 0,
+            GrossFuelPriceCurrency = "gross_fuel_price_currency",
+            GrossNonFuelPriceAmount = 0,
+            GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+            NetNonFuelPriceAmount = 0,
+            NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            OdometerReading = 0,
+            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+            ServiceType = CardPayments::ServiceType.FullService,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            FuelQuantity = "-16699",
+            FuelType = CardPayments::FuelType.Regular,
+            FuelUnitCostAmount = 0,
+            FuelUnitCostCurrency = "fuel_unit_cost_currency",
+            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            GrossFuelPriceAmount = 0,
+            GrossFuelPriceCurrency = "gross_fuel_price_currency",
+            GrossNonFuelPriceAmount = 0,
+            GrossNonFuelPriceCurrency = "gross_non_fuel_price_currency",
+            NetNonFuelPriceAmount = 0,
+            NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
+            OdometerReading = 0,
+            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
+            ServiceType = CardPayments::ServiceType.FullService,
+        };
+
+        CardPayments::CardFuelConfirmationNetworkDetailsVisaFleet copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class FuelTypeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::FuelType.Regular)]
+    [InlineData(CardPayments::FuelType.MidOrPlus)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2)]
+    [InlineData(CardPayments::FuelType.RegularEthanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.Ethanol7_7Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.GreenGasolineRegular)]
+    [InlineData(CardPayments::FuelType.GreenGasolineMidOrPlus)]
+    [InlineData(CardPayments::FuelType.GreenGasolinePremiumOrSuper)]
+    [InlineData(CardPayments::FuelType.RegularDiesel2)]
+    [InlineData(CardPayments::FuelType.PremiumDiesel2)]
+    [InlineData(CardPayments::FuelType.RegularDiesel1)]
+    [InlineData(CardPayments::FuelType.CompressedNaturalGas)]
+    [InlineData(CardPayments::FuelType.LiquidPropaneGas)]
+    [InlineData(CardPayments::FuelType.LiquidNaturalGas)]
+    [InlineData(CardPayments::FuelType.E85)]
+    [InlineData(CardPayments::FuelType.RegularReformulated)]
+    [InlineData(CardPayments::FuelType.MidOrPlusReformulated)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperReformulated)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2Reformulated)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2Reformulated)]
+    [InlineData(CardPayments::FuelType.DieselOffRoad1_2NonTaxable)]
+    [InlineData(CardPayments::FuelType.DieselOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlendOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.RacingFuel)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol10Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol10Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol2_15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol2_15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.RegularEthanol10Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol10Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol10Blend)]
+    [InlineData(CardPayments::FuelType.B2DieselBlend2Biodiesel)]
+    [InlineData(CardPayments::FuelType.B5DieselBlend5Biodiesel)]
+    [InlineData(CardPayments::FuelType.B10DieselBlend10Biodiesel)]
+    [InlineData(CardPayments::FuelType.B11DieselBlend11Biodiesel)]
+    [InlineData(CardPayments::FuelType.B15DieselBlend15Biodiesel)]
+    [InlineData(CardPayments::FuelType.B20DieselBlend20Biodiesel)]
+    [InlineData(CardPayments::FuelType.B100DieselBlend100Biodiesel)]
+    [InlineData(CardPayments::FuelType.B1DieselBlend1Biodiesel)]
+    [InlineData(CardPayments::FuelType.AdditizedDiesel2)]
+    [InlineData(CardPayments::FuelType.AdditizedDiesel3)]
+    [InlineData(CardPayments::FuelType.B7DieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::FuelType.B7PremiumDieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreater)]
+    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20)]
+    [InlineData(CardPayments::FuelType.DieselExhaustFluidPump)]
+    [InlineData(CardPayments::FuelType.PremiumDiesel1)]
+    [InlineData(CardPayments::FuelType.RegularEthanol15Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumDieselBlendLessThan20Biodiesel)]
+    [InlineData(CardPayments::FuelType.PremiumDieselBlend20OrMoreBiodiesel)]
+    [InlineData(CardPayments::FuelType.B75DieselBlend75Biodiesel)]
+    [InlineData(CardPayments::FuelType.B99DieselBlend99Biodiesel)]
+    [InlineData(CardPayments::FuelType.ReservedForPreauthorizationUseOnly)]
+    [InlineData(CardPayments::FuelType.UndefinedFuelReservedForProprietaryUse)]
+    [InlineData(CardPayments::FuelType.MiscellaneousFuel)]
+    [InlineData(CardPayments::FuelType.JetFuel)]
+    [InlineData(CardPayments::FuelType.AviationFuelRegular)]
+    [InlineData(CardPayments::FuelType.AviationFuelPremium)]
+    [InlineData(CardPayments::FuelType.AviationFuelJp8)]
+    [InlineData(CardPayments::FuelType.AviationFuel4)]
+    [InlineData(CardPayments::FuelType.AviationFuel5)]
+    [InlineData(CardPayments::FuelType.BiojetDiesel)]
+    [InlineData(CardPayments::FuelType.AviationBiofuelGasoline)]
+    [InlineData(CardPayments::FuelType.UndefinedAviationFuelReservedForProprietaryUse)]
+    [InlineData(CardPayments::FuelType.MiscellaneousAviationFuel)]
+    [InlineData(CardPayments::FuelType.MarineFuel1)]
+    [InlineData(CardPayments::FuelType.MarineFuel2)]
+    [InlineData(CardPayments::FuelType.MarineFuel3)]
+    [InlineData(CardPayments::FuelType.MarineFuel4)]
+    [InlineData(CardPayments::FuelType.MarineFuel5)]
+    [InlineData(CardPayments::FuelType.MarineOther)]
+    [InlineData(CardPayments::FuelType.MarineDiesel)]
+    [InlineData(CardPayments::FuelType.MiscellaneousMarineFuel)]
+    [InlineData(CardPayments::FuelType.KeroseneLowSulfur)]
+    [InlineData(CardPayments::FuelType.WhiteGas)]
+    [InlineData(CardPayments::FuelType.HeatingOil)]
+    [InlineData(CardPayments::FuelType.OtherFuelNonTaxable)]
+    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfur)]
+    [InlineData(CardPayments::FuelType.KeroseneLowSulfurNonTaxable)]
+    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfurNonTaxable)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel1_110Volt)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel2_240Volt)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel3_480Volt)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend2OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend5OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend10OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend11OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend15OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend20OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel1OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel2OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel1PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel2PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.AdditiveDosage)]
+    [InlineData(CardPayments::FuelType.EthanolBlendsE16ToE84)]
+    [InlineData(CardPayments::FuelType.LowOctaneUnleaded)]
+    [InlineData(CardPayments::FuelType.BlendedDiesel1And2)]
+    [InlineData(CardPayments::FuelType.OffRoadRegularNonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadMidOrPlusNonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuperNonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadMidOrPlus2NonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuper2NonTaxable)]
+    [InlineData(CardPayments::FuelType.RecreationalFuel90Octane)]
+    [InlineData(CardPayments::FuelType.HydrogenH35)]
+    [InlineData(CardPayments::FuelType.HydrogenH70)]
+    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend1OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend75OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend99OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend100OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel4_800Volt)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel5Megawatt)]
+    [InlineData(CardPayments::FuelType.HydrotreatedVegetableOil100)]
+    [InlineData(CardPayments::FuelType.BioCompressedNaturalGas)]
+    [InlineData(CardPayments::FuelType.MiscellaneousOtherFuel)]
+    public void Validation_Works(CardPayments::FuelType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::FuelType> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::FuelType.Regular)]
+    [InlineData(CardPayments::FuelType.MidOrPlus)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2)]
+    [InlineData(CardPayments::FuelType.RegularEthanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.Ethanol7_7Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.GreenGasolineRegular)]
+    [InlineData(CardPayments::FuelType.GreenGasolineMidOrPlus)]
+    [InlineData(CardPayments::FuelType.GreenGasolinePremiumOrSuper)]
+    [InlineData(CardPayments::FuelType.RegularDiesel2)]
+    [InlineData(CardPayments::FuelType.PremiumDiesel2)]
+    [InlineData(CardPayments::FuelType.RegularDiesel1)]
+    [InlineData(CardPayments::FuelType.CompressedNaturalGas)]
+    [InlineData(CardPayments::FuelType.LiquidPropaneGas)]
+    [InlineData(CardPayments::FuelType.LiquidNaturalGas)]
+    [InlineData(CardPayments::FuelType.E85)]
+    [InlineData(CardPayments::FuelType.RegularReformulated)]
+    [InlineData(CardPayments::FuelType.MidOrPlusReformulated)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperReformulated)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2Reformulated)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2Reformulated)]
+    [InlineData(CardPayments::FuelType.DieselOffRoad1_2NonTaxable)]
+    [InlineData(CardPayments::FuelType.DieselOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlendOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.RacingFuel)]
+    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol10Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol10Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol2_15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol2_15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::FuelType.RegularEthanol10Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol10Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol10Blend)]
+    [InlineData(CardPayments::FuelType.B2DieselBlend2Biodiesel)]
+    [InlineData(CardPayments::FuelType.B5DieselBlend5Biodiesel)]
+    [InlineData(CardPayments::FuelType.B10DieselBlend10Biodiesel)]
+    [InlineData(CardPayments::FuelType.B11DieselBlend11Biodiesel)]
+    [InlineData(CardPayments::FuelType.B15DieselBlend15Biodiesel)]
+    [InlineData(CardPayments::FuelType.B20DieselBlend20Biodiesel)]
+    [InlineData(CardPayments::FuelType.B100DieselBlend100Biodiesel)]
+    [InlineData(CardPayments::FuelType.B1DieselBlend1Biodiesel)]
+    [InlineData(CardPayments::FuelType.AdditizedDiesel2)]
+    [InlineData(CardPayments::FuelType.AdditizedDiesel3)]
+    [InlineData(CardPayments::FuelType.B7DieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::FuelType.B7PremiumDieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreater)]
+    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20)]
+    [InlineData(CardPayments::FuelType.DieselExhaustFluidPump)]
+    [InlineData(CardPayments::FuelType.PremiumDiesel1)]
+    [InlineData(CardPayments::FuelType.RegularEthanol15Blend)]
+    [InlineData(CardPayments::FuelType.MidOrPlusEthanol15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol15Blend)]
+    [InlineData(CardPayments::FuelType.PremiumDieselBlendLessThan20Biodiesel)]
+    [InlineData(CardPayments::FuelType.PremiumDieselBlend20OrMoreBiodiesel)]
+    [InlineData(CardPayments::FuelType.B75DieselBlend75Biodiesel)]
+    [InlineData(CardPayments::FuelType.B99DieselBlend99Biodiesel)]
+    [InlineData(CardPayments::FuelType.ReservedForPreauthorizationUseOnly)]
+    [InlineData(CardPayments::FuelType.UndefinedFuelReservedForProprietaryUse)]
+    [InlineData(CardPayments::FuelType.MiscellaneousFuel)]
+    [InlineData(CardPayments::FuelType.JetFuel)]
+    [InlineData(CardPayments::FuelType.AviationFuelRegular)]
+    [InlineData(CardPayments::FuelType.AviationFuelPremium)]
+    [InlineData(CardPayments::FuelType.AviationFuelJp8)]
+    [InlineData(CardPayments::FuelType.AviationFuel4)]
+    [InlineData(CardPayments::FuelType.AviationFuel5)]
+    [InlineData(CardPayments::FuelType.BiojetDiesel)]
+    [InlineData(CardPayments::FuelType.AviationBiofuelGasoline)]
+    [InlineData(CardPayments::FuelType.UndefinedAviationFuelReservedForProprietaryUse)]
+    [InlineData(CardPayments::FuelType.MiscellaneousAviationFuel)]
+    [InlineData(CardPayments::FuelType.MarineFuel1)]
+    [InlineData(CardPayments::FuelType.MarineFuel2)]
+    [InlineData(CardPayments::FuelType.MarineFuel3)]
+    [InlineData(CardPayments::FuelType.MarineFuel4)]
+    [InlineData(CardPayments::FuelType.MarineFuel5)]
+    [InlineData(CardPayments::FuelType.MarineOther)]
+    [InlineData(CardPayments::FuelType.MarineDiesel)]
+    [InlineData(CardPayments::FuelType.MiscellaneousMarineFuel)]
+    [InlineData(CardPayments::FuelType.KeroseneLowSulfur)]
+    [InlineData(CardPayments::FuelType.WhiteGas)]
+    [InlineData(CardPayments::FuelType.HeatingOil)]
+    [InlineData(CardPayments::FuelType.OtherFuelNonTaxable)]
+    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfur)]
+    [InlineData(CardPayments::FuelType.KeroseneLowSulfurNonTaxable)]
+    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfurNonTaxable)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel1_110Volt)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel2_240Volt)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel3_480Volt)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend2OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend5OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend10OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend11OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend15OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend20OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel1OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel2OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel1PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.Diesel2PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.AdditiveDosage)]
+    [InlineData(CardPayments::FuelType.EthanolBlendsE16ToE84)]
+    [InlineData(CardPayments::FuelType.LowOctaneUnleaded)]
+    [InlineData(CardPayments::FuelType.BlendedDiesel1And2)]
+    [InlineData(CardPayments::FuelType.OffRoadRegularNonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadMidOrPlusNonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuperNonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadMidOrPlus2NonTaxable)]
+    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuper2NonTaxable)]
+    [InlineData(CardPayments::FuelType.RecreationalFuel90Octane)]
+    [InlineData(CardPayments::FuelType.HydrogenH35)]
+    [InlineData(CardPayments::FuelType.HydrogenH70)]
+    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend1OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend75OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend99OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.BiodieselBlend100OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable)]
+    [InlineData(CardPayments::FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel4_800Volt)]
+    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel5Megawatt)]
+    [InlineData(CardPayments::FuelType.HydrotreatedVegetableOil100)]
+    [InlineData(CardPayments::FuelType.BioCompressedNaturalGas)]
+    [InlineData(CardPayments::FuelType.MiscellaneousOtherFuel)]
+    public void SerializationRoundtrip_Works(CardPayments::FuelType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::FuelType> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class FuelUnitOfMeasureTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::FuelUnitOfMeasure.Liter)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.UsGallon)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.ImperialGallon)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.Kilogram)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.Pound)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.ChargingMinutes)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.KilowattHour)]
+    public void Validation_Works(CardPayments::FuelUnitOfMeasure rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::FuelUnitOfMeasure> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelUnitOfMeasure>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::FuelUnitOfMeasure.Liter)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.UsGallon)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.ImperialGallon)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.Kilogram)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.Pound)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.ChargingMinutes)]
+    [InlineData(CardPayments::FuelUnitOfMeasure.KilowattHour)]
+    public void SerializationRoundtrip_Works(CardPayments::FuelUnitOfMeasure rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::FuelUnitOfMeasure> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::FuelUnitOfMeasure>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelUnitOfMeasure>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::FuelUnitOfMeasure>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class PurchaseTypeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::PurchaseType.FuelPurchase)]
+    [InlineData(CardPayments::PurchaseType.NonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseType.FuelAndNonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseType.FuelPurchaseWithMultipleFuelTypes)]
+    public void Validation_Works(CardPayments::PurchaseType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::PurchaseType> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::PurchaseType.FuelPurchase)]
+    [InlineData(CardPayments::PurchaseType.NonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseType.FuelAndNonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseType.FuelPurchaseWithMultipleFuelTypes)]
+    public void SerializationRoundtrip_Works(CardPayments::PurchaseType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::PurchaseType> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class ServiceTypeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::ServiceType.FullService)]
+    [InlineData(CardPayments::ServiceType.SelfService)]
+    [InlineData(CardPayments::ServiceType.HighSpeedDispense)]
+    public void Validation_Works(CardPayments::ServiceType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::ServiceType> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::ServiceType.FullService)]
+    [InlineData(CardPayments::ServiceType.SelfService)]
+    [InlineData(CardPayments::ServiceType.HighSpeedDispense)]
+    public void SerializationRoundtrip_Works(CardPayments::ServiceType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::ServiceType> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
 
         Assert.Equal(value, deserialized);
     }
@@ -58897,10 +62948,10 @@ public class CardRefundTest : TestBase
                 {
                     EmployeeNumber = "employee_number",
                     FuelQuantity = "-16699",
-                    FuelType = CardPayments::FuelType.Regular,
+                    FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                     FuelUnitCostAmount = 0,
                     FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                     GrossFuelPriceAmount = 0,
                     GrossFuelPriceCurrency = "gross_fuel_price_currency",
                     GrossNonFuelPriceAmount = 0,
@@ -58911,8 +62962,8 @@ public class CardRefundTest : TestBase
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                     NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
-                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                    ServiceType = CardPayments::ServiceType.FullService,
+                    PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                     TrailerNumber = "trailer_number",
                 },
                 LocalTaxAmount = null,
@@ -59064,10 +63115,10 @@ public class CardRefundTest : TestBase
             {
                 EmployeeNumber = "employee_number",
                 FuelQuantity = "-16699",
-                FuelType = CardPayments::FuelType.Regular,
+                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                 FuelUnitCostAmount = 0,
                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                 GrossFuelPriceAmount = 0,
                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                 GrossNonFuelPriceAmount = 0,
@@ -59078,8 +63129,8 @@ public class CardRefundTest : TestBase
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
-                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                ServiceType = CardPayments::ServiceType.FullService,
+                PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                 TrailerNumber = "trailer_number",
             },
             LocalTaxAmount = null,
@@ -59256,10 +63307,10 @@ public class CardRefundTest : TestBase
                 {
                     EmployeeNumber = "employee_number",
                     FuelQuantity = "-16699",
-                    FuelType = CardPayments::FuelType.Regular,
+                    FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                     FuelUnitCostAmount = 0,
                     FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                     GrossFuelPriceAmount = 0,
                     GrossFuelPriceCurrency = "gross_fuel_price_currency",
                     GrossNonFuelPriceAmount = 0,
@@ -59270,8 +63321,8 @@ public class CardRefundTest : TestBase
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                     NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
-                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                    ServiceType = CardPayments::ServiceType.FullService,
+                    PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                     TrailerNumber = "trailer_number",
                 },
                 LocalTaxAmount = null,
@@ -59431,10 +63482,10 @@ public class CardRefundTest : TestBase
                 {
                     EmployeeNumber = "employee_number",
                     FuelQuantity = "-16699",
-                    FuelType = CardPayments::FuelType.Regular,
+                    FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                     FuelUnitCostAmount = 0,
                     FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                     GrossFuelPriceAmount = 0,
                     GrossFuelPriceCurrency = "gross_fuel_price_currency",
                     GrossNonFuelPriceAmount = 0,
@@ -59445,8 +63496,8 @@ public class CardRefundTest : TestBase
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                     NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
-                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                    ServiceType = CardPayments::ServiceType.FullService,
+                    PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                     TrailerNumber = "trailer_number",
                 },
                 LocalTaxAmount = null,
@@ -59605,10 +63656,10 @@ public class CardRefundTest : TestBase
             {
                 EmployeeNumber = "employee_number",
                 FuelQuantity = "-16699",
-                FuelType = CardPayments::FuelType.Regular,
+                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                 FuelUnitCostAmount = 0,
                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                 GrossFuelPriceAmount = 0,
                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                 GrossNonFuelPriceAmount = 0,
@@ -59619,8 +63670,8 @@ public class CardRefundTest : TestBase
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
-                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                ServiceType = CardPayments::ServiceType.FullService,
+                PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                 TrailerNumber = "trailer_number",
             },
             LocalTaxAmount = null,
@@ -59797,10 +63848,10 @@ public class CardRefundTest : TestBase
                 {
                     EmployeeNumber = "employee_number",
                     FuelQuantity = "-16699",
-                    FuelType = CardPayments::FuelType.Regular,
+                    FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                     FuelUnitCostAmount = 0,
                     FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                     GrossFuelPriceAmount = 0,
                     GrossFuelPriceCurrency = "gross_fuel_price_currency",
                     GrossNonFuelPriceAmount = 0,
@@ -59811,8 +63862,8 @@ public class CardRefundTest : TestBase
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                     NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
-                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                    ServiceType = CardPayments::ServiceType.FullService,
+                    PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                     TrailerNumber = "trailer_number",
                 },
                 LocalTaxAmount = null,
@@ -59966,10 +64017,10 @@ public class CardRefundTest : TestBase
                 {
                     EmployeeNumber = "employee_number",
                     FuelQuantity = "-16699",
-                    FuelType = CardPayments::FuelType.Regular,
+                    FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                     FuelUnitCostAmount = 0,
                     FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                    FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                    FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                     GrossFuelPriceAmount = 0,
                     GrossFuelPriceCurrency = "gross_fuel_price_currency",
                     GrossNonFuelPriceAmount = 0,
@@ -59980,8 +64031,8 @@ public class CardRefundTest : TestBase
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                     NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
-                    PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                    ServiceType = CardPayments::ServiceType.FullService,
+                    PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                    ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                     TrailerNumber = "trailer_number",
                 },
                 LocalTaxAmount = null,
@@ -60758,10 +64809,10 @@ public class PurchaseDetailsTest : TestBase
             {
                 EmployeeNumber = "employee_number",
                 FuelQuantity = "-16699",
-                FuelType = CardPayments::FuelType.Regular,
+                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                 FuelUnitCostAmount = 0,
                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                 GrossFuelPriceAmount = 0,
                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                 GrossNonFuelPriceAmount = 0,
@@ -60772,8 +64823,8 @@ public class PurchaseDetailsTest : TestBase
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
-                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                ServiceType = CardPayments::ServiceType.FullService,
+                PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                 TrailerNumber = "trailer_number",
             },
             LocalTaxAmount = null,
@@ -60863,14 +64914,14 @@ public class PurchaseDetailsTest : TestBase
             WeeklyRentalRateCurrency = "weekly_rental_rate_currency",
         };
         string expectedCustomerReferenceIdentifier = "51201";
-        CardPayments::Fleet expectedFleet = new()
+        CardPayments::PurchaseDetailsFleet expectedFleet = new()
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
-            FuelType = CardPayments::FuelType.Regular,
+            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
             FuelUnitCostAmount = 0,
             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
             GrossFuelPriceAmount = 0,
             GrossFuelPriceCurrency = "gross_fuel_price_currency",
             GrossNonFuelPriceAmount = 0,
@@ -60881,8 +64932,8 @@ public class PurchaseDetailsTest : TestBase
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
-            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-            ServiceType = CardPayments::ServiceType.FullService,
+            PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
             TrailerNumber = "trailer_number",
         };
         string expectedLocalTaxCurrency = "USD";
@@ -60992,10 +65043,10 @@ public class PurchaseDetailsTest : TestBase
             {
                 EmployeeNumber = "employee_number",
                 FuelQuantity = "-16699",
-                FuelType = CardPayments::FuelType.Regular,
+                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                 FuelUnitCostAmount = 0,
                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                 GrossFuelPriceAmount = 0,
                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                 GrossNonFuelPriceAmount = 0,
@@ -61006,8 +65057,8 @@ public class PurchaseDetailsTest : TestBase
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
-                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                ServiceType = CardPayments::ServiceType.FullService,
+                PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                 TrailerNumber = "trailer_number",
             },
             LocalTaxAmount = null,
@@ -61115,10 +65166,10 @@ public class PurchaseDetailsTest : TestBase
             {
                 EmployeeNumber = "employee_number",
                 FuelQuantity = "-16699",
-                FuelType = CardPayments::FuelType.Regular,
+                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                 FuelUnitCostAmount = 0,
                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                 GrossFuelPriceAmount = 0,
                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                 GrossNonFuelPriceAmount = 0,
@@ -61129,8 +65180,8 @@ public class PurchaseDetailsTest : TestBase
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
-                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                ServiceType = CardPayments::ServiceType.FullService,
+                PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                 TrailerNumber = "trailer_number",
             },
             LocalTaxAmount = null,
@@ -61227,14 +65278,14 @@ public class PurchaseDetailsTest : TestBase
             WeeklyRentalRateCurrency = "weekly_rental_rate_currency",
         };
         string expectedCustomerReferenceIdentifier = "51201";
-        CardPayments::Fleet expectedFleet = new()
+        CardPayments::PurchaseDetailsFleet expectedFleet = new()
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
-            FuelType = CardPayments::FuelType.Regular,
+            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
             FuelUnitCostAmount = 0,
             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
             GrossFuelPriceAmount = 0,
             GrossFuelPriceCurrency = "gross_fuel_price_currency",
             GrossNonFuelPriceAmount = 0,
@@ -61245,8 +65296,8 @@ public class PurchaseDetailsTest : TestBase
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
-            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-            ServiceType = CardPayments::ServiceType.FullService,
+            PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
             TrailerNumber = "trailer_number",
         };
         string expectedLocalTaxCurrency = "USD";
@@ -61356,10 +65407,10 @@ public class PurchaseDetailsTest : TestBase
             {
                 EmployeeNumber = "employee_number",
                 FuelQuantity = "-16699",
-                FuelType = CardPayments::FuelType.Regular,
+                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                 FuelUnitCostAmount = 0,
                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                 GrossFuelPriceAmount = 0,
                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                 GrossNonFuelPriceAmount = 0,
@@ -61370,8 +65421,8 @@ public class PurchaseDetailsTest : TestBase
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
-                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                ServiceType = CardPayments::ServiceType.FullService,
+                PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                 TrailerNumber = "trailer_number",
             },
             LocalTaxAmount = null,
@@ -61473,10 +65524,10 @@ public class PurchaseDetailsTest : TestBase
             {
                 EmployeeNumber = "employee_number",
                 FuelQuantity = "-16699",
-                FuelType = CardPayments::FuelType.Regular,
+                FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
                 FuelUnitCostAmount = 0,
                 FuelUnitCostCurrency = "fuel_unit_cost_currency",
-                FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+                FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
                 GrossFuelPriceAmount = 0,
                 GrossFuelPriceCurrency = "gross_fuel_price_currency",
                 GrossNonFuelPriceAmount = 0,
@@ -61487,8 +65538,8 @@ public class PurchaseDetailsTest : TestBase
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                 NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
-                PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-                ServiceType = CardPayments::ServiceType.FullService,
+                PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+                ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
                 TrailerNumber = "trailer_number",
             },
             LocalTaxAmount = null,
@@ -61905,19 +65956,19 @@ public class NoShowIndicatorTest : TestBase
     }
 }
 
-public class FleetTest : TestBase
+public class PurchaseDetailsFleetTest : TestBase
 {
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new CardPayments::Fleet
+        var model = new CardPayments::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
-            FuelType = CardPayments::FuelType.Regular,
+            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
             FuelUnitCostAmount = 0,
             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
             GrossFuelPriceAmount = 0,
             GrossFuelPriceCurrency = "gross_fuel_price_currency",
             GrossNonFuelPriceAmount = 0,
@@ -61928,18 +65979,21 @@ public class FleetTest : TestBase
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
-            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-            ServiceType = CardPayments::ServiceType.FullService,
+            PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
             TrailerNumber = "trailer_number",
         };
 
         string expectedEmployeeNumber = "employee_number";
         string expectedFuelQuantity = "-16699";
-        ApiEnum<string, CardPayments::FuelType> expectedFuelType = CardPayments::FuelType.Regular;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType> expectedFuelType =
+            CardPayments::PurchaseDetailsFleetFuelType.Regular;
         long expectedFuelUnitCostAmount = 0;
         string expectedFuelUnitCostCurrency = "fuel_unit_cost_currency";
-        ApiEnum<string, CardPayments::FuelUnitOfMeasure> expectedFuelUnitOfMeasure =
-            CardPayments::FuelUnitOfMeasure.Liter;
+        ApiEnum<
+            string,
+            CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure
+        > expectedFuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter;
         long expectedGrossFuelPriceAmount = 0;
         string expectedGrossFuelPriceCurrency = "gross_fuel_price_currency";
         long expectedGrossNonFuelPriceAmount = 0;
@@ -61953,10 +66007,10 @@ public class FleetTest : TestBase
             CardPayments::NonFuelProductCode.MotorOil,
         ];
         long expectedOdometerReading = 0;
-        ApiEnum<string, CardPayments::PurchaseType> expectedPurchaseType =
-            CardPayments::PurchaseType.FuelPurchase;
-        ApiEnum<string, CardPayments::ServiceType> expectedServiceType =
-            CardPayments::ServiceType.FullService;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType> expectedPurchaseType =
+            CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType> expectedServiceType =
+            CardPayments::PurchaseDetailsFleetServiceType.FullService;
         string expectedTrailerNumber = "trailer_number";
 
         Assert.Equal(expectedEmployeeNumber, model.EmployeeNumber);
@@ -61988,14 +66042,14 @@ public class FleetTest : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new CardPayments::Fleet
+        var model = new CardPayments::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
-            FuelType = CardPayments::FuelType.Regular,
+            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
             FuelUnitCostAmount = 0,
             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
             GrossFuelPriceAmount = 0,
             GrossFuelPriceCurrency = "gross_fuel_price_currency",
             GrossNonFuelPriceAmount = 0,
@@ -62006,13 +66060,13 @@ public class FleetTest : TestBase
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
-            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-            ServiceType = CardPayments::ServiceType.FullService,
+            PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
             TrailerNumber = "trailer_number",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<CardPayments::Fleet>(
+        var deserialized = JsonSerializer.Deserialize<CardPayments::PurchaseDetailsFleet>(
             json,
             ModelBase.SerializerOptions
         );
@@ -62023,14 +66077,14 @@ public class FleetTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new CardPayments::Fleet
+        var model = new CardPayments::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
-            FuelType = CardPayments::FuelType.Regular,
+            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
             FuelUnitCostAmount = 0,
             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
             GrossFuelPriceAmount = 0,
             GrossFuelPriceCurrency = "gross_fuel_price_currency",
             GrossNonFuelPriceAmount = 0,
@@ -62041,13 +66095,13 @@ public class FleetTest : TestBase
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
-            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-            ServiceType = CardPayments::ServiceType.FullService,
+            PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
             TrailerNumber = "trailer_number",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<CardPayments::Fleet>(
+        var deserialized = JsonSerializer.Deserialize<CardPayments::PurchaseDetailsFleet>(
             element,
             ModelBase.SerializerOptions
         );
@@ -62055,11 +66109,14 @@ public class FleetTest : TestBase
 
         string expectedEmployeeNumber = "employee_number";
         string expectedFuelQuantity = "-16699";
-        ApiEnum<string, CardPayments::FuelType> expectedFuelType = CardPayments::FuelType.Regular;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType> expectedFuelType =
+            CardPayments::PurchaseDetailsFleetFuelType.Regular;
         long expectedFuelUnitCostAmount = 0;
         string expectedFuelUnitCostCurrency = "fuel_unit_cost_currency";
-        ApiEnum<string, CardPayments::FuelUnitOfMeasure> expectedFuelUnitOfMeasure =
-            CardPayments::FuelUnitOfMeasure.Liter;
+        ApiEnum<
+            string,
+            CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure
+        > expectedFuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter;
         long expectedGrossFuelPriceAmount = 0;
         string expectedGrossFuelPriceCurrency = "gross_fuel_price_currency";
         long expectedGrossNonFuelPriceAmount = 0;
@@ -62073,10 +66130,10 @@ public class FleetTest : TestBase
             CardPayments::NonFuelProductCode.MotorOil,
         ];
         long expectedOdometerReading = 0;
-        ApiEnum<string, CardPayments::PurchaseType> expectedPurchaseType =
-            CardPayments::PurchaseType.FuelPurchase;
-        ApiEnum<string, CardPayments::ServiceType> expectedServiceType =
-            CardPayments::ServiceType.FullService;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType> expectedPurchaseType =
+            CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType> expectedServiceType =
+            CardPayments::PurchaseDetailsFleetServiceType.FullService;
         string expectedTrailerNumber = "trailer_number";
 
         Assert.Equal(expectedEmployeeNumber, deserialized.EmployeeNumber);
@@ -62108,14 +66165,14 @@ public class FleetTest : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new CardPayments::Fleet
+        var model = new CardPayments::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
-            FuelType = CardPayments::FuelType.Regular,
+            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
             FuelUnitCostAmount = 0,
             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
             GrossFuelPriceAmount = 0,
             GrossFuelPriceCurrency = "gross_fuel_price_currency",
             GrossNonFuelPriceAmount = 0,
@@ -62126,8 +66183,8 @@ public class FleetTest : TestBase
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
-            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-            ServiceType = CardPayments::ServiceType.FullService,
+            PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
             TrailerNumber = "trailer_number",
         };
 
@@ -62137,14 +66194,14 @@ public class FleetTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new CardPayments::Fleet
+        var model = new CardPayments::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
-            FuelType = CardPayments::FuelType.Regular,
+            FuelType = CardPayments::PurchaseDetailsFleetFuelType.Regular,
             FuelUnitCostAmount = 0,
             FuelUnitCostCurrency = "fuel_unit_cost_currency",
-            FuelUnitOfMeasure = CardPayments::FuelUnitOfMeasure.Liter,
+            FuelUnitOfMeasure = CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
             GrossFuelPriceAmount = 0,
             GrossFuelPriceCurrency = "gross_fuel_price_currency",
             GrossNonFuelPriceAmount = 0,
@@ -62155,366 +66212,313 @@ public class FleetTest : TestBase
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
             NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
-            PurchaseType = CardPayments::PurchaseType.FuelPurchase,
-            ServiceType = CardPayments::ServiceType.FullService,
+            PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
             TrailerNumber = "trailer_number",
         };
 
-        CardPayments::Fleet copied = new(model);
+        CardPayments::PurchaseDetailsFleet copied = new(model);
 
         Assert.Equal(model, copied);
     }
 }
 
-public class FuelTypeTest : TestBase
+public class PurchaseDetailsFleetFuelTypeTest : TestBase
 {
     [Theory]
-    [InlineData(CardPayments::FuelType.Regular)]
-    [InlineData(CardPayments::FuelType.MidOrPlus)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2)]
-    [InlineData(CardPayments::FuelType.RegularEthanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.Ethanol7_7Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.GreenGasolineRegular)]
-    [InlineData(CardPayments::FuelType.GreenGasolineMidOrPlus)]
-    [InlineData(CardPayments::FuelType.GreenGasolinePremiumOrSuper)]
-    [InlineData(CardPayments::FuelType.RegularDiesel2)]
-    [InlineData(CardPayments::FuelType.PremiumDiesel2)]
-    [InlineData(CardPayments::FuelType.RegularDiesel1)]
-    [InlineData(CardPayments::FuelType.CompressedNaturalGas)]
-    [InlineData(CardPayments::FuelType.LiquidPropaneGas)]
-    [InlineData(CardPayments::FuelType.LiquidNaturalGas)]
-    [InlineData(CardPayments::FuelType.E85)]
-    [InlineData(CardPayments::FuelType.RegularReformulated)]
-    [InlineData(CardPayments::FuelType.MidOrPlusReformulated)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperReformulated)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2Reformulated)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2Reformulated)]
-    [InlineData(CardPayments::FuelType.DieselOffRoad1_2NonTaxable)]
-    [InlineData(CardPayments::FuelType.DieselOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlendOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.RacingFuel)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol10Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol10Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol2_15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol2_15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.RegularEthanol10Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol10Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol10Blend)]
-    [InlineData(CardPayments::FuelType.B2DieselBlend2Biodiesel)]
-    [InlineData(CardPayments::FuelType.B5DieselBlend5Biodiesel)]
-    [InlineData(CardPayments::FuelType.B10DieselBlend10Biodiesel)]
-    [InlineData(CardPayments::FuelType.B11DieselBlend11Biodiesel)]
-    [InlineData(CardPayments::FuelType.B15DieselBlend15Biodiesel)]
-    [InlineData(CardPayments::FuelType.B20DieselBlend20Biodiesel)]
-    [InlineData(CardPayments::FuelType.B100DieselBlend100Biodiesel)]
-    [InlineData(CardPayments::FuelType.B1DieselBlend1Biodiesel)]
-    [InlineData(CardPayments::FuelType.AdditizedDiesel2)]
-    [InlineData(CardPayments::FuelType.AdditizedDiesel3)]
-    [InlineData(CardPayments::FuelType.B7DieselBlend7BiodieselNonUs)]
-    [InlineData(CardPayments::FuelType.B7PremiumDieselBlend7BiodieselNonUs)]
-    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreater)]
-    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20)]
-    [InlineData(CardPayments::FuelType.DieselExhaustFluidPump)]
-    [InlineData(CardPayments::FuelType.PremiumDiesel1)]
-    [InlineData(CardPayments::FuelType.RegularEthanol15Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumDieselBlendLessThan20Biodiesel)]
-    [InlineData(CardPayments::FuelType.PremiumDieselBlend20OrMoreBiodiesel)]
-    [InlineData(CardPayments::FuelType.B75DieselBlend75Biodiesel)]
-    [InlineData(CardPayments::FuelType.B99DieselBlend99Biodiesel)]
-    [InlineData(CardPayments::FuelType.ReservedForPreauthorizationUseOnly)]
-    [InlineData(CardPayments::FuelType.UndefinedFuelReservedForProprietaryUse)]
-    [InlineData(CardPayments::FuelType.MiscellaneousFuel)]
-    [InlineData(CardPayments::FuelType.JetFuel)]
-    [InlineData(CardPayments::FuelType.AviationFuelRegular)]
-    [InlineData(CardPayments::FuelType.AviationFuelPremium)]
-    [InlineData(CardPayments::FuelType.AviationFuelJp8)]
-    [InlineData(CardPayments::FuelType.AviationFuel4)]
-    [InlineData(CardPayments::FuelType.AviationFuel5)]
-    [InlineData(CardPayments::FuelType.BiojetDiesel)]
-    [InlineData(CardPayments::FuelType.AviationBiofuelGasoline)]
-    [InlineData(CardPayments::FuelType.UndefinedAviationFuelReservedForProprietaryUse)]
-    [InlineData(CardPayments::FuelType.MiscellaneousAviationFuel)]
-    [InlineData(CardPayments::FuelType.MarineFuel1)]
-    [InlineData(CardPayments::FuelType.MarineFuel2)]
-    [InlineData(CardPayments::FuelType.MarineFuel3)]
-    [InlineData(CardPayments::FuelType.MarineFuel4)]
-    [InlineData(CardPayments::FuelType.MarineFuel5)]
-    [InlineData(CardPayments::FuelType.MarineOther)]
-    [InlineData(CardPayments::FuelType.MarineDiesel)]
-    [InlineData(CardPayments::FuelType.MiscellaneousMarineFuel)]
-    [InlineData(CardPayments::FuelType.KeroseneLowSulfur)]
-    [InlineData(CardPayments::FuelType.WhiteGas)]
-    [InlineData(CardPayments::FuelType.HeatingOil)]
-    [InlineData(CardPayments::FuelType.OtherFuelNonTaxable)]
-    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfur)]
-    [InlineData(CardPayments::FuelType.KeroseneLowSulfurNonTaxable)]
-    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfurNonTaxable)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel1_110Volt)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel2_240Volt)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel3_480Volt)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend2OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend5OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend10OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend11OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend15OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend20OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel1OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel2OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel1PremiumOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel2PremiumOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.AdditiveDosage)]
-    [InlineData(CardPayments::FuelType.EthanolBlendsE16ToE84)]
-    [InlineData(CardPayments::FuelType.LowOctaneUnleaded)]
-    [InlineData(CardPayments::FuelType.BlendedDiesel1And2)]
-    [InlineData(CardPayments::FuelType.OffRoadRegularNonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadMidOrPlusNonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuperNonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadMidOrPlus2NonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuper2NonTaxable)]
-    [InlineData(CardPayments::FuelType.RecreationalFuel90Octane)]
-    [InlineData(CardPayments::FuelType.HydrogenH35)]
-    [InlineData(CardPayments::FuelType.HydrogenH70)]
-    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend1OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend75OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend99OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend100OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel4_800Volt)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel5Megawatt)]
-    [InlineData(CardPayments::FuelType.HydrotreatedVegetableOil100)]
-    [InlineData(CardPayments::FuelType.BioCompressedNaturalGas)]
-    [InlineData(CardPayments::FuelType.MiscellaneousOtherFuel)]
-    public void Validation_Works(CardPayments::FuelType rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Regular)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularEthanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Ethanol7_7Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.GreenGasolineRegular)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.GreenGasolineMidOrPlus)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.GreenGasolinePremiumOrSuper)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularDiesel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDiesel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularDiesel1)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.CompressedNaturalGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.LiquidPropaneGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.LiquidNaturalGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.E85)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularReformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusReformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperReformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2Reformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2Reformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.DieselOffRoad1_2NonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.DieselOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlendOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RacingFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol2_15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol2_15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularEthanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B2DieselBlend2Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B5DieselBlend5Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B10DieselBlend10Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B11DieselBlend11Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B15DieselBlend15Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B20DieselBlend20Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B100DieselBlend100Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B1DieselBlend1Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AdditizedDiesel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AdditizedDiesel3)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B7DieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B7PremiumDieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreater)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.DieselExhaustFluidPump)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDiesel1)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularEthanol15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDieselBlendLessThan20Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDieselBlend20OrMoreBiodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B75DieselBlend75Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B99DieselBlend99Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ReservedForPreauthorizationUseOnly)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.UndefinedFuelReservedForProprietaryUse)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.JetFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuelRegular)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuelPremium)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuelJp8)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuel4)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuel5)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiojetDiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationBiofuelGasoline)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.UndefinedAviationFuelReservedForProprietaryUse
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousAviationFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel1)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel3)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel4)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel5)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineDiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousMarineFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneLowSulfur)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.WhiteGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HeatingOil)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OtherFuelNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfur)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneLowSulfurNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfurNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel1_110Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel2_240Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel3_480Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend2OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend5OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend10OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend11OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend15OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend20OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel1OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel2OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel1PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel2PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AdditiveDosage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.EthanolBlendsE16ToE84)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.LowOctaneUnleaded)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BlendedDiesel1And2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadRegularNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadMidOrPlusNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuperNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadMidOrPlus2NonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuper2NonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RecreationalFuel90Octane)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HydrogenH35)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HydrogenH70)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend1OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend75OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend99OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend100OffRoadNonTaxable)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable
+    )]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel4_800Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel5Megawatt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HydrotreatedVegetableOil100)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BioCompressedNaturalGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousOtherFuel)]
+    public void Validation_Works(CardPayments::PurchaseDetailsFleetFuelType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::FuelType> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType> value = rawValue;
         value.Validate();
     }
 
     [Fact]
     public void InvalidEnumValidationThrows_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
 
         Assert.NotNull(value);
         Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
     }
 
     [Theory]
-    [InlineData(CardPayments::FuelType.Regular)]
-    [InlineData(CardPayments::FuelType.MidOrPlus)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2)]
-    [InlineData(CardPayments::FuelType.RegularEthanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.Ethanol7_7Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.GreenGasolineRegular)]
-    [InlineData(CardPayments::FuelType.GreenGasolineMidOrPlus)]
-    [InlineData(CardPayments::FuelType.GreenGasolinePremiumOrSuper)]
-    [InlineData(CardPayments::FuelType.RegularDiesel2)]
-    [InlineData(CardPayments::FuelType.PremiumDiesel2)]
-    [InlineData(CardPayments::FuelType.RegularDiesel1)]
-    [InlineData(CardPayments::FuelType.CompressedNaturalGas)]
-    [InlineData(CardPayments::FuelType.LiquidPropaneGas)]
-    [InlineData(CardPayments::FuelType.LiquidNaturalGas)]
-    [InlineData(CardPayments::FuelType.E85)]
-    [InlineData(CardPayments::FuelType.RegularReformulated)]
-    [InlineData(CardPayments::FuelType.MidOrPlusReformulated)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperReformulated)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2Reformulated)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2Reformulated)]
-    [InlineData(CardPayments::FuelType.DieselOffRoad1_2NonTaxable)]
-    [InlineData(CardPayments::FuelType.DieselOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlendOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.RacingFuel)]
-    [InlineData(CardPayments::FuelType.MidOrPlus2Ethanol10Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol10Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol2_15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol2_15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuper2Ethanol5BlendNonUs)]
-    [InlineData(CardPayments::FuelType.RegularEthanol10Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol10Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol10Blend)]
-    [InlineData(CardPayments::FuelType.B2DieselBlend2Biodiesel)]
-    [InlineData(CardPayments::FuelType.B5DieselBlend5Biodiesel)]
-    [InlineData(CardPayments::FuelType.B10DieselBlend10Biodiesel)]
-    [InlineData(CardPayments::FuelType.B11DieselBlend11Biodiesel)]
-    [InlineData(CardPayments::FuelType.B15DieselBlend15Biodiesel)]
-    [InlineData(CardPayments::FuelType.B20DieselBlend20Biodiesel)]
-    [InlineData(CardPayments::FuelType.B100DieselBlend100Biodiesel)]
-    [InlineData(CardPayments::FuelType.B1DieselBlend1Biodiesel)]
-    [InlineData(CardPayments::FuelType.AdditizedDiesel2)]
-    [InlineData(CardPayments::FuelType.AdditizedDiesel3)]
-    [InlineData(CardPayments::FuelType.B7DieselBlend7BiodieselNonUs)]
-    [InlineData(CardPayments::FuelType.B7PremiumDieselBlend7BiodieselNonUs)]
-    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreater)]
-    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20)]
-    [InlineData(CardPayments::FuelType.DieselExhaustFluidPump)]
-    [InlineData(CardPayments::FuelType.PremiumDiesel1)]
-    [InlineData(CardPayments::FuelType.RegularEthanol15Blend)]
-    [InlineData(CardPayments::FuelType.MidOrPlusEthanol15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumOrSuperEthanol15Blend)]
-    [InlineData(CardPayments::FuelType.PremiumDieselBlendLessThan20Biodiesel)]
-    [InlineData(CardPayments::FuelType.PremiumDieselBlend20OrMoreBiodiesel)]
-    [InlineData(CardPayments::FuelType.B75DieselBlend75Biodiesel)]
-    [InlineData(CardPayments::FuelType.B99DieselBlend99Biodiesel)]
-    [InlineData(CardPayments::FuelType.ReservedForPreauthorizationUseOnly)]
-    [InlineData(CardPayments::FuelType.UndefinedFuelReservedForProprietaryUse)]
-    [InlineData(CardPayments::FuelType.MiscellaneousFuel)]
-    [InlineData(CardPayments::FuelType.JetFuel)]
-    [InlineData(CardPayments::FuelType.AviationFuelRegular)]
-    [InlineData(CardPayments::FuelType.AviationFuelPremium)]
-    [InlineData(CardPayments::FuelType.AviationFuelJp8)]
-    [InlineData(CardPayments::FuelType.AviationFuel4)]
-    [InlineData(CardPayments::FuelType.AviationFuel5)]
-    [InlineData(CardPayments::FuelType.BiojetDiesel)]
-    [InlineData(CardPayments::FuelType.AviationBiofuelGasoline)]
-    [InlineData(CardPayments::FuelType.UndefinedAviationFuelReservedForProprietaryUse)]
-    [InlineData(CardPayments::FuelType.MiscellaneousAviationFuel)]
-    [InlineData(CardPayments::FuelType.MarineFuel1)]
-    [InlineData(CardPayments::FuelType.MarineFuel2)]
-    [InlineData(CardPayments::FuelType.MarineFuel3)]
-    [InlineData(CardPayments::FuelType.MarineFuel4)]
-    [InlineData(CardPayments::FuelType.MarineFuel5)]
-    [InlineData(CardPayments::FuelType.MarineOther)]
-    [InlineData(CardPayments::FuelType.MarineDiesel)]
-    [InlineData(CardPayments::FuelType.MiscellaneousMarineFuel)]
-    [InlineData(CardPayments::FuelType.KeroseneLowSulfur)]
-    [InlineData(CardPayments::FuelType.WhiteGas)]
-    [InlineData(CardPayments::FuelType.HeatingOil)]
-    [InlineData(CardPayments::FuelType.OtherFuelNonTaxable)]
-    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfur)]
-    [InlineData(CardPayments::FuelType.KeroseneLowSulfurNonTaxable)]
-    [InlineData(CardPayments::FuelType.KeroseneUltraLowSulfurNonTaxable)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel1_110Volt)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel2_240Volt)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel3_480Volt)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend2OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend5OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend10OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend11OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend15OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend20OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel1OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel2OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel1PremiumOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.Diesel2PremiumOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.AdditiveDosage)]
-    [InlineData(CardPayments::FuelType.EthanolBlendsE16ToE84)]
-    [InlineData(CardPayments::FuelType.LowOctaneUnleaded)]
-    [InlineData(CardPayments::FuelType.BlendedDiesel1And2)]
-    [InlineData(CardPayments::FuelType.OffRoadRegularNonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadMidOrPlusNonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuperNonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadMidOrPlus2NonTaxable)]
-    [InlineData(CardPayments::FuelType.OffRoadPremiumOrSuper2NonTaxable)]
-    [InlineData(CardPayments::FuelType.RecreationalFuel90Octane)]
-    [InlineData(CardPayments::FuelType.HydrogenH35)]
-    [InlineData(CardPayments::FuelType.HydrogenH70)]
-    [InlineData(CardPayments::FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend1OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend75OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend99OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.BiodieselBlend100OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable)]
-    [InlineData(CardPayments::FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel4_800Volt)]
-    [InlineData(CardPayments::FuelType.ElectricVehicleChargingLevel5Megawatt)]
-    [InlineData(CardPayments::FuelType.HydrotreatedVegetableOil100)]
-    [InlineData(CardPayments::FuelType.BioCompressedNaturalGas)]
-    [InlineData(CardPayments::FuelType.MiscellaneousOtherFuel)]
-    public void SerializationRoundtrip_Works(CardPayments::FuelType rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Regular)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularEthanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Ethanol7_7Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.GreenGasolineRegular)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.GreenGasolineMidOrPlus)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.GreenGasolinePremiumOrSuper)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularDiesel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDiesel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularDiesel1)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.CompressedNaturalGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.LiquidPropaneGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.LiquidNaturalGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.E85)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularReformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusReformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperReformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2Reformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2Reformulated)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.DieselOffRoad1_2NonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.DieselOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlendOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RacingFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol2_15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol2_15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol5BlendNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularEthanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol10Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B2DieselBlend2Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B5DieselBlend5Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B10DieselBlend10Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B11DieselBlend11Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B15DieselBlend15Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B20DieselBlend20Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B100DieselBlend100Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B1DieselBlend1Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AdditizedDiesel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AdditizedDiesel3)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B7DieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B7PremiumDieselBlend7BiodieselNonUs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreater)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.DieselExhaustFluidPump)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDiesel1)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RegularEthanol15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MidOrPlusEthanol15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol15Blend)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDieselBlendLessThan20Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.PremiumDieselBlend20OrMoreBiodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B75DieselBlend75Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.B99DieselBlend99Biodiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ReservedForPreauthorizationUseOnly)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.UndefinedFuelReservedForProprietaryUse)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.JetFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuelRegular)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuelPremium)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuelJp8)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuel4)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationFuel5)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiojetDiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AviationBiofuelGasoline)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.UndefinedAviationFuelReservedForProprietaryUse
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousAviationFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel1)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel3)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel4)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineFuel5)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MarineDiesel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousMarineFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneLowSulfur)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.WhiteGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HeatingOil)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OtherFuelNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfur)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneLowSulfurNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfurNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel1_110Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel2_240Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel3_480Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend2OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend5OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend10OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend11OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend15OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend20OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel1OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel2OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel1PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.Diesel2PremiumOffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.AdditiveDosage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.EthanolBlendsE16ToE84)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.LowOctaneUnleaded)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BlendedDiesel1And2)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadRegularNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadMidOrPlusNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuperNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadMidOrPlus2NonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuper2NonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.RecreationalFuel90Octane)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HydrogenH35)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HydrogenH70)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend1OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend75OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend99OffRoadNonTaxable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BiodieselBlend100OffRoadNonTaxable)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable
+    )]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetFuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel4_800Volt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel5Megawatt)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.HydrotreatedVegetableOil100)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.BioCompressedNaturalGas)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelType.MiscellaneousOtherFuel)]
+    public void SerializationRoundtrip_Works(CardPayments::PurchaseDetailsFleetFuelType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::FuelType> value = rawValue;
-
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(value, deserialized);
-    }
-
-    [Fact]
-    public void InvalidEnumSerializationRoundtrip_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelType>>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(value, deserialized);
-    }
-}
-
-public class FuelUnitOfMeasureTest : TestBase
-{
-    [Theory]
-    [InlineData(CardPayments::FuelUnitOfMeasure.Liter)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.UsGallon)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.ImperialGallon)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.Kilogram)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.Pound)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.ChargingMinutes)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.KilowattHour)]
-    public void Validation_Works(CardPayments::FuelUnitOfMeasure rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::FuelUnitOfMeasure> value = rawValue;
-        value.Validate();
-    }
-
-    [Fact]
-    public void InvalidEnumValidationThrows_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelUnitOfMeasure>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-
-        Assert.NotNull(value);
-        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
-    }
-
-    [Theory]
-    [InlineData(CardPayments::FuelUnitOfMeasure.Liter)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.UsGallon)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.ImperialGallon)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.Kilogram)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.Pound)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.ChargingMinutes)]
-    [InlineData(CardPayments::FuelUnitOfMeasure.KilowattHour)]
-    public void SerializationRoundtrip_Works(CardPayments::FuelUnitOfMeasure rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::FuelUnitOfMeasure> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType> value = rawValue;
 
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, CardPayments::FuelUnitOfMeasure>
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -62523,13 +66527,78 @@ public class FuelUnitOfMeasureTest : TestBase
     [Fact]
     public void InvalidEnumSerializationRoundtrip_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::FuelUnitOfMeasure>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, CardPayments::FuelUnitOfMeasure>
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelType>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class PurchaseDetailsFleetFuelUnitOfMeasureTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.UsGallon)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.ImperialGallon)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Kilogram)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Pound)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.ChargingMinutes)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.KilowattHour)]
+    public void Validation_Works(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Liter)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.UsGallon)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.ImperialGallon)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Kilogram)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.Pound)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.ChargingMinutes)]
+    [InlineData(CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure.KilowattHour)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -63034,47 +67103,47 @@ public class NonFuelProductCodeTest : TestBase
     }
 }
 
-public class PurchaseTypeTest : TestBase
+public class PurchaseDetailsFleetPurchaseTypeTest : TestBase
 {
     [Theory]
-    [InlineData(CardPayments::PurchaseType.FuelPurchase)]
-    [InlineData(CardPayments::PurchaseType.NonFuelPurchase)]
-    [InlineData(CardPayments::PurchaseType.FuelAndNonFuelPurchase)]
-    [InlineData(CardPayments::PurchaseType.FuelPurchaseWithMultipleFuelTypes)]
-    public void Validation_Works(CardPayments::PurchaseType rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase)]
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.NonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.FuelAndNonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchaseWithMultipleFuelTypes)]
+    public void Validation_Works(CardPayments::PurchaseDetailsFleetPurchaseType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::PurchaseType> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType> value = rawValue;
         value.Validate();
     }
 
     [Fact]
     public void InvalidEnumValidationThrows_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
 
         Assert.NotNull(value);
         Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
     }
 
     [Theory]
-    [InlineData(CardPayments::PurchaseType.FuelPurchase)]
-    [InlineData(CardPayments::PurchaseType.NonFuelPurchase)]
-    [InlineData(CardPayments::PurchaseType.FuelAndNonFuelPurchase)]
-    [InlineData(CardPayments::PurchaseType.FuelPurchaseWithMultipleFuelTypes)]
-    public void SerializationRoundtrip_Works(CardPayments::PurchaseType rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase)]
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.NonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.FuelAndNonFuelPurchase)]
+    [InlineData(CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchaseWithMultipleFuelTypes)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::PurchaseDetailsFleetPurchaseType rawValue
+    )
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::PurchaseType> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType> value = rawValue;
 
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
-            json,
-            ModelBase.SerializerOptions
-        );
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType>
+        >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
     }
@@ -63082,59 +67151,55 @@ public class PurchaseTypeTest : TestBase
     [Fact]
     public void InvalidEnumSerializationRoundtrip_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::PurchaseType>>(
-            json,
-            ModelBase.SerializerOptions
-        );
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType>
+        >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
     }
 }
 
-public class ServiceTypeTest : TestBase
+public class PurchaseDetailsFleetServiceTypeTest : TestBase
 {
     [Theory]
-    [InlineData(CardPayments::ServiceType.FullService)]
-    [InlineData(CardPayments::ServiceType.SelfService)]
-    [InlineData(CardPayments::ServiceType.HighSpeedDispense)]
-    public void Validation_Works(CardPayments::ServiceType rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetServiceType.FullService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetServiceType.SelfService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetServiceType.HighSpeedDispense)]
+    public void Validation_Works(CardPayments::PurchaseDetailsFleetServiceType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::ServiceType> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType> value = rawValue;
         value.Validate();
     }
 
     [Fact]
     public void InvalidEnumValidationThrows_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
 
         Assert.NotNull(value);
         Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
     }
 
     [Theory]
-    [InlineData(CardPayments::ServiceType.FullService)]
-    [InlineData(CardPayments::ServiceType.SelfService)]
-    [InlineData(CardPayments::ServiceType.HighSpeedDispense)]
-    public void SerializationRoundtrip_Works(CardPayments::ServiceType rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetServiceType.FullService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetServiceType.SelfService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetServiceType.HighSpeedDispense)]
+    public void SerializationRoundtrip_Works(CardPayments::PurchaseDetailsFleetServiceType rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::ServiceType> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType> value = rawValue;
 
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
-            json,
-            ModelBase.SerializerOptions
-        );
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType>
+        >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
     }
@@ -63142,15 +67207,13 @@ public class ServiceTypeTest : TestBase
     [Fact]
     public void InvalidEnumSerializationRoundtrip_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::ServiceType>>(
-            json,
-            ModelBase.SerializerOptions
-        );
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetServiceType>
+        >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
     }
@@ -73819,6 +77882,11 @@ public class CardValidationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -73908,6 +77976,11 @@ public class CardValidationTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -74026,6 +78099,11 @@ public class CardValidationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -74128,6 +78206,11 @@ public class CardValidationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -74224,6 +78307,11 @@ public class CardValidationTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
@@ -74342,6 +78430,11 @@ public class CardValidationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -74438,6 +78531,11 @@ public class CardValidationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
@@ -75740,6 +79838,11 @@ public class CardValidationNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -75756,6 +79859,11 @@ public class CardValidationNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -75780,6 +79888,11 @@ public class CardValidationNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -75809,6 +79922,11 @@ public class CardValidationNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -75832,6 +79950,11 @@ public class CardValidationNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -75856,6 +79979,11 @@ public class CardValidationNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -75879,6 +80007,11 @@ public class CardValidationNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -76015,6 +80148,11 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -76028,6 +80166,11 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardValidationNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode
@@ -76045,6 +80188,7 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             CardPayments::CardValidationNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -76057,6 +80201,11 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -76082,6 +80231,11 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -76103,6 +80257,11 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        CardPayments::CardValidationNetworkDetailsVisaFleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode
@@ -76120,6 +80279,7 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             CardPayments::CardValidationNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -76132,6 +80292,11 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -76150,6 +80315,11 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 CardPayments::CardValidationNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -76281,6 +80451,94 @@ public class CardValidationNetworkDetailsVisaElectronicCommerceIndicatorTest : T
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardValidationNetworkDetailsVisaFleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardValidationNetworkDetailsVisaFleet>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<CardPayments::CardValidationNetworkDetailsVisaFleet>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        CardPayments::CardValidationNetworkDetailsVisaFleet copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 

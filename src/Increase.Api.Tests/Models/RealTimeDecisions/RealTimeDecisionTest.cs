@@ -127,6 +127,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -218,6 +223,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                         StandInProcessingReason =
@@ -431,6 +441,11 @@ public class RealTimeDecisionTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability =
@@ -521,6 +536,11 @@ public class RealTimeDecisionTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -754,6 +774,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -845,6 +870,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                         StandInProcessingReason =
@@ -1071,6 +1101,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -1162,6 +1197,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                         StandInProcessingReason =
@@ -1382,6 +1422,11 @@ public class RealTimeDecisionTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability =
@@ -1472,6 +1517,11 @@ public class RealTimeDecisionTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -1705,6 +1755,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -1796,6 +1851,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                         StandInProcessingReason =
@@ -2016,6 +2076,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -2107,6 +2172,11 @@ public class RealTimeDecisionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode =
                             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                         StandInProcessingReason =
@@ -4245,6 +4315,11 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
                         RealTimeDecisions::StandInProcessingReason.IssuerError,
@@ -4345,6 +4420,11 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -4478,6 +4558,11 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
                         RealTimeDecisions::StandInProcessingReason.IssuerError,
@@ -4587,6 +4672,11 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
                         RealTimeDecisions::StandInProcessingReason.IssuerError,
@@ -4695,6 +4785,11 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -4828,6 +4923,11 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
                         RealTimeDecisions::StandInProcessingReason.IssuerError,
@@ -4930,6 +5030,11 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
                         RealTimeDecisions::StandInProcessingReason.IssuerError,
@@ -6384,6 +6489,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6397,6 +6507,11 @@ public class NetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6418,6 +6533,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6444,6 +6564,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6464,6 +6589,11 @@ public class NetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6485,6 +6615,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6505,6 +6640,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6634,6 +6774,11 @@ public class VisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6644,6 +6789,11 @@ public class VisaTest : TestBase
             RealTimeDecisions::ElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder;
+        RealTimeDecisions::Fleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             RealTimeDecisions::PointOfServiceEntryMode
@@ -6658,6 +6808,7 @@ public class VisaTest : TestBase
         > expectedTerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -6670,6 +6821,11 @@ public class VisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6691,6 +6847,11 @@ public class VisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6708,6 +6869,11 @@ public class VisaTest : TestBase
             RealTimeDecisions::ElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder;
+        RealTimeDecisions::Fleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<
             string,
             RealTimeDecisions::PointOfServiceEntryMode
@@ -6722,6 +6888,7 @@ public class VisaTest : TestBase
         > expectedTerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -6734,6 +6901,11 @@ public class VisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6749,6 +6921,11 @@ public class VisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = RealTimeDecisions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = RealTimeDecisions::TerminalEntryCapability.Unknown,
@@ -6829,6 +7006,92 @@ public class ElectronicCommerceIndicatorTest : TestBase
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class FleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new RealTimeDecisions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new RealTimeDecisions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<RealTimeDecisions::Fleet>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new RealTimeDecisions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<RealTimeDecisions::Fleet>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new RealTimeDecisions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new RealTimeDecisions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        RealTimeDecisions::Fleet copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
@@ -8220,6 +8483,11 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -8301,6 +8569,11 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -8405,6 +8678,11 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -8496,6 +8774,11 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -8585,6 +8868,11 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -8689,6 +8977,11 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -8773,6 +9066,11 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode =
                         RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                     StandInProcessingReason =
@@ -10085,6 +10383,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -10105,6 +10408,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -10130,6 +10438,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -10161,6 +10474,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -10189,6 +10507,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -10214,6 +10537,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -10238,6 +10566,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode =
                     RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
                 StandInProcessingReason =
@@ -10401,6 +10734,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -10414,6 +10752,12 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet expectedFleet =
+            new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            };
         ApiEnum<
             string,
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode
@@ -10431,6 +10775,7 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -10443,6 +10788,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -10468,6 +10818,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -10489,6 +10844,12 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder;
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet expectedFleet =
+            new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            };
         ApiEnum<
             string,
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode
@@ -10506,6 +10867,7 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -10518,6 +10880,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -10536,6 +10903,11 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
         {
             ElectronicCommerceIndicator =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode =
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaPointOfServiceEntryMode.Unknown,
             StandInProcessingReason =
@@ -10668,6 +11040,96 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicComme
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet copied = new(
+            model
+        );
+
+        Assert.Equal(model, copied);
     }
 }
 

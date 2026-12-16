@@ -29,7 +29,7 @@ public record class CardAuthenticationCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The identifier of the Card to be authorized.
+    /// The identifier of the Card to be authenticated.
     /// </summary>
     public required string CardID
     {
