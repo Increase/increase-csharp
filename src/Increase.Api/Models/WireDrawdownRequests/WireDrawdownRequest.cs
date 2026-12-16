@@ -212,7 +212,7 @@ public sealed record class WireDrawdownRequest : JsonModel
 
     /// <summary>
     /// If the recipient fulfills the drawdown request by sending funds, then this
-    /// will be the identifier of the corresponding Transaction.
+    /// will be the identifier of the corresponding Inbound Wire Transfer.
     /// </summary>
     public required string? FulfillmentInboundWireTransferID
     {

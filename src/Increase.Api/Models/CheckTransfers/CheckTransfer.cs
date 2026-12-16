@@ -1269,8 +1269,8 @@ public sealed record class CheckTransferPhysicalCheck : JsonModel
     }
 
     /// <summary>
-    /// The payee of the check. This will be printed in the Pay to the Order Of portion
-    /// of the check.
+    /// Identifies who the check is payable to. Each element represents a line. The
+    /// lines are printed in the Pay to the Order Of section of the check.
     /// </summary>
     public required IReadOnlyList<CheckTransferPhysicalCheckPayee> Payee
     {
@@ -1291,7 +1291,8 @@ public sealed record class CheckTransferPhysicalCheck : JsonModel
     }
 
     /// <summary>
-    /// The payer of the check. This will be printed on the top-left portion of the check.
+    /// Identifies who is paying the check. Each element represents a line. The lines
+    /// are printed in the top-left corner of the check.
     /// </summary>
     public required IReadOnlyList<CheckTransferPhysicalCheckPayer> Payer
     {
@@ -1785,7 +1786,7 @@ class CheckTransferPhysicalCheckPayerFromRaw : IFromRawJson<CheckTransferPhysica
 public sealed record class CheckTransferPhysicalCheckReturnAddress : JsonModel
 {
     /// <summary>
-    /// The city of the check's destination.
+    /// The city of the return address.
     /// </summary>
     public required string City
     {
@@ -1798,7 +1799,7 @@ public sealed record class CheckTransferPhysicalCheckReturnAddress : JsonModel
     }
 
     /// <summary>
-    /// The street address of the check's destination.
+    /// The first line of the return address.
     /// </summary>
     public required string Line1
     {
@@ -1811,7 +1812,7 @@ public sealed record class CheckTransferPhysicalCheckReturnAddress : JsonModel
     }
 
     /// <summary>
-    /// The second line of the address of the check's destination.
+    /// The second line of the return address.
     /// </summary>
     public required string? Line2
     {
@@ -1851,7 +1852,7 @@ public sealed record class CheckTransferPhysicalCheckReturnAddress : JsonModel
     }
 
     /// <summary>
-    /// The postal code of the check's destination.
+    /// The postal code of the return address.
     /// </summary>
     public required string PostalCode
     {
@@ -1864,7 +1865,7 @@ public sealed record class CheckTransferPhysicalCheckReturnAddress : JsonModel
     }
 
     /// <summary>
-    /// The state of the check's destination.
+    /// The state of the return address.
     /// </summary>
     public required string State
     {

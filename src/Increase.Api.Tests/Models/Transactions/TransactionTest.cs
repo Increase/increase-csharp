@@ -28,8 +28,8 @@ public class TransactionTest : TestBase
                 AccountRevenuePayment = new()
                 {
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 AccountTransferIntention = new()
                 {
@@ -133,6 +133,11 @@ public class TransactionTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -366,8 +371,8 @@ public class TransactionTest : TestBase
                 {
                     Amount = 100,
                     Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                 },
                 CardSettlement = new()
@@ -562,8 +567,8 @@ public class TransactionTest : TestBase
                     AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                     Amount = 100,
                     Currency = Transactions::CashbackPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 CheckDepositAcceptance = new()
                 {
@@ -712,8 +717,8 @@ public class TransactionTest : TestBase
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                     Amount = 100,
                     Currency = Transactions::InterestPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 InternalSource = new()
                 {
@@ -731,6 +736,8 @@ public class TransactionTest : TestBase
                     TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                     Type = Transactions::LoanDistributionType.LoanDistribution,
                 },
+                LoanDraw = new Dictionary<string, JsonElement>(),
+                LoanPayment = new Dictionary<string, JsonElement>(),
                 LoanPurchase = new()
                 {
                     LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -787,8 +794,8 @@ public class TransactionTest : TestBase
             AccountRevenuePayment = new()
             {
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             AccountTransferIntention = new()
             {
@@ -892,6 +899,11 @@ public class TransactionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -1122,8 +1134,8 @@ public class TransactionTest : TestBase
             {
                 Amount = 100,
                 Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
             },
             CardSettlement = new()
@@ -1317,8 +1329,8 @@ public class TransactionTest : TestBase
                 AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                 Amount = 100,
                 Currency = Transactions::CashbackPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             CheckDepositAcceptance = new()
             {
@@ -1461,8 +1473,8 @@ public class TransactionTest : TestBase
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                 Amount = 100,
                 Currency = Transactions::InterestPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             InternalSource = new()
             {
@@ -1480,6 +1492,8 @@ public class TransactionTest : TestBase
                 TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 Type = Transactions::LoanDistributionType.LoanDistribution,
             },
+            LoanDraw = new Dictionary<string, JsonElement>(),
+            LoanPayment = new Dictionary<string, JsonElement>(),
             LoanPurchase = new()
             {
                 LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -1552,8 +1566,8 @@ public class TransactionTest : TestBase
                 AccountRevenuePayment = new()
                 {
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 AccountTransferIntention = new()
                 {
@@ -1657,6 +1671,11 @@ public class TransactionTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -1890,8 +1909,8 @@ public class TransactionTest : TestBase
                 {
                     Amount = 100,
                     Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                 },
                 CardSettlement = new()
@@ -2086,8 +2105,8 @@ public class TransactionTest : TestBase
                     AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                     Amount = 100,
                     Currency = Transactions::CashbackPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 CheckDepositAcceptance = new()
                 {
@@ -2236,8 +2255,8 @@ public class TransactionTest : TestBase
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                     Amount = 100,
                     Currency = Transactions::InterestPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 InternalSource = new()
                 {
@@ -2255,6 +2274,8 @@ public class TransactionTest : TestBase
                     TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                     Type = Transactions::LoanDistributionType.LoanDistribution,
                 },
+                LoanDraw = new Dictionary<string, JsonElement>(),
+                LoanPayment = new Dictionary<string, JsonElement>(),
                 LoanPurchase = new()
                 {
                     LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -2324,8 +2345,8 @@ public class TransactionTest : TestBase
                 AccountRevenuePayment = new()
                 {
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 AccountTransferIntention = new()
                 {
@@ -2429,6 +2450,11 @@ public class TransactionTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -2662,8 +2688,8 @@ public class TransactionTest : TestBase
                 {
                     Amount = 100,
                     Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                 },
                 CardSettlement = new()
@@ -2858,8 +2884,8 @@ public class TransactionTest : TestBase
                     AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                     Amount = 100,
                     Currency = Transactions::CashbackPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 CheckDepositAcceptance = new()
                 {
@@ -3008,8 +3034,8 @@ public class TransactionTest : TestBase
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                     Amount = 100,
                     Currency = Transactions::InterestPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 InternalSource = new()
                 {
@@ -3027,6 +3053,8 @@ public class TransactionTest : TestBase
                     TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                     Type = Transactions::LoanDistributionType.LoanDistribution,
                 },
+                LoanDraw = new Dictionary<string, JsonElement>(),
+                LoanPayment = new Dictionary<string, JsonElement>(),
                 LoanPurchase = new()
                 {
                     LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -3090,8 +3118,8 @@ public class TransactionTest : TestBase
             AccountRevenuePayment = new()
             {
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             AccountTransferIntention = new()
             {
@@ -3195,6 +3223,11 @@ public class TransactionTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -3425,8 +3458,8 @@ public class TransactionTest : TestBase
             {
                 Amount = 100,
                 Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
             },
             CardSettlement = new()
@@ -3620,8 +3653,8 @@ public class TransactionTest : TestBase
                 AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                 Amount = 100,
                 Currency = Transactions::CashbackPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             CheckDepositAcceptance = new()
             {
@@ -3764,8 +3797,8 @@ public class TransactionTest : TestBase
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                 Amount = 100,
                 Currency = Transactions::InterestPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             InternalSource = new()
             {
@@ -3783,6 +3816,8 @@ public class TransactionTest : TestBase
                 TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 Type = Transactions::LoanDistributionType.LoanDistribution,
             },
+            LoanDraw = new Dictionary<string, JsonElement>(),
+            LoanPayment = new Dictionary<string, JsonElement>(),
             LoanPurchase = new()
             {
                 LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -3855,8 +3890,8 @@ public class TransactionTest : TestBase
                 AccountRevenuePayment = new()
                 {
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 AccountTransferIntention = new()
                 {
@@ -3960,6 +3995,11 @@ public class TransactionTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -4193,8 +4233,8 @@ public class TransactionTest : TestBase
                 {
                     Amount = 100,
                     Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                 },
                 CardSettlement = new()
@@ -4389,8 +4429,8 @@ public class TransactionTest : TestBase
                     AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                     Amount = 100,
                     Currency = Transactions::CashbackPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 CheckDepositAcceptance = new()
                 {
@@ -4539,8 +4579,8 @@ public class TransactionTest : TestBase
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                     Amount = 100,
                     Currency = Transactions::InterestPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 InternalSource = new()
                 {
@@ -4558,6 +4598,8 @@ public class TransactionTest : TestBase
                     TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                     Type = Transactions::LoanDistributionType.LoanDistribution,
                 },
+                LoanDraw = new Dictionary<string, JsonElement>(),
+                LoanPayment = new Dictionary<string, JsonElement>(),
                 LoanPurchase = new()
                 {
                     LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -4621,8 +4663,8 @@ public class TransactionTest : TestBase
                 AccountRevenuePayment = new()
                 {
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 AccountTransferIntention = new()
                 {
@@ -4726,6 +4768,11 @@ public class TransactionTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
                             TerminalEntryCapability =
@@ -4959,8 +5006,8 @@ public class TransactionTest : TestBase
                 {
                     Amount = 100,
                     Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                     TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
                 },
                 CardSettlement = new()
@@ -5155,8 +5202,8 @@ public class TransactionTest : TestBase
                     AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                     Amount = 100,
                     Currency = Transactions::CashbackPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 CheckDepositAcceptance = new()
                 {
@@ -5305,8 +5352,8 @@ public class TransactionTest : TestBase
                     AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                     Amount = 100,
                     Currency = Transactions::InterestPaymentCurrency.Usd,
-                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                    PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                    PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 },
                 InternalSource = new()
                 {
@@ -5324,6 +5371,8 @@ public class TransactionTest : TestBase
                     TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                     Type = Transactions::LoanDistributionType.LoanDistribution,
                 },
+                LoanDraw = new Dictionary<string, JsonElement>(),
+                LoanPayment = new Dictionary<string, JsonElement>(),
                 LoanPurchase = new()
                 {
                     LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -5498,8 +5547,8 @@ public class SourceTest : TestBase
             AccountRevenuePayment = new()
             {
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             AccountTransferIntention = new()
             {
@@ -5603,6 +5652,11 @@ public class SourceTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -5833,8 +5887,8 @@ public class SourceTest : TestBase
             {
                 Amount = 100,
                 Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
             },
             CardSettlement = new()
@@ -6028,8 +6082,8 @@ public class SourceTest : TestBase
                 AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                 Amount = 100,
                 Currency = Transactions::CashbackPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             CheckDepositAcceptance = new()
             {
@@ -6172,8 +6226,8 @@ public class SourceTest : TestBase
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                 Amount = 100,
                 Currency = Transactions::InterestPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             InternalSource = new()
             {
@@ -6191,6 +6245,8 @@ public class SourceTest : TestBase
                 TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 Type = Transactions::LoanDistributionType.LoanDistribution,
             },
+            LoanDraw = new Dictionary<string, JsonElement>(),
+            LoanPayment = new Dictionary<string, JsonElement>(),
             LoanPurchase = new()
             {
                 LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -6235,8 +6291,8 @@ public class SourceTest : TestBase
         Transactions::AccountRevenuePayment expectedAccountRevenuePayment = new()
         {
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
         Transactions::AccountTransferIntention expectedAccountTransferIntention = new()
         {
@@ -6344,6 +6400,11 @@ public class SourceTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -6567,8 +6628,8 @@ public class SourceTest : TestBase
         {
             Amount = 100,
             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
         };
         Transactions::CardSettlement expectedCardSettlement = new()
@@ -6762,8 +6823,8 @@ public class SourceTest : TestBase
             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
             Amount = 100,
             Currency = Transactions::CashbackPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
         Transactions::CheckDepositAcceptance expectedCheckDepositAcceptance = new()
         {
@@ -6915,8 +6976,8 @@ public class SourceTest : TestBase
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
             Amount = 100,
             Currency = Transactions::InterestPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
         Transactions::InternalSource expectedInternalSource = new()
         {
@@ -6934,6 +6995,8 @@ public class SourceTest : TestBase
             TransactionID = "transaction_uyrp7fld2ium70oa7oi",
             Type = Transactions::LoanDistributionType.LoanDistribution,
         };
+        Dictionary<string, JsonElement> expectedLoanDraw = new();
+        Dictionary<string, JsonElement> expectedLoanPayment = new();
         Transactions::LoanPurchase expectedLoanPurchase = new()
         {
             LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -7036,6 +7099,22 @@ public class SourceTest : TestBase
         Assert.Equal(expectedInterestPayment, model.InterestPayment);
         Assert.Equal(expectedInternalSource, model.InternalSource);
         Assert.Equal(expectedLoanDistribution, model.LoanDistribution);
+        Assert.NotNull(model.LoanDraw);
+        Assert.Equal(expectedLoanDraw.Count, model.LoanDraw.Count);
+        foreach (var item in expectedLoanDraw)
+        {
+            Assert.True(model.LoanDraw.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, model.LoanDraw[item.Key]));
+        }
+        Assert.NotNull(model.LoanPayment);
+        Assert.Equal(expectedLoanPayment.Count, model.LoanPayment.Count);
+        foreach (var item in expectedLoanPayment)
+        {
+            Assert.True(model.LoanPayment.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, model.LoanPayment[item.Key]));
+        }
         Assert.Equal(expectedLoanPurchase, model.LoanPurchase);
         Assert.Equal(expectedOther, model.Other);
         Assert.Equal(
@@ -7062,8 +7141,8 @@ public class SourceTest : TestBase
             AccountRevenuePayment = new()
             {
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             AccountTransferIntention = new()
             {
@@ -7167,6 +7246,11 @@ public class SourceTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -7397,8 +7481,8 @@ public class SourceTest : TestBase
             {
                 Amount = 100,
                 Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
             },
             CardSettlement = new()
@@ -7592,8 +7676,8 @@ public class SourceTest : TestBase
                 AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                 Amount = 100,
                 Currency = Transactions::CashbackPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             CheckDepositAcceptance = new()
             {
@@ -7736,8 +7820,8 @@ public class SourceTest : TestBase
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                 Amount = 100,
                 Currency = Transactions::InterestPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             InternalSource = new()
             {
@@ -7755,6 +7839,8 @@ public class SourceTest : TestBase
                 TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 Type = Transactions::LoanDistributionType.LoanDistribution,
             },
+            LoanDraw = new Dictionary<string, JsonElement>(),
+            LoanPayment = new Dictionary<string, JsonElement>(),
             LoanPurchase = new()
             {
                 LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -7812,8 +7898,8 @@ public class SourceTest : TestBase
             AccountRevenuePayment = new()
             {
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             AccountTransferIntention = new()
             {
@@ -7917,6 +8003,11 @@ public class SourceTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -8147,8 +8238,8 @@ public class SourceTest : TestBase
             {
                 Amount = 100,
                 Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
             },
             CardSettlement = new()
@@ -8342,8 +8433,8 @@ public class SourceTest : TestBase
                 AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                 Amount = 100,
                 Currency = Transactions::CashbackPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             CheckDepositAcceptance = new()
             {
@@ -8486,8 +8577,8 @@ public class SourceTest : TestBase
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                 Amount = 100,
                 Currency = Transactions::InterestPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             InternalSource = new()
             {
@@ -8505,6 +8596,8 @@ public class SourceTest : TestBase
                 TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 Type = Transactions::LoanDistributionType.LoanDistribution,
             },
+            LoanDraw = new Dictionary<string, JsonElement>(),
+            LoanPayment = new Dictionary<string, JsonElement>(),
             LoanPurchase = new()
             {
                 LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -8556,8 +8649,8 @@ public class SourceTest : TestBase
         Transactions::AccountRevenuePayment expectedAccountRevenuePayment = new()
         {
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
         Transactions::AccountTransferIntention expectedAccountTransferIntention = new()
         {
@@ -8665,6 +8758,11 @@ public class SourceTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -8888,8 +8986,8 @@ public class SourceTest : TestBase
         {
             Amount = 100,
             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
         };
         Transactions::CardSettlement expectedCardSettlement = new()
@@ -9083,8 +9181,8 @@ public class SourceTest : TestBase
             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
             Amount = 100,
             Currency = Transactions::CashbackPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
         Transactions::CheckDepositAcceptance expectedCheckDepositAcceptance = new()
         {
@@ -9236,8 +9334,8 @@ public class SourceTest : TestBase
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
             Amount = 100,
             Currency = Transactions::InterestPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
         Transactions::InternalSource expectedInternalSource = new()
         {
@@ -9255,6 +9353,8 @@ public class SourceTest : TestBase
             TransactionID = "transaction_uyrp7fld2ium70oa7oi",
             Type = Transactions::LoanDistributionType.LoanDistribution,
         };
+        Dictionary<string, JsonElement> expectedLoanDraw = new();
+        Dictionary<string, JsonElement> expectedLoanPayment = new();
         Transactions::LoanPurchase expectedLoanPurchase = new()
         {
             LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -9363,6 +9463,22 @@ public class SourceTest : TestBase
         Assert.Equal(expectedInterestPayment, deserialized.InterestPayment);
         Assert.Equal(expectedInternalSource, deserialized.InternalSource);
         Assert.Equal(expectedLoanDistribution, deserialized.LoanDistribution);
+        Assert.NotNull(deserialized.LoanDraw);
+        Assert.Equal(expectedLoanDraw.Count, deserialized.LoanDraw.Count);
+        foreach (var item in expectedLoanDraw)
+        {
+            Assert.True(deserialized.LoanDraw.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, deserialized.LoanDraw[item.Key]));
+        }
+        Assert.NotNull(deserialized.LoanPayment);
+        Assert.Equal(expectedLoanPayment.Count, deserialized.LoanPayment.Count);
+        foreach (var item in expectedLoanPayment)
+        {
+            Assert.True(deserialized.LoanPayment.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, deserialized.LoanPayment[item.Key]));
+        }
         Assert.Equal(expectedLoanPurchase, deserialized.LoanPurchase);
         Assert.Equal(expectedOther, deserialized.Other);
         Assert.Equal(
@@ -9392,8 +9508,8 @@ public class SourceTest : TestBase
             AccountRevenuePayment = new()
             {
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             AccountTransferIntention = new()
             {
@@ -9497,6 +9613,11 @@ public class SourceTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -9727,8 +9848,8 @@ public class SourceTest : TestBase
             {
                 Amount = 100,
                 Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
             },
             CardSettlement = new()
@@ -9922,8 +10043,8 @@ public class SourceTest : TestBase
                 AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                 Amount = 100,
                 Currency = Transactions::CashbackPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             CheckDepositAcceptance = new()
             {
@@ -10066,8 +10187,8 @@ public class SourceTest : TestBase
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                 Amount = 100,
                 Currency = Transactions::InterestPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             InternalSource = new()
             {
@@ -10085,6 +10206,8 @@ public class SourceTest : TestBase
                 TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 Type = Transactions::LoanDistributionType.LoanDistribution,
             },
+            LoanDraw = new Dictionary<string, JsonElement>(),
+            LoanPayment = new Dictionary<string, JsonElement>(),
             LoanPurchase = new()
             {
                 LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -10207,6 +10330,10 @@ public class SourceTest : TestBase
         Assert.False(model.RawData.ContainsKey("internal_source"));
         Assert.Null(model.LoanDistribution);
         Assert.False(model.RawData.ContainsKey("loan_distribution"));
+        Assert.Null(model.LoanDraw);
+        Assert.False(model.RawData.ContainsKey("loan_draw"));
+        Assert.Null(model.LoanPayment);
+        Assert.False(model.RawData.ContainsKey("loan_payment"));
         Assert.Null(model.LoanPurchase);
         Assert.False(model.RawData.ContainsKey("loan_purchase"));
         Assert.Null(model.Other);
@@ -10281,6 +10408,8 @@ public class SourceTest : TestBase
             InterestPayment = null,
             InternalSource = null,
             LoanDistribution = null,
+            LoanDraw = null,
+            LoanPayment = null,
             LoanPurchase = null,
             Other = null,
             RealTimePaymentsTransferAcknowledgement = null,
@@ -10364,6 +10493,10 @@ public class SourceTest : TestBase
         Assert.True(model.RawData.ContainsKey("internal_source"));
         Assert.Null(model.LoanDistribution);
         Assert.True(model.RawData.ContainsKey("loan_distribution"));
+        Assert.Null(model.LoanDraw);
+        Assert.True(model.RawData.ContainsKey("loan_draw"));
+        Assert.Null(model.LoanPayment);
+        Assert.True(model.RawData.ContainsKey("loan_payment"));
         Assert.Null(model.LoanPurchase);
         Assert.True(model.RawData.ContainsKey("loan_purchase"));
         Assert.Null(model.Other);
@@ -10427,6 +10560,8 @@ public class SourceTest : TestBase
             InterestPayment = null,
             InternalSource = null,
             LoanDistribution = null,
+            LoanDraw = null,
+            LoanPayment = null,
             LoanPurchase = null,
             Other = null,
             RealTimePaymentsTransferAcknowledgement = null,
@@ -10450,8 +10585,8 @@ public class SourceTest : TestBase
             AccountRevenuePayment = new()
             {
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             AccountTransferIntention = new()
             {
@@ -10555,6 +10690,11 @@ public class SourceTest : TestBase
                     {
                         ElectronicCommerceIndicator =
                             Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                        Fleet = new()
+                        {
+                            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            OdometerReading = 0,
+                        },
                         PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                         StandInProcessingReason = null,
                         TerminalEntryCapability =
@@ -10785,8 +10925,8 @@ public class SourceTest : TestBase
             {
                 Amount = 100,
                 Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
                 TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
             },
             CardSettlement = new()
@@ -10980,8 +11120,8 @@ public class SourceTest : TestBase
                 AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
                 Amount = 100,
                 Currency = Transactions::CashbackPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             CheckDepositAcceptance = new()
             {
@@ -11124,8 +11264,8 @@ public class SourceTest : TestBase
                 AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
                 Amount = 100,
                 Currency = Transactions::InterestPaymentCurrency.Usd,
-                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+                PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+                PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             },
             InternalSource = new()
             {
@@ -11143,6 +11283,8 @@ public class SourceTest : TestBase
                 TransactionID = "transaction_uyrp7fld2ium70oa7oi",
                 Type = Transactions::LoanDistributionType.LoanDistribution,
             },
+            LoanDraw = new Dictionary<string, JsonElement>(),
+            LoanPayment = new Dictionary<string, JsonElement>(),
             LoanPurchase = new()
             {
                 LoanPurchaseOfferID = "loan_purchase_offer_b9ehmaicc1smqm5aobya",
@@ -11235,6 +11377,8 @@ public class SourceCategoryTest : TestBase
     [InlineData(Transactions::SourceCategory.SepaInstantTransferAcceptance)]
     [InlineData(Transactions::SourceCategory.LoanPurchase)]
     [InlineData(Transactions::SourceCategory.LoanDistribution)]
+    [InlineData(Transactions::SourceCategory.LoanDraw)]
+    [InlineData(Transactions::SourceCategory.LoanPayment)]
     [InlineData(Transactions::SourceCategory.Other)]
     public void Validation_Works(Transactions::SourceCategory rawValue)
     {
@@ -11300,6 +11444,8 @@ public class SourceCategoryTest : TestBase
     [InlineData(Transactions::SourceCategory.SepaInstantTransferAcceptance)]
     [InlineData(Transactions::SourceCategory.LoanPurchase)]
     [InlineData(Transactions::SourceCategory.LoanDistribution)]
+    [InlineData(Transactions::SourceCategory.LoanDraw)]
+    [InlineData(Transactions::SourceCategory.LoanPayment)]
     [InlineData(Transactions::SourceCategory.Other)]
     public void SerializationRoundtrip_Works(Transactions::SourceCategory rawValue)
     {
@@ -11338,13 +11484,13 @@ public class AccountRevenuePaymentTest : TestBase
         var model = new Transactions::AccountRevenuePayment
         {
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string expectedAccruedOnAccountID = "account_in71c4amph0vgo2qllky";
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
 
         Assert.Equal(expectedAccruedOnAccountID, model.AccruedOnAccountID);
         Assert.Equal(expectedPeriodEnd, model.PeriodEnd);
@@ -11357,8 +11503,8 @@ public class AccountRevenuePaymentTest : TestBase
         var model = new Transactions::AccountRevenuePayment
         {
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -11376,8 +11522,8 @@ public class AccountRevenuePaymentTest : TestBase
         var model = new Transactions::AccountRevenuePayment
         {
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -11388,8 +11534,8 @@ public class AccountRevenuePaymentTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedAccruedOnAccountID = "account_in71c4amph0vgo2qllky";
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
 
         Assert.Equal(expectedAccruedOnAccountID, deserialized.AccruedOnAccountID);
         Assert.Equal(expectedPeriodEnd, deserialized.PeriodEnd);
@@ -11402,8 +11548,8 @@ public class AccountRevenuePaymentTest : TestBase
         var model = new Transactions::AccountRevenuePayment
         {
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         model.Validate();
@@ -11415,8 +11561,8 @@ public class AccountRevenuePaymentTest : TestBase
         var model = new Transactions::AccountRevenuePayment
         {
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         Transactions::AccountRevenuePayment copied = new(model);
@@ -13087,6 +13233,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -13176,6 +13327,11 @@ public class CardFinancialTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
                 TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -13301,6 +13457,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -13403,6 +13564,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -13499,6 +13665,11 @@ public class CardFinancialTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                 StandInProcessingReason = null,
                 TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -13624,6 +13795,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -13720,6 +13896,11 @@ public class CardFinancialTest : TestBase
                 {
                     ElectronicCommerceIndicator =
                         Transactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                    Fleet = new()
+                    {
+                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        OdometerReading = 0,
+                    },
                     PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Manual,
                     StandInProcessingReason = null,
                     TerminalEntryCapability = Transactions::TerminalEntryCapability.MagneticStripe,
@@ -14804,6 +14985,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -14816,6 +15002,11 @@ public class NetworkDetailsTest : TestBase
         Transactions::NetworkDetailsVisa expectedVisa = new()
         {
             ElectronicCommerceIndicator = Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -14837,6 +15028,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -14863,6 +15059,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -14882,6 +15083,11 @@ public class NetworkDetailsTest : TestBase
         Transactions::NetworkDetailsVisa expectedVisa = new()
         {
             ElectronicCommerceIndicator = Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -14903,6 +15109,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -14923,6 +15134,11 @@ public class NetworkDetailsTest : TestBase
             {
                 ElectronicCommerceIndicator =
                     Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+                Fleet = new()
+                {
+                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    OdometerReading = 0,
+                },
                 PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
                 StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
                 TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -15051,6 +15267,11 @@ public class NetworkDetailsVisaTest : TestBase
         var model = new Transactions::NetworkDetailsVisa
         {
             ElectronicCommerceIndicator = Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -15061,6 +15282,11 @@ public class NetworkDetailsVisaTest : TestBase
             Transactions::ElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             Transactions::ElectronicCommerceIndicator.MailPhoneOrder;
+        Transactions::Fleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<string, Transactions::PointOfServiceEntryMode> expectedPointOfServiceEntryMode =
             Transactions::PointOfServiceEntryMode.Unknown;
         ApiEnum<string, Transactions::StandInProcessingReason> expectedStandInProcessingReason =
@@ -15069,6 +15295,7 @@ public class NetworkDetailsVisaTest : TestBase
             Transactions::TerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, model.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, model.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, model.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, model.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, model.TerminalEntryCapability);
@@ -15080,6 +15307,11 @@ public class NetworkDetailsVisaTest : TestBase
         var model = new Transactions::NetworkDetailsVisa
         {
             ElectronicCommerceIndicator = Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -15100,6 +15332,11 @@ public class NetworkDetailsVisaTest : TestBase
         var model = new Transactions::NetworkDetailsVisa
         {
             ElectronicCommerceIndicator = Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -15117,6 +15354,11 @@ public class NetworkDetailsVisaTest : TestBase
             Transactions::ElectronicCommerceIndicator
         > expectedElectronicCommerceIndicator =
             Transactions::ElectronicCommerceIndicator.MailPhoneOrder;
+        Transactions::Fleet expectedFleet = new()
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
         ApiEnum<string, Transactions::PointOfServiceEntryMode> expectedPointOfServiceEntryMode =
             Transactions::PointOfServiceEntryMode.Unknown;
         ApiEnum<string, Transactions::StandInProcessingReason> expectedStandInProcessingReason =
@@ -15125,6 +15367,7 @@ public class NetworkDetailsVisaTest : TestBase
             Transactions::TerminalEntryCapability.Unknown;
 
         Assert.Equal(expectedElectronicCommerceIndicator, deserialized.ElectronicCommerceIndicator);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
         Assert.Equal(expectedPointOfServiceEntryMode, deserialized.PointOfServiceEntryMode);
         Assert.Equal(expectedStandInProcessingReason, deserialized.StandInProcessingReason);
         Assert.Equal(expectedTerminalEntryCapability, deserialized.TerminalEntryCapability);
@@ -15136,6 +15379,11 @@ public class NetworkDetailsVisaTest : TestBase
         var model = new Transactions::NetworkDetailsVisa
         {
             ElectronicCommerceIndicator = Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -15150,6 +15398,11 @@ public class NetworkDetailsVisaTest : TestBase
         var model = new Transactions::NetworkDetailsVisa
         {
             ElectronicCommerceIndicator = Transactions::ElectronicCommerceIndicator.MailPhoneOrder,
+            Fleet = new()
+            {
+                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                OdometerReading = 0,
+            },
             PointOfServiceEntryMode = Transactions::PointOfServiceEntryMode.Unknown,
             StandInProcessingReason = Transactions::StandInProcessingReason.IssuerError,
             TerminalEntryCapability = Transactions::TerminalEntryCapability.Unknown,
@@ -15228,6 +15481,92 @@ public class ElectronicCommerceIndicatorTest : TestBase
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class FleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Transactions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, model.OdometerReading);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Transactions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Transactions::Fleet>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Transactions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Transactions::Fleet>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        long expectedOdometerReading = 0;
+
+        Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Transactions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Transactions::Fleet
+        {
+            DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            OdometerReading = 0,
+        };
+
+        Transactions::Fleet copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
@@ -18686,7 +19025,7 @@ public class PurchaseDetailsTest : TestBase
             WeeklyRentalRateCurrency = "weekly_rental_rate_currency",
         };
         string expectedCustomerReferenceIdentifier = "51201";
-        Transactions::Fleet expectedFleet = new()
+        Transactions::PurchaseDetailsFleet expectedFleet = new()
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
@@ -19050,7 +19389,7 @@ public class PurchaseDetailsTest : TestBase
             WeeklyRentalRateCurrency = "weekly_rental_rate_currency",
         };
         string expectedCustomerReferenceIdentifier = "51201";
-        Transactions::Fleet expectedFleet = new()
+        Transactions::PurchaseDetailsFleet expectedFleet = new()
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
@@ -19728,12 +20067,12 @@ public class NoShowIndicatorTest : TestBase
     }
 }
 
-public class FleetTest : TestBase
+public class PurchaseDetailsFleetTest : TestBase
 {
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new Transactions::Fleet
+        var model = new Transactions::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
@@ -19811,7 +20150,7 @@ public class FleetTest : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new Transactions::Fleet
+        var model = new Transactions::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
@@ -19835,7 +20174,7 @@ public class FleetTest : TestBase
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Transactions::Fleet>(
+        var deserialized = JsonSerializer.Deserialize<Transactions::PurchaseDetailsFleet>(
             json,
             ModelBase.SerializerOptions
         );
@@ -19846,7 +20185,7 @@ public class FleetTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new Transactions::Fleet
+        var model = new Transactions::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
@@ -19870,7 +20209,7 @@ public class FleetTest : TestBase
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Transactions::Fleet>(
+        var deserialized = JsonSerializer.Deserialize<Transactions::PurchaseDetailsFleet>(
             element,
             ModelBase.SerializerOptions
         );
@@ -19931,7 +20270,7 @@ public class FleetTest : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new Transactions::Fleet
+        var model = new Transactions::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
@@ -19960,7 +20299,7 @@ public class FleetTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new Transactions::Fleet
+        var model = new Transactions::PurchaseDetailsFleet
         {
             EmployeeNumber = "employee_number",
             FuelQuantity = "-16699",
@@ -19983,7 +20322,7 @@ public class FleetTest : TestBase
             TrailerNumber = "trailer_number",
         };
 
-        Transactions::Fleet copied = new(model);
+        Transactions::PurchaseDetailsFleet copied = new(model);
 
         Assert.Equal(model, copied);
     }
@@ -22907,16 +23246,16 @@ public class CardRevenuePaymentTest : TestBase
         {
             Amount = 100,
             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
         };
 
         long expectedAmount = 100;
         ApiEnum<string, Transactions::CardRevenuePaymentCurrency> expectedCurrency =
             Transactions::CardRevenuePaymentCurrency.Usd;
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
         string expectedTransactedOnAccountID = "account_in71c4amph0vgo2qllky";
 
         Assert.Equal(expectedAmount, model.Amount);
@@ -22933,8 +23272,8 @@ public class CardRevenuePaymentTest : TestBase
         {
             Amount = 100,
             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
         };
 
@@ -22954,8 +23293,8 @@ public class CardRevenuePaymentTest : TestBase
         {
             Amount = 100,
             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
         };
 
@@ -22969,8 +23308,8 @@ public class CardRevenuePaymentTest : TestBase
         long expectedAmount = 100;
         ApiEnum<string, Transactions::CardRevenuePaymentCurrency> expectedCurrency =
             Transactions::CardRevenuePaymentCurrency.Usd;
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
         string expectedTransactedOnAccountID = "account_in71c4amph0vgo2qllky";
 
         Assert.Equal(expectedAmount, deserialized.Amount);
@@ -22987,8 +23326,8 @@ public class CardRevenuePaymentTest : TestBase
         {
             Amount = 100,
             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
         };
 
@@ -23002,8 +23341,8 @@ public class CardRevenuePaymentTest : TestBase
         {
             Amount = 100,
             Currency = Transactions::CardRevenuePaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-07-01T00:00:00Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
             TransactedOnAccountID = "account_in71c4amph0vgo2qllky",
         };
 
@@ -30730,16 +31069,16 @@ public class CashbackPaymentTest : TestBase
             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
             Amount = 100,
             Currency = Transactions::CashbackPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string expectedAccruedOnCardID = "card_oubs0hwk5rn6knuecxg2";
         long expectedAmount = 100;
         ApiEnum<string, Transactions::CashbackPaymentCurrency> expectedCurrency =
             Transactions::CashbackPaymentCurrency.Usd;
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
 
         Assert.Equal(expectedAccruedOnCardID, model.AccruedOnCardID);
         Assert.Equal(expectedAmount, model.Amount);
@@ -30756,8 +31095,8 @@ public class CashbackPaymentTest : TestBase
             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
             Amount = 100,
             Currency = Transactions::CashbackPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -30777,8 +31116,8 @@ public class CashbackPaymentTest : TestBase
             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
             Amount = 100,
             Currency = Transactions::CashbackPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -30792,8 +31131,8 @@ public class CashbackPaymentTest : TestBase
         long expectedAmount = 100;
         ApiEnum<string, Transactions::CashbackPaymentCurrency> expectedCurrency =
             Transactions::CashbackPaymentCurrency.Usd;
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
 
         Assert.Equal(expectedAccruedOnCardID, deserialized.AccruedOnCardID);
         Assert.Equal(expectedAmount, deserialized.Amount);
@@ -30810,8 +31149,8 @@ public class CashbackPaymentTest : TestBase
             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
             Amount = 100,
             Currency = Transactions::CashbackPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         model.Validate();
@@ -30825,8 +31164,8 @@ public class CashbackPaymentTest : TestBase
             AccruedOnCardID = "card_oubs0hwk5rn6knuecxg2",
             Amount = 100,
             Currency = Transactions::CashbackPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         Transactions::CashbackPayment copied = new(model);
@@ -33754,16 +34093,16 @@ public class InterestPaymentTest : TestBase
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
             Amount = 100,
             Currency = Transactions::InterestPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string expectedAccruedOnAccountID = "account_in71c4amph0vgo2qllky";
         long expectedAmount = 100;
         ApiEnum<string, Transactions::InterestPaymentCurrency> expectedCurrency =
             Transactions::InterestPaymentCurrency.Usd;
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
 
         Assert.Equal(expectedAccruedOnAccountID, model.AccruedOnAccountID);
         Assert.Equal(expectedAmount, model.Amount);
@@ -33780,8 +34119,8 @@ public class InterestPaymentTest : TestBase
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
             Amount = 100,
             Currency = Transactions::InterestPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -33801,8 +34140,8 @@ public class InterestPaymentTest : TestBase
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
             Amount = 100,
             Currency = Transactions::InterestPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -33816,8 +34155,8 @@ public class InterestPaymentTest : TestBase
         long expectedAmount = 100;
         ApiEnum<string, Transactions::InterestPaymentCurrency> expectedCurrency =
             Transactions::InterestPaymentCurrency.Usd;
-        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00");
-        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00");
+        DateTimeOffset expectedPeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z");
+        DateTimeOffset expectedPeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z");
 
         Assert.Equal(expectedAccruedOnAccountID, deserialized.AccruedOnAccountID);
         Assert.Equal(expectedAmount, deserialized.Amount);
@@ -33834,8 +34173,8 @@ public class InterestPaymentTest : TestBase
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
             Amount = 100,
             Currency = Transactions::InterestPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         model.Validate();
@@ -33849,8 +34188,8 @@ public class InterestPaymentTest : TestBase
             AccruedOnAccountID = "account_in71c4amph0vgo2qllky",
             Amount = 100,
             Currency = Transactions::InterestPaymentCurrency.Usd,
-            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59+00:00"),
-            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00+00:00"),
+            PeriodEnd = DateTimeOffset.Parse("2025-06-30T23:59:59Z"),
+            PeriodStart = DateTimeOffset.Parse("2025-06-01T00:00:00Z"),
         };
 
         Transactions::InterestPayment copied = new(model);

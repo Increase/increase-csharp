@@ -106,7 +106,7 @@ public record class ProgramCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The identifier of the Account the Program should be added to.
+    /// The identifier of the Account to use as the Program's reserve account.
     /// </summary>
     public string? ReserveAccountID
     {

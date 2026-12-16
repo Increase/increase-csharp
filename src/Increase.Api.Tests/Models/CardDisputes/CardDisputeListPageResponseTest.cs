@@ -371,6 +371,7 @@ public class CardDisputeListPageResponseTest : TestBase
                                         MerchantCancellation = new("2019-12-27"),
                                         MerchantResolutionAttempted =
                                             CardDisputes::UserSubmissionChargebackConsumerMerchandiseNotReceivedMerchantResolutionAttempted.Attempted,
+                                        NeverDelivered = new(),
                                         NoCancellation = new(),
                                         PurchaseInfoAndExplanation =
                                             "purchase_info_and_explanation",
@@ -888,6 +889,7 @@ public class CardDisputeListPageResponseTest : TestBase
                                     MerchantCancellation = new("2019-12-27"),
                                     MerchantResolutionAttempted =
                                         CardDisputes::UserSubmissionChargebackConsumerMerchandiseNotReceivedMerchantResolutionAttempted.Attempted,
+                                    NeverDelivered = new(),
                                     NoCancellation = new(),
                                     PurchaseInfoAndExplanation = "purchase_info_and_explanation",
                                 },
@@ -1413,6 +1415,7 @@ public class CardDisputeListPageResponseTest : TestBase
                                         MerchantCancellation = new("2019-12-27"),
                                         MerchantResolutionAttempted =
                                             CardDisputes::UserSubmissionChargebackConsumerMerchandiseNotReceivedMerchantResolutionAttempted.Attempted,
+                                        NeverDelivered = new(),
                                         NoCancellation = new(),
                                         PurchaseInfoAndExplanation =
                                             "purchase_info_and_explanation",
@@ -1946,6 +1949,7 @@ public class CardDisputeListPageResponseTest : TestBase
                                         MerchantCancellation = new("2019-12-27"),
                                         MerchantResolutionAttempted =
                                             CardDisputes::UserSubmissionChargebackConsumerMerchandiseNotReceivedMerchantResolutionAttempted.Attempted,
+                                        NeverDelivered = new(),
                                         NoCancellation = new(),
                                         PurchaseInfoAndExplanation =
                                             "purchase_info_and_explanation",
@@ -2470,6 +2474,7 @@ public class CardDisputeListPageResponseTest : TestBase
                                     MerchantCancellation = new("2019-12-27"),
                                     MerchantResolutionAttempted =
                                         CardDisputes::UserSubmissionChargebackConsumerMerchandiseNotReceivedMerchantResolutionAttempted.Attempted,
+                                    NeverDelivered = new(),
                                     NoCancellation = new(),
                                     PurchaseInfoAndExplanation = "purchase_info_and_explanation",
                                 },
@@ -2995,6 +3000,7 @@ public class CardDisputeListPageResponseTest : TestBase
                                         MerchantCancellation = new("2019-12-27"),
                                         MerchantResolutionAttempted =
                                             CardDisputes::UserSubmissionChargebackConsumerMerchandiseNotReceivedMerchantResolutionAttempted.Attempted,
+                                        NeverDelivered = new(),
                                         NoCancellation = new(),
                                         PurchaseInfoAndExplanation =
                                             "purchase_info_and_explanation",
@@ -3522,6 +3528,7 @@ public class CardDisputeListPageResponseTest : TestBase
                                         MerchantCancellation = new("2019-12-27"),
                                         MerchantResolutionAttempted =
                                             CardDisputes::UserSubmissionChargebackConsumerMerchandiseNotReceivedMerchantResolutionAttempted.Attempted,
+                                        NeverDelivered = new(),
                                         NoCancellation = new(),
                                         PurchaseInfoAndExplanation =
                                             "purchase_info_and_explanation",

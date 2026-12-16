@@ -585,8 +585,8 @@ public sealed record class Source : JsonModel
     }
 
     /// <summary>
-    /// If the category of this Transaction source is equal to `other`, this field
-    /// will contain an empty object, otherwise it will contain null.
+    /// If the category of this object is equal to `other`, this field will contain
+    /// an empty object, otherwise it will contain null.
     /// </summary>
     public Other? Other
     {
@@ -3608,6 +3608,21 @@ public sealed record class Visa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required Fleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<Fleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -3662,6 +3677,7 @@ public sealed record class Visa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -3820,6 +3836,82 @@ sealed class ElectronicCommerceIndicatorConverter : JsonConverter<ElectronicComm
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<Fleet, FleetFromRaw>))]
+public sealed record class Fleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public Fleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Fleet(Fleet fleet)
+        : base(fleet) { }
+#pragma warning restore CS8618
+
+    public Fleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Fleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="FleetFromRaw.FromRawUnchecked"/>
+    public static Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class FleetFromRaw : IFromRawJson<Fleet>
+{
+    /// <inheritdoc/>
+    public Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Fleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -4411,7 +4503,7 @@ public sealed record class SchemeFee : JsonModel
     }
 
     /// <summary>
-    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
     /// </summary>
     public required ApiEnum<string, SchemeFeeCurrency> Currency
     {
@@ -4511,7 +4603,7 @@ class SchemeFeeFromRaw : IFromRawJson<SchemeFee>
 }
 
 /// <summary>
-/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
 /// </summary>
 [JsonConverter(typeof(SchemeFeeCurrencyConverter))]
 public enum SchemeFeeCurrency
@@ -6496,8 +6588,8 @@ class InboundWireTransferReversalFromRaw : IFromRawJson<InboundWireTransferRever
 }
 
 /// <summary>
-/// If the category of this Transaction source is equal to `other`, this field will
-/// contain an empty object, otherwise it will contain null.
+/// If the category of this object is equal to `other`, this field will contain an
+/// empty object, otherwise it will contain null.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<Other, OtherFromRaw>))]
 public sealed record class Other : JsonModel

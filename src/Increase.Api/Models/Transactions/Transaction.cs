@@ -942,6 +942,53 @@ public sealed record class Source : JsonModel
     }
 
     /// <summary>
+    /// A Loan Draw Account Settlement object. This field will be present in the JSON
+    /// response if and only if `category` is equal to `loan_draw`. A Loan Draw Account
+    /// Settlement is created when a Loan Draw deposits funds into an Account.
+    /// </summary>
+    public IReadOnlyDictionary<string, JsonElement>? LoanDraw
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, JsonElement>>(
+                "loan_draw"
+            );
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, JsonElement>?>(
+                "loan_draw",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// A Loan Payment Account Settlement object. This field will be present in the
+    /// JSON response if and only if `category` is equal to `loan_payment`. A Loan
+    /// Payment Account Settlement is created when a Loan Payment moves funds out
+    /// of an Account.
+    /// </summary>
+    public IReadOnlyDictionary<string, JsonElement>? LoanPayment
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, JsonElement>>(
+                "loan_payment"
+            );
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, JsonElement>?>(
+                "loan_payment",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// A Loan Purchase Offer Purchase object. This field will be present in the JSON
     /// response if and only if `category` is equal to `loan_purchase`. A Loan Purchase
     /// Offer Purchase is created when a Loan Purchase Offer is purchased. Increase
@@ -958,8 +1005,8 @@ public sealed record class Source : JsonModel
     }
 
     /// <summary>
-    /// If the category of this Transaction source is equal to `other`, this field
-    /// will contain an empty object, otherwise it will contain null.
+    /// If the category of this object is equal to `other`, this field will contain
+    /// an empty object, otherwise it will contain null.
     /// </summary>
     public Other? Other
     {
@@ -1126,6 +1173,8 @@ public sealed record class Source : JsonModel
         this.InterestPayment?.Validate();
         this.InternalSource?.Validate();
         this.LoanDistribution?.Validate();
+        _ = this.LoanDraw;
+        _ = this.LoanPayment;
         this.LoanPurchase?.Validate();
         this.Other?.Validate();
         this.RealTimePaymentsTransferAcknowledgement?.Validate();
@@ -1409,6 +1458,16 @@ public enum SourceCategory
     LoanDistribution,
 
     /// <summary>
+    /// Loan Draw Account Settlement: details will be under the `loan_draw` object.
+    /// </summary>
+    LoanDraw,
+
+    /// <summary>
+    /// Loan Payment Account Settlement: details will be under the `loan_payment` object.
+    /// </summary>
+    LoanPayment,
+
+    /// <summary>
     /// The Transaction was made for an undocumented or deprecated reason.
     /// </summary>
     Other,
@@ -1477,6 +1536,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
             "sepa_instant_transfer_acceptance" => SourceCategory.SepaInstantTransferAcceptance,
             "loan_purchase" => SourceCategory.LoanPurchase,
             "loan_distribution" => SourceCategory.LoanDistribution,
+            "loan_draw" => SourceCategory.LoanDraw,
+            "loan_payment" => SourceCategory.LoanPayment,
             "other" => SourceCategory.Other,
             _ => (SourceCategory)(-1),
         };
@@ -1545,6 +1606,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
                 SourceCategory.SepaInstantTransferAcceptance => "sepa_instant_transfer_acceptance",
                 SourceCategory.LoanPurchase => "loan_purchase",
                 SourceCategory.LoanDistribution => "loan_distribution",
+                SourceCategory.LoanDraw => "loan_draw",
+                SourceCategory.LoanPayment => "loan_payment",
                 SourceCategory.Other => "other",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
@@ -1665,7 +1728,7 @@ class AccountRevenuePaymentFromRaw : IFromRawJson<AccountRevenuePayment>
 public sealed record class AccountTransferIntention : JsonModel
 {
     /// <summary>
-    /// The pending amount in the minor unit of the transaction's currency. For dollars,
+    /// The amount in the minor unit of the transaction's currency. For dollars,
     /// for example, this is cents.
     /// </summary>
     public required long Amount
@@ -1734,7 +1797,7 @@ public sealed record class AccountTransferIntention : JsonModel
     }
 
     /// <summary>
-    /// The identifier of the Account Transfer that led to this Pending Transaction.
+    /// The identifier of the Account Transfer that led to this Transaction.
     /// </summary>
     public required string TransferID
     {
@@ -2072,7 +2135,7 @@ public sealed record class AchTransferReturn : JsonModel
 
     /// <summary>
     /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date and time at which
-    /// the transfer was created.
+    /// the return was created.
     /// </summary>
     public required System::DateTimeOffset CreatedAt
     {
@@ -3814,7 +3877,7 @@ public sealed record class CardFinancial : JsonModel
     }
 
     /// <summary>
-    /// The pending amount in the minor unit of the transaction's currency. For dollars,
+    /// The amount in the minor unit of the transaction's currency. For dollars,
     /// for example, this is cents.
     /// </summary>
     public required long Amount
@@ -4033,7 +4096,7 @@ public sealed record class CardFinancial : JsonModel
     }
 
     /// <summary>
-    /// The pending amount in the minor unit of the transaction's presentment currency.
+    /// The amount in the minor unit of the transaction's presentment currency.
     /// </summary>
     public required long PresentmentAmount
     {
@@ -5567,6 +5630,21 @@ public sealed record class NetworkDetailsVisa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required Fleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<Fleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -5621,6 +5699,7 @@ public sealed record class NetworkDetailsVisa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -5781,6 +5860,82 @@ sealed class ElectronicCommerceIndicatorConverter : JsonConverter<ElectronicComm
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<Fleet, FleetFromRaw>))]
+public sealed record class Fleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public Fleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Fleet(Fleet fleet)
+        : base(fleet) { }
+#pragma warning restore CS8618
+
+    public Fleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Fleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="FleetFromRaw.FromRawUnchecked"/>
+    public static Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class FleetFromRaw : IFromRawJson<Fleet>
+{
+    /// <inheritdoc/>
+    public Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Fleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -6372,7 +6527,7 @@ public sealed record class SchemeFee : JsonModel
     }
 
     /// <summary>
-    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
     /// </summary>
     public required ApiEnum<string, SchemeFeeCurrency> Currency
     {
@@ -6472,7 +6627,7 @@ class SchemeFeeFromRaw : IFromRawJson<SchemeFee>
 }
 
 /// <summary>
-/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
 /// </summary>
 [JsonConverter(typeof(SchemeFeeCurrencyConverter))]
 public enum SchemeFeeCurrency
@@ -8360,7 +8515,7 @@ public sealed record class CardRefundNetworkIdentifiers : JsonModel
     }
 
     /// <summary>
-    /// A globally unique identifier for this settlement.
+    /// A globally unique identifier for this refund.
     /// </summary>
     public required string AcquirerReferenceNumber
     {
@@ -8482,12 +8637,12 @@ public sealed record class PurchaseDetails : JsonModel
     /// <summary>
     /// Fields specific to fleet purchases.
     /// </summary>
-    public required Fleet? Fleet
+    public required PurchaseDetailsFleet? Fleet
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<Fleet>("fleet");
+            return this._rawData.GetNullableClass<PurchaseDetailsFleet>("fleet");
         }
         init { this._rawData.Set("fleet", value); }
     }
@@ -8546,7 +8701,7 @@ public sealed record class PurchaseDetails : JsonModel
     }
 
     /// <summary>
-    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the local
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the national
     /// tax assessed.
     /// </summary>
     public required string? NationalTaxCurrency
@@ -9070,8 +9225,8 @@ sealed class NoShowIndicatorConverter : JsonConverter<NoShowIndicator>
 /// <summary>
 /// Fields specific to fleet purchases.
 /// </summary>
-[JsonConverter(typeof(JsonModelConverter<Fleet, FleetFromRaw>))]
-public sealed record class Fleet : JsonModel
+[JsonConverter(typeof(JsonModelConverter<PurchaseDetailsFleet, PurchaseDetailsFleetFromRaw>))]
+public sealed record class PurchaseDetailsFleet : JsonModel
 {
     /// <summary>
     /// The fleet employee number.
@@ -9360,39 +9515,42 @@ public sealed record class Fleet : JsonModel
         _ = this.TrailerNumber;
     }
 
-    public Fleet() { }
+    public PurchaseDetailsFleet() { }
 
 #pragma warning disable CS8618
     [SetsRequiredMembers]
-    public Fleet(Fleet fleet)
-        : base(fleet) { }
+    public PurchaseDetailsFleet(PurchaseDetailsFleet purchaseDetailsFleet)
+        : base(purchaseDetailsFleet) { }
 #pragma warning restore CS8618
 
-    public Fleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    public PurchaseDetailsFleet(IReadOnlyDictionary<string, JsonElement> rawData)
     {
         this._rawData = new(rawData);
     }
 
 #pragma warning disable CS8618
     [SetsRequiredMembers]
-    Fleet(FrozenDictionary<string, JsonElement> rawData)
+    PurchaseDetailsFleet(FrozenDictionary<string, JsonElement> rawData)
     {
         this._rawData = new(rawData);
     }
 #pragma warning restore CS8618
 
-    /// <inheritdoc cref="FleetFromRaw.FromRawUnchecked"/>
-    public static Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    /// <inheritdoc cref="PurchaseDetailsFleetFromRaw.FromRawUnchecked"/>
+    public static PurchaseDetailsFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
 }
 
-class FleetFromRaw : IFromRawJson<Fleet>
+class PurchaseDetailsFleetFromRaw : IFromRawJson<PurchaseDetailsFleet>
 {
     /// <inheritdoc/>
-    public Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
-        Fleet.FromRawUnchecked(rawData);
+    public PurchaseDetailsFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => PurchaseDetailsFleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -13816,7 +13974,7 @@ public sealed record class CardRefundSchemeFee : JsonModel
     }
 
     /// <summary>
-    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
     /// </summary>
     public required ApiEnum<string, CardRefundSchemeFeeCurrency> Currency
     {
@@ -13922,7 +14080,7 @@ class CardRefundSchemeFeeFromRaw : IFromRawJson<CardRefundSchemeFee>
 }
 
 /// <summary>
-/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
 /// </summary>
 [JsonConverter(typeof(CardRefundSchemeFeeCurrencyConverter))]
 public enum CardRefundSchemeFeeCurrency
@@ -14775,7 +14933,7 @@ public sealed record class CardSettlement : JsonModel
     }
 
     /// <summary>
-    /// Network-specific identifiers for this refund.
+    /// Network-specific identifiers for this settlement.
     /// </summary>
     public required CardSettlementNetworkIdentifiers NetworkIdentifiers
     {
@@ -15470,7 +15628,7 @@ sealed class CardSettlementNetworkConverter : JsonConverter<CardSettlementNetwor
 }
 
 /// <summary>
-/// Network-specific identifiers for this refund.
+/// Network-specific identifiers for this settlement.
 /// </summary>
 [JsonConverter(
     typeof(JsonModelConverter<
@@ -15687,7 +15845,7 @@ public sealed record class CardSettlementPurchaseDetails : JsonModel
     }
 
     /// <summary>
-    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the local
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the national
     /// tax assessed.
     /// </summary>
     public required string? NationalTaxCurrency
@@ -21545,7 +21703,7 @@ public sealed record class CardSettlementSchemeFee : JsonModel
     }
 
     /// <summary>
-    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
     /// </summary>
     public required ApiEnum<string, CardSettlementSchemeFeeCurrency> Currency
     {
@@ -21652,7 +21810,7 @@ class CardSettlementSchemeFeeFromRaw : IFromRawJson<CardSettlementSchemeFee>
 }
 
 /// <summary>
-/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee reimbursement.
+/// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fee's currency.
 /// </summary>
 [JsonConverter(typeof(CardSettlementSchemeFeeCurrencyConverter))]
 public enum CardSettlementSchemeFeeCurrency
@@ -26489,8 +26647,8 @@ class LoanPurchaseFromRaw : IFromRawJson<LoanPurchase>
 }
 
 /// <summary>
-/// If the category of this Transaction source is equal to `other`, this field will
-/// contain an empty object, otherwise it will contain null.
+/// If the category of this object is equal to `other`, this field will contain an
+/// empty object, otherwise it will contain null.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<Other, OtherFromRaw>))]
 public sealed record class Other : JsonModel

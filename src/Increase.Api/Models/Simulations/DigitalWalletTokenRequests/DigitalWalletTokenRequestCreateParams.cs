@@ -26,7 +26,7 @@ public record class DigitalWalletTokenRequestCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The identifier of the Card to be authorized.
+    /// The identifier of the Card to be added to a digital wallet.
     /// </summary>
     public required string CardID
     {

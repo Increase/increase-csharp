@@ -40,7 +40,7 @@ public record class ExternalAccountCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The name you choose for the Account.
+    /// The description you choose to give the external account.
     /// </summary>
     public required string Description
     {
