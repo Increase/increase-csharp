@@ -222,6 +222,7 @@ public class CardDisputeSubmitUserSubmissionParamsTest : TestBase
                         },
                         DeliveredToWrongLocation = new("x"),
                         MerchantCancellation = new("2019-12-27"),
+                        NeverDelivered = new(),
                         NoCancellation = new(),
                     },
                     ConsumerNonReceiptOfCash = new(),
@@ -575,6 +576,7 @@ public class CardDisputeSubmitUserSubmissionParamsTest : TestBase
                     },
                     DeliveredToWrongLocation = new("x"),
                     MerchantCancellation = new("2019-12-27"),
+                    NeverDelivered = new(),
                     NoCancellation = new(),
                 },
                 ConsumerNonReceiptOfCash = new(),
@@ -1006,6 +1008,7 @@ public class CardDisputeSubmitUserSubmissionParamsTest : TestBase
                         },
                         DeliveredToWrongLocation = new("x"),
                         MerchantCancellation = new("2019-12-27"),
+                        NeverDelivered = new(),
                         NoCancellation = new(),
                     },
                     ConsumerNonReceiptOfCash = new(),
@@ -1476,6 +1479,7 @@ public class CardDisputeSubmitUserSubmissionParamsVisaTest : TestBase
                     },
                     DeliveredToWrongLocation = new("x"),
                     MerchantCancellation = new("2019-12-27"),
+                    NeverDelivered = new(),
                     NoCancellation = new(),
                 },
                 ConsumerNonReceiptOfCash = new(),
@@ -1810,6 +1814,7 @@ public class CardDisputeSubmitUserSubmissionParamsVisaTest : TestBase
                 },
                 DeliveredToWrongLocation = new("x"),
                 MerchantCancellation = new("2019-12-27"),
+                NeverDelivered = new(),
                 NoCancellation = new(),
             },
             ConsumerNonReceiptOfCash = new(),
@@ -2156,6 +2161,7 @@ public class CardDisputeSubmitUserSubmissionParamsVisaTest : TestBase
                     },
                     DeliveredToWrongLocation = new("x"),
                     MerchantCancellation = new("2019-12-27"),
+                    NeverDelivered = new(),
                     NoCancellation = new(),
                 },
                 ConsumerNonReceiptOfCash = new(),
@@ -2506,6 +2512,7 @@ public class CardDisputeSubmitUserSubmissionParamsVisaTest : TestBase
                     },
                     DeliveredToWrongLocation = new("x"),
                     MerchantCancellation = new("2019-12-27"),
+                    NeverDelivered = new(),
                     NoCancellation = new(),
                 },
                 ConsumerNonReceiptOfCash = new(),
@@ -2847,6 +2854,7 @@ public class CardDisputeSubmitUserSubmissionParamsVisaTest : TestBase
                 },
                 DeliveredToWrongLocation = new("x"),
                 MerchantCancellation = new("2019-12-27"),
+                NeverDelivered = new(),
                 NoCancellation = new(),
             },
             ConsumerNonReceiptOfCash = new(),
@@ -3196,6 +3204,7 @@ public class CardDisputeSubmitUserSubmissionParamsVisaTest : TestBase
                     },
                     DeliveredToWrongLocation = new("x"),
                     MerchantCancellation = new("2019-12-27"),
+                    NeverDelivered = new(),
                     NoCancellation = new(),
                 },
                 ConsumerNonReceiptOfCash = new(),
@@ -3604,6 +3613,7 @@ public class CardDisputeSubmitUserSubmissionParamsVisaTest : TestBase
                     },
                     DeliveredToWrongLocation = new("x"),
                     MerchantCancellation = new("2019-12-27"),
+                    NeverDelivered = new(),
                     NoCancellation = new(),
                 },
                 ConsumerNonReceiptOfCash = new(),
@@ -4005,6 +4015,7 @@ public class ChargebackTest : TestBase
                 },
                 DeliveredToWrongLocation = new("x"),
                 MerchantCancellation = new("2019-12-27"),
+                NeverDelivered = new(),
                 NoCancellation = new(),
             },
             ConsumerNonReceiptOfCash = new(),
@@ -4330,6 +4341,7 @@ public class ChargebackTest : TestBase
             },
             DeliveredToWrongLocation = new("x"),
             MerchantCancellation = new("2019-12-27"),
+            NeverDelivered = new(),
             NoCancellation = new(),
         };
         ChargebackConsumerNonReceiptOfCash expectedConsumerNonReceiptOfCash = new();
@@ -4695,6 +4707,7 @@ public class ChargebackTest : TestBase
                 },
                 DeliveredToWrongLocation = new("x"),
                 MerchantCancellation = new("2019-12-27"),
+                NeverDelivered = new(),
                 NoCancellation = new(),
             },
             ConsumerNonReceiptOfCash = new(),
@@ -5028,6 +5041,7 @@ public class ChargebackTest : TestBase
                 },
                 DeliveredToWrongLocation = new("x"),
                 MerchantCancellation = new("2019-12-27"),
+                NeverDelivered = new(),
                 NoCancellation = new(),
             },
             ConsumerNonReceiptOfCash = new(),
@@ -5360,6 +5374,7 @@ public class ChargebackTest : TestBase
             },
             DeliveredToWrongLocation = new("x"),
             MerchantCancellation = new("2019-12-27"),
+            NeverDelivered = new(),
             NoCancellation = new(),
         };
         ChargebackConsumerNonReceiptOfCash expectedConsumerNonReceiptOfCash = new();
@@ -5734,6 +5749,7 @@ public class ChargebackTest : TestBase
                 },
                 DeliveredToWrongLocation = new("x"),
                 MerchantCancellation = new("2019-12-27"),
+                NeverDelivered = new(),
                 NoCancellation = new(),
             },
             ConsumerNonReceiptOfCash = new(),
@@ -6219,6 +6235,7 @@ public class ChargebackTest : TestBase
                 },
                 DeliveredToWrongLocation = new("x"),
                 MerchantCancellation = new("2019-12-27"),
+                NeverDelivered = new(),
                 NoCancellation = new(),
             },
             ConsumerNonReceiptOfCash = new(),
@@ -12590,6 +12607,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             },
             DeliveredToWrongLocation = new("x"),
             MerchantCancellation = new("2019-12-27"),
+            NeverDelivered = new(),
             NoCancellation = new(),
         };
 
@@ -12624,6 +12642,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             new("x");
         ChargebackConsumerMerchandiseNotReceivedMerchantCancellation expectedMerchantCancellation =
             new("2019-12-27");
+        ChargebackConsumerMerchandiseNotReceivedNeverDelivered expectedNeverDelivered = new();
         ChargebackConsumerMerchandiseNotReceivedNoCancellation expectedNoCancellation = new();
 
         Assert.Equal(expectedCancellationOutcome, model.CancellationOutcome);
@@ -12638,6 +12657,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
         Assert.Equal(expectedDelayed, model.Delayed);
         Assert.Equal(expectedDeliveredToWrongLocation, model.DeliveredToWrongLocation);
         Assert.Equal(expectedMerchantCancellation, model.MerchantCancellation);
+        Assert.Equal(expectedNeverDelivered, model.NeverDelivered);
         Assert.Equal(expectedNoCancellation, model.NoCancellation);
     }
 
@@ -12673,6 +12693,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             },
             DeliveredToWrongLocation = new("x"),
             MerchantCancellation = new("2019-12-27"),
+            NeverDelivered = new(),
             NoCancellation = new(),
         };
 
@@ -12717,6 +12738,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             },
             DeliveredToWrongLocation = new("x"),
             MerchantCancellation = new("2019-12-27"),
+            NeverDelivered = new(),
             NoCancellation = new(),
         };
 
@@ -12758,6 +12780,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             new("x");
         ChargebackConsumerMerchandiseNotReceivedMerchantCancellation expectedMerchantCancellation =
             new("2019-12-27");
+        ChargebackConsumerMerchandiseNotReceivedNeverDelivered expectedNeverDelivered = new();
         ChargebackConsumerMerchandiseNotReceivedNoCancellation expectedNoCancellation = new();
 
         Assert.Equal(expectedCancellationOutcome, deserialized.CancellationOutcome);
@@ -12772,6 +12795,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
         Assert.Equal(expectedDelayed, deserialized.Delayed);
         Assert.Equal(expectedDeliveredToWrongLocation, deserialized.DeliveredToWrongLocation);
         Assert.Equal(expectedMerchantCancellation, deserialized.MerchantCancellation);
+        Assert.Equal(expectedNeverDelivered, deserialized.NeverDelivered);
         Assert.Equal(expectedNoCancellation, deserialized.NoCancellation);
     }
 
@@ -12807,6 +12831,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             },
             DeliveredToWrongLocation = new("x"),
             MerchantCancellation = new("2019-12-27"),
+            NeverDelivered = new(),
             NoCancellation = new(),
         };
 
@@ -12837,6 +12862,8 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
         Assert.False(model.RawData.ContainsKey("delivered_to_wrong_location"));
         Assert.Null(model.MerchantCancellation);
         Assert.False(model.RawData.ContainsKey("merchant_cancellation"));
+        Assert.Null(model.NeverDelivered);
+        Assert.False(model.RawData.ContainsKey("never_delivered"));
         Assert.Null(model.NoCancellation);
         Assert.False(model.RawData.ContainsKey("no_cancellation"));
     }
@@ -12876,6 +12903,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             Delayed = null,
             DeliveredToWrongLocation = null,
             MerchantCancellation = null,
+            NeverDelivered = null,
             NoCancellation = null,
         };
 
@@ -12889,6 +12917,8 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
         Assert.False(model.RawData.ContainsKey("delivered_to_wrong_location"));
         Assert.Null(model.MerchantCancellation);
         Assert.False(model.RawData.ContainsKey("merchant_cancellation"));
+        Assert.Null(model.NeverDelivered);
+        Assert.False(model.RawData.ContainsKey("never_delivered"));
         Assert.Null(model.NoCancellation);
         Assert.False(model.RawData.ContainsKey("no_cancellation"));
     }
@@ -12911,6 +12941,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             Delayed = null,
             DeliveredToWrongLocation = null,
             MerchantCancellation = null,
+            NeverDelivered = null,
             NoCancellation = null,
         };
 
@@ -12949,6 +12980,7 @@ public class ChargebackConsumerMerchandiseNotReceivedTest : TestBase
             },
             DeliveredToWrongLocation = new("x"),
             MerchantCancellation = new("2019-12-27"),
+            NeverDelivered = new(),
             NoCancellation = new(),
         };
 
@@ -13029,6 +13061,7 @@ public class ChargebackConsumerMerchandiseNotReceivedDeliveryIssueTest : TestBas
     [Theory]
     [InlineData(ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.Delayed)]
     [InlineData(ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.DeliveredToWrongLocation)]
+    [InlineData(ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.NeverDelivered)]
     public void Validation_Works(ChargebackConsumerMerchandiseNotReceivedDeliveryIssue rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -13050,6 +13083,7 @@ public class ChargebackConsumerMerchandiseNotReceivedDeliveryIssueTest : TestBas
     [Theory]
     [InlineData(ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.Delayed)]
     [InlineData(ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.DeliveredToWrongLocation)]
+    [InlineData(ChargebackConsumerMerchandiseNotReceivedDeliveryIssue.NeverDelivered)]
     public void SerializationRoundtrip_Works(
         ChargebackConsumerMerchandiseNotReceivedDeliveryIssue rawValue
     )
@@ -13943,6 +13977,62 @@ public class ChargebackConsumerMerchandiseNotReceivedMerchantCancellationTest : 
         };
 
         ChargebackConsumerMerchandiseNotReceivedMerchantCancellation copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class ChargebackConsumerMerchandiseNotReceivedNeverDeliveredTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new ChargebackConsumerMerchandiseNotReceivedNeverDelivered { };
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new ChargebackConsumerMerchandiseNotReceivedNeverDelivered { };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<ChargebackConsumerMerchandiseNotReceivedNeverDelivered>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new ChargebackConsumerMerchandiseNotReceivedNeverDelivered { };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<ChargebackConsumerMerchandiseNotReceivedNeverDelivered>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new ChargebackConsumerMerchandiseNotReceivedNeverDelivered { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new ChargebackConsumerMerchandiseNotReceivedNeverDelivered { };
+
+        ChargebackConsumerMerchandiseNotReceivedNeverDelivered copied = new(model);
 
         Assert.Equal(model, copied);
     }

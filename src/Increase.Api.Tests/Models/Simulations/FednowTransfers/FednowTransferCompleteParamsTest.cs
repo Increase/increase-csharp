@@ -161,6 +161,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(RejectReasonCode.InvalidCreditorAddress)]
     [InlineData(RejectReasonCode.InvalidDebtorAddress)]
     [InlineData(RejectReasonCode.Timeout)]
+    [InlineData(RejectReasonCode.InstructedAgentSignedOff)]
     [InlineData(RejectReasonCode.ProcessingError)]
     [InlineData(RejectReasonCode.Other)]
     public void Validation_Works(RejectReasonCode rawValue)
@@ -196,6 +197,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(RejectReasonCode.InvalidCreditorAddress)]
     [InlineData(RejectReasonCode.InvalidDebtorAddress)]
     [InlineData(RejectReasonCode.Timeout)]
+    [InlineData(RejectReasonCode.InstructedAgentSignedOff)]
     [InlineData(RejectReasonCode.ProcessingError)]
     [InlineData(RejectReasonCode.Other)]
     public void SerializationRoundtrip_Works(RejectReasonCode rawValue)

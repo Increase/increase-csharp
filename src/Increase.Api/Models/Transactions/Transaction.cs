@@ -942,6 +942,53 @@ public sealed record class Source : JsonModel
     }
 
     /// <summary>
+    /// A Loan Draw Account Settlement object. This field will be present in the JSON
+    /// response if and only if `category` is equal to `loan_draw`. A Loan Draw Account
+    /// Settlement is created when a Loan Draw deposits funds into an Account.
+    /// </summary>
+    public IReadOnlyDictionary<string, JsonElement>? LoanDraw
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, JsonElement>>(
+                "loan_draw"
+            );
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, JsonElement>?>(
+                "loan_draw",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// A Loan Payment Account Settlement object. This field will be present in the
+    /// JSON response if and only if `category` is equal to `loan_payment`. A Loan
+    /// Payment Account Settlement is created when a Loan Payment moves funds out
+    /// of an Account.
+    /// </summary>
+    public IReadOnlyDictionary<string, JsonElement>? LoanPayment
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, JsonElement>>(
+                "loan_payment"
+            );
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, JsonElement>?>(
+                "loan_payment",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// A Loan Purchase Offer Purchase object. This field will be present in the JSON
     /// response if and only if `category` is equal to `loan_purchase`. A Loan Purchase
     /// Offer Purchase is created when a Loan Purchase Offer is purchased. Increase
@@ -1126,6 +1173,8 @@ public sealed record class Source : JsonModel
         this.InterestPayment?.Validate();
         this.InternalSource?.Validate();
         this.LoanDistribution?.Validate();
+        _ = this.LoanDraw;
+        _ = this.LoanPayment;
         this.LoanPurchase?.Validate();
         this.Other?.Validate();
         this.RealTimePaymentsTransferAcknowledgement?.Validate();
@@ -1409,6 +1458,16 @@ public enum SourceCategory
     LoanDistribution,
 
     /// <summary>
+    /// Loan Draw Account Settlement: details will be under the `loan_draw` object.
+    /// </summary>
+    LoanDraw,
+
+    /// <summary>
+    /// Loan Payment Account Settlement: details will be under the `loan_payment` object.
+    /// </summary>
+    LoanPayment,
+
+    /// <summary>
     /// The Transaction was made for an undocumented or deprecated reason.
     /// </summary>
     Other,
@@ -1477,6 +1536,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
             "sepa_instant_transfer_acceptance" => SourceCategory.SepaInstantTransferAcceptance,
             "loan_purchase" => SourceCategory.LoanPurchase,
             "loan_distribution" => SourceCategory.LoanDistribution,
+            "loan_draw" => SourceCategory.LoanDraw,
+            "loan_payment" => SourceCategory.LoanPayment,
             "other" => SourceCategory.Other,
             _ => (SourceCategory)(-1),
         };
@@ -1545,6 +1606,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
                 SourceCategory.SepaInstantTransferAcceptance => "sepa_instant_transfer_acceptance",
                 SourceCategory.LoanPurchase => "loan_purchase",
                 SourceCategory.LoanDistribution => "loan_distribution",
+                SourceCategory.LoanDraw => "loan_draw",
+                SourceCategory.LoanPayment => "loan_payment",
                 SourceCategory.Other => "other",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))

@@ -25,8 +25,8 @@ public class AccountStatementTest : TestBase
                 PastDueBalance = 0,
             },
             StartingBalance = 0,
-            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            StatementPeriodStart = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
+            StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
             Type = AccountStatements::Type.AccountStatement,
         };
 
@@ -42,8 +42,8 @@ public class AccountStatementTest : TestBase
             PastDueBalance = 0,
         };
         long expectedStartingBalance = 0;
-        DateTimeOffset expectedStatementPeriodEnd = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
-        DateTimeOffset expectedStatementPeriodStart = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        DateTimeOffset expectedStatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z");
+        DateTimeOffset expectedStatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z");
         ApiEnum<string, AccountStatements::Type> expectedType =
             AccountStatements::Type.AccountStatement;
 
@@ -76,8 +76,8 @@ public class AccountStatementTest : TestBase
                 PastDueBalance = 0,
             },
             StartingBalance = 0,
-            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            StatementPeriodStart = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
+            StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
             Type = AccountStatements::Type.AccountStatement,
         };
 
@@ -107,8 +107,8 @@ public class AccountStatementTest : TestBase
                 PastDueBalance = 0,
             },
             StartingBalance = 0,
-            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            StatementPeriodStart = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
+            StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
             Type = AccountStatements::Type.AccountStatement,
         };
 
@@ -131,8 +131,8 @@ public class AccountStatementTest : TestBase
             PastDueBalance = 0,
         };
         long expectedStartingBalance = 0;
-        DateTimeOffset expectedStatementPeriodEnd = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
-        DateTimeOffset expectedStatementPeriodStart = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
+        DateTimeOffset expectedStatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z");
+        DateTimeOffset expectedStatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z");
         ApiEnum<string, AccountStatements::Type> expectedType =
             AccountStatements::Type.AccountStatement;
 
@@ -165,8 +165,8 @@ public class AccountStatementTest : TestBase
                 PastDueBalance = 0,
             },
             StartingBalance = 0,
-            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            StatementPeriodStart = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
+            StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
             Type = AccountStatements::Type.AccountStatement,
         };
 
@@ -190,8 +190,8 @@ public class AccountStatementTest : TestBase
                 PastDueBalance = 0,
             },
             StartingBalance = 0,
-            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
-            StatementPeriodStart = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
+            StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
+            StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
             Type = AccountStatements::Type.AccountStatement,
         };
 
