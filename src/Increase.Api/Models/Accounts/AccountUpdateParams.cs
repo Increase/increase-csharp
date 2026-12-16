@@ -5,7 +5,6 @@ using System.Diagnostics.CodeAnalysis;
 using System.Net.Http;
 using System.Text;
 using System.Text.Json;
-using System.Text.Json.Serialization;
 using Increase.Api.Core;
 
 namespace Increase.Api.Models.Accounts;
@@ -26,27 +25,6 @@ public record class AccountUpdateParams : ParamsBase
     }
 
     public string? AccountID { get; init; }
-
-    /// <summary>
-    /// The loan details for the account.
-    /// </summary>
-    public AccountUpdateParamsLoan? Loan
-    {
-        get
-        {
-            this._rawBodyData.Freeze();
-            return this._rawBodyData.GetNullableClass<AccountUpdateParamsLoan>("loan");
-        }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawBodyData.Set("loan", value);
-        }
-    }
 
     /// <summary>
     /// The new name of the Account.
@@ -187,74 +165,4 @@ public record class AccountUpdateParams : ParamsBase
     {
         return 0;
     }
-}
-
-/// <summary>
-/// The loan details for the account.
-/// </summary>
-[JsonConverter(typeof(JsonModelConverter<AccountUpdateParamsLoan, AccountUpdateParamsLoanFromRaw>))]
-public sealed record class AccountUpdateParamsLoan : JsonModel
-{
-    /// <summary>
-    /// The maximum amount of money that can be drawn from the Account.
-    /// </summary>
-    public required long CreditLimit
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<long>("credit_limit");
-        }
-        init { this._rawData.Set("credit_limit", value); }
-    }
-
-    /// <inheritdoc/>
-    public override void Validate()
-    {
-        _ = this.CreditLimit;
-    }
-
-    public AccountUpdateParamsLoan() { }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    public AccountUpdateParamsLoan(AccountUpdateParamsLoan accountUpdateParamsLoan)
-        : base(accountUpdateParamsLoan) { }
-#pragma warning restore CS8618
-
-    public AccountUpdateParamsLoan(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    AccountUpdateParamsLoan(FrozenDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-#pragma warning restore CS8618
-
-    /// <inheritdoc cref="AccountUpdateParamsLoanFromRaw.FromRawUnchecked"/>
-    public static AccountUpdateParamsLoan FromRawUnchecked(
-        IReadOnlyDictionary<string, JsonElement> rawData
-    )
-    {
-        return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-
-    [SetsRequiredMembers]
-    public AccountUpdateParamsLoan(long creditLimit)
-        : this()
-    {
-        this.CreditLimit = creditLimit;
-    }
-}
-
-class AccountUpdateParamsLoanFromRaw : IFromRawJson<AccountUpdateParamsLoan>
-{
-    /// <inheritdoc/>
-    public AccountUpdateParamsLoan FromRawUnchecked(
-        IReadOnlyDictionary<string, JsonElement> rawData
-    ) => AccountUpdateParamsLoan.FromRawUnchecked(rawData);
 }
