@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.85.0](https://github.com/Increase/increase-csharp/compare/v0.84.0...v0.85.0) (2026-12-16)
+
+
+### Features
+
+* **api:** api update ([#393](https://github.com/Increase/increase-csharp/issues/393)) ([b724827](https://github.com/Increase/increase-csharp/commit/b724827fe07da950c3383678ec2942481127fcb5))
+
 ## [0.84.0](https://github.com/Increase/increase-csharp/compare/v0.83.0...v0.84.0) (2026-12-15)
 
 
