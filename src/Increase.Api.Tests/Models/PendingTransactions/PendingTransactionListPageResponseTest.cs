@@ -106,6 +106,10 @@ public class PendingTransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            PendingTransactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -337,6 +341,10 @@ public class PendingTransactionListPageResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        PendingTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -576,6 +584,10 @@ public class PendingTransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            PendingTransactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -823,6 +835,10 @@ public class PendingTransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            PendingTransactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -1062,6 +1078,10 @@ public class PendingTransactionListPageResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        PendingTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1301,6 +1321,10 @@ public class PendingTransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            PendingTransactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -1541,6 +1565,10 @@ public class PendingTransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            PendingTransactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =

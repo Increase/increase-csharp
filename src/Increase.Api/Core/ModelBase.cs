@@ -62,6 +62,7 @@ using RealTimeDecisions = Increase.Api.Models.RealTimeDecisions;
 using RealTimePaymentsRequestsForPayment = Increase.Api.Models.RealTimePaymentsRequestsForPayment;
 using RealTimePaymentsTransfers = Increase.Api.Models.RealTimePaymentsTransfers;
 using RoutingNumbers = Increase.Api.Models.RoutingNumbers;
+using SecurityAuditLogs = Increase.Api.Models.SecurityAuditLogs;
 using SimulationsCardTokens = Increase.Api.Models.Simulations.CardTokens;
 using SimulationsCardValidations = Increase.Api.Models.Simulations.CardValidations;
 using SimulationsCheckDeposits = Increase.Api.Models.Simulations.CheckDeposits;
@@ -100,12 +101,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Bank>(),
             new ApiEnumConverter<string, Currency>(),
             new ApiEnumConverter<string, AccountFunding>(),
-            new ApiEnumConverter<string, AccountLoanStatementPaymentType>(),
             new ApiEnumConverter<string, AccountStatus>(),
             new ApiEnumConverter<string, Type>(),
             new ApiEnumConverter<string, BalanceLookupType>(),
             new ApiEnumConverter<string, Funding>(),
-            new ApiEnumConverter<string, StatementPaymentType>(),
             new ApiEnumConverter<string, In>(),
             new ApiEnumConverter<string, AccountNumbers::AccountNumberInboundAchDebits>(),
             new ApiEnumConverter<string, AccountNumbers::AccountNumberStatus>(),
@@ -180,6 +179,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardPayments::MerchantNinetyPercentEligibility>(),
             new ApiEnumConverter<string, CardPayments::NetworkDetailsCategory>(),
             new ApiEnumConverter<string, CardPayments::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, CardPayments::NonFuelProductCode>(),
             new ApiEnumConverter<string, CardPayments::PointOfServiceEntryMode>(),
             new ApiEnumConverter<string, CardPayments::StandInProcessingReason>(),
             new ApiEnumConverter<string, CardPayments::TerminalEntryCapability>(),
@@ -197,6 +197,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 CardPayments::CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator
+            >(),
+            new ApiEnumConverter<
+                string,
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -231,6 +235,10 @@ public abstract record class ModelBase
             >(),
             new ApiEnumConverter<
                 string,
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode
+            >(),
+            new ApiEnumConverter<
+                string,
                 CardPayments::CardDeclineNetworkDetailsVisaPointOfServiceEntryMode
             >(),
             new ApiEnumConverter<
@@ -261,6 +269,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 CardPayments::CardFinancialNetworkDetailsVisaElectronicCommerceIndicator
+            >(),
+            new ApiEnumConverter<
+                string,
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -313,7 +325,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardPayments::NoShowIndicator>(),
             new ApiEnumConverter<string, CardPayments::PurchaseDetailsFleetFuelType>(),
             new ApiEnumConverter<string, CardPayments::PurchaseDetailsFleetFuelUnitOfMeasure>(),
-            new ApiEnumConverter<string, CardPayments::NonFuelProductCode>(),
+            new ApiEnumConverter<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode>(),
             new ApiEnumConverter<string, CardPayments::PurchaseDetailsFleetPurchaseType>(),
             new ApiEnumConverter<string, CardPayments::PurchaseDetailsFleetServiceType>(),
             new ApiEnumConverter<string, CardPayments::LodgingExtraCharges>(),
@@ -411,6 +423,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 CardPayments::CardValidationNetworkDetailsVisaElectronicCommerceIndicator
+            >(),
+            new ApiEnumConverter<
+                string,
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -1005,6 +1021,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Transactions::Direction>(),
             new ApiEnumConverter<string, Transactions::NetworkDetailsCategory>(),
             new ApiEnumConverter<string, Transactions::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, Transactions::NonFuelProductCode>(),
             new ApiEnumConverter<string, Transactions::PointOfServiceEntryMode>(),
             new ApiEnumConverter<string, Transactions::StandInProcessingReason>(),
             new ApiEnumConverter<string, Transactions::TerminalEntryCapability>(),
@@ -1022,7 +1039,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Transactions::NoShowIndicator>(),
             new ApiEnumConverter<string, Transactions::FuelType>(),
             new ApiEnumConverter<string, Transactions::FuelUnitOfMeasure>(),
-            new ApiEnumConverter<string, Transactions::NonFuelProductCode>(),
+            new ApiEnumConverter<string, Transactions::PurchaseDetailsFleetNonFuelProductCode>(),
             new ApiEnumConverter<string, Transactions::PurchaseType>(),
             new ApiEnumConverter<string, Transactions::ServiceType>(),
             new ApiEnumConverter<string, Transactions::LodgingExtraCharges>(),
@@ -1145,6 +1162,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, PendingTransactions::MerchantNinetyPercentEligibility>(),
             new ApiEnumConverter<string, PendingTransactions::NetworkDetailsCategory>(),
             new ApiEnumConverter<string, PendingTransactions::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, PendingTransactions::NonFuelProductCode>(),
             new ApiEnumConverter<string, PendingTransactions::PointOfServiceEntryMode>(),
             new ApiEnumConverter<string, PendingTransactions::StandInProcessingReason>(),
             new ApiEnumConverter<string, PendingTransactions::TerminalEntryCapability>(),
@@ -1182,6 +1200,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, DeclinedTransactions::Direction>(),
             new ApiEnumConverter<string, DeclinedTransactions::NetworkDetailsCategory>(),
             new ApiEnumConverter<string, DeclinedTransactions::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, DeclinedTransactions::NonFuelProductCode>(),
             new ApiEnumConverter<string, DeclinedTransactions::PointOfServiceEntryMode>(),
             new ApiEnumConverter<string, DeclinedTransactions::StandInProcessingReason>(),
             new ApiEnumConverter<string, DeclinedTransactions::TerminalEntryCapability>(),
@@ -1569,6 +1588,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, RealTimeDecisions::MerchantNinetyPercentEligibility>(),
             new ApiEnumConverter<string, RealTimeDecisions::NetworkDetailsCategory>(),
             new ApiEnumConverter<string, RealTimeDecisions::ElectronicCommerceIndicator>(),
+            new ApiEnumConverter<string, RealTimeDecisions::NonFuelProductCode>(),
             new ApiEnumConverter<string, RealTimeDecisions::PointOfServiceEntryMode>(),
             new ApiEnumConverter<string, RealTimeDecisions::StandInProcessingReason>(),
             new ApiEnumConverter<string, RealTimeDecisions::TerminalEntryCapability>(),
@@ -1588,6 +1608,10 @@ public abstract record class ModelBase
             new ApiEnumConverter<
                 string,
                 RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicator
+            >(),
+            new ApiEnumConverter<
+                string,
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
             >(),
             new ApiEnumConverter<
                 string,
@@ -1641,6 +1665,9 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, RealTimeDecisions::Reason>(),
             new ApiEnumConverter<string, RealTimeDecisions::CardBalanceInquiryDecision>(),
             new ApiEnumConverter<string, RealTimeDecisions::DigitalWalletAuthenticationResult>(),
+            new ApiEnumConverter<string, SecurityAuditLogs::Category>(),
+            new ApiEnumConverter<string, SecurityAuditLogs::ActorCategory>(),
+            new ApiEnumConverter<string, SecurityAuditLogs::Type>(),
             new ApiEnumConverter<
                 string,
                 IntrafiAccountEnrollments::IntrafiAccountEnrollmentStatus

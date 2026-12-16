@@ -18,12 +18,6 @@ public class AccountStatementTest : TestBase
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             EndingBalance = 100,
             FileID = "file_makxrc67oh9l6sg7w9yc",
-            Loan = new()
-            {
-                DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                DueBalance = 0,
-                PastDueBalance = 0,
-            },
             StartingBalance = 0,
             StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
             StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -35,12 +29,6 @@ public class AccountStatementTest : TestBase
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
         long expectedEndingBalance = 100;
         string expectedFileID = "file_makxrc67oh9l6sg7w9yc";
-        AccountStatements::Loan expectedLoan = new()
-        {
-            DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            DueBalance = 0,
-            PastDueBalance = 0,
-        };
         long expectedStartingBalance = 0;
         DateTimeOffset expectedStatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z");
         DateTimeOffset expectedStatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z");
@@ -52,7 +40,6 @@ public class AccountStatementTest : TestBase
         Assert.Equal(expectedCreatedAt, model.CreatedAt);
         Assert.Equal(expectedEndingBalance, model.EndingBalance);
         Assert.Equal(expectedFileID, model.FileID);
-        Assert.Equal(expectedLoan, model.Loan);
         Assert.Equal(expectedStartingBalance, model.StartingBalance);
         Assert.Equal(expectedStatementPeriodEnd, model.StatementPeriodEnd);
         Assert.Equal(expectedStatementPeriodStart, model.StatementPeriodStart);
@@ -69,12 +56,6 @@ public class AccountStatementTest : TestBase
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             EndingBalance = 100,
             FileID = "file_makxrc67oh9l6sg7w9yc",
-            Loan = new()
-            {
-                DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                DueBalance = 0,
-                PastDueBalance = 0,
-            },
             StartingBalance = 0,
             StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
             StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -100,12 +81,6 @@ public class AccountStatementTest : TestBase
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             EndingBalance = 100,
             FileID = "file_makxrc67oh9l6sg7w9yc",
-            Loan = new()
-            {
-                DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                DueBalance = 0,
-                PastDueBalance = 0,
-            },
             StartingBalance = 0,
             StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
             StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -124,12 +99,6 @@ public class AccountStatementTest : TestBase
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z");
         long expectedEndingBalance = 100;
         string expectedFileID = "file_makxrc67oh9l6sg7w9yc";
-        AccountStatements::Loan expectedLoan = new()
-        {
-            DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            DueBalance = 0,
-            PastDueBalance = 0,
-        };
         long expectedStartingBalance = 0;
         DateTimeOffset expectedStatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z");
         DateTimeOffset expectedStatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z");
@@ -141,7 +110,6 @@ public class AccountStatementTest : TestBase
         Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
         Assert.Equal(expectedEndingBalance, deserialized.EndingBalance);
         Assert.Equal(expectedFileID, deserialized.FileID);
-        Assert.Equal(expectedLoan, deserialized.Loan);
         Assert.Equal(expectedStartingBalance, deserialized.StartingBalance);
         Assert.Equal(expectedStatementPeriodEnd, deserialized.StatementPeriodEnd);
         Assert.Equal(expectedStatementPeriodStart, deserialized.StatementPeriodStart);
@@ -158,12 +126,6 @@ public class AccountStatementTest : TestBase
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             EndingBalance = 100,
             FileID = "file_makxrc67oh9l6sg7w9yc",
-            Loan = new()
-            {
-                DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                DueBalance = 0,
-                PastDueBalance = 0,
-            },
             StartingBalance = 0,
             StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
             StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -183,12 +145,6 @@ public class AccountStatementTest : TestBase
             CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
             EndingBalance = 100,
             FileID = "file_makxrc67oh9l6sg7w9yc",
-            Loan = new()
-            {
-                DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                DueBalance = 0,
-                PastDueBalance = 0,
-            },
             StartingBalance = 0,
             StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
             StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -196,101 +152,6 @@ public class AccountStatementTest : TestBase
         };
 
         AccountStatements::AccountStatement copied = new(model);
-
-        Assert.Equal(model, copied);
-    }
-}
-
-public class LoanTest : TestBase
-{
-    [Fact]
-    public void FieldRoundtrip_Works()
-    {
-        var model = new AccountStatements::Loan
-        {
-            DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            DueBalance = 0,
-            PastDueBalance = 0,
-        };
-
-        DateTimeOffset expectedDueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        long expectedDueBalance = 0;
-        long expectedPastDueBalance = 0;
-
-        Assert.Equal(expectedDueAt, model.DueAt);
-        Assert.Equal(expectedDueBalance, model.DueBalance);
-        Assert.Equal(expectedPastDueBalance, model.PastDueBalance);
-    }
-
-    [Fact]
-    public void SerializationRoundtrip_Works()
-    {
-        var model = new AccountStatements::Loan
-        {
-            DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            DueBalance = 0,
-            PastDueBalance = 0,
-        };
-
-        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<AccountStatements::Loan>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(model, deserialized);
-    }
-
-    [Fact]
-    public void FieldRoundtripThroughSerialization_Works()
-    {
-        var model = new AccountStatements::Loan
-        {
-            DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            DueBalance = 0,
-            PastDueBalance = 0,
-        };
-
-        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<AccountStatements::Loan>(
-            element,
-            ModelBase.SerializerOptions
-        );
-        Assert.NotNull(deserialized);
-
-        DateTimeOffset expectedDueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        long expectedDueBalance = 0;
-        long expectedPastDueBalance = 0;
-
-        Assert.Equal(expectedDueAt, deserialized.DueAt);
-        Assert.Equal(expectedDueBalance, deserialized.DueBalance);
-        Assert.Equal(expectedPastDueBalance, deserialized.PastDueBalance);
-    }
-
-    [Fact]
-    public void Validation_Works()
-    {
-        var model = new AccountStatements::Loan
-        {
-            DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            DueBalance = 0,
-            PastDueBalance = 0,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void CopyConstructor_Works()
-    {
-        var model = new AccountStatements::Loan
-        {
-            DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            DueBalance = 0,
-            PastDueBalance = 0,
-        };
-
-        AccountStatements::Loan copied = new(model);
 
         Assert.Equal(model, copied);
     }
