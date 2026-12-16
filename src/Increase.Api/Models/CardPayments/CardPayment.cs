@@ -4926,6 +4926,21 @@ public sealed record class Visa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required Fleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<Fleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -4980,6 +4995,7 @@ public sealed record class Visa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -5138,6 +5154,82 @@ sealed class ElectronicCommerceIndicatorConverter : JsonConverter<ElectronicComm
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<Fleet, FleetFromRaw>))]
+public sealed record class Fleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public Fleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Fleet(Fleet fleet)
+        : base(fleet) { }
+#pragma warning restore CS8618
+
+    public Fleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Fleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="FleetFromRaw.FromRawUnchecked"/>
+    public static Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class FleetFromRaw : IFromRawJson<Fleet>
+{
+    /// <inheritdoc/>
+    public Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Fleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -8871,6 +8963,23 @@ public sealed record class CardBalanceInquiryNetworkDetailsVisa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required CardBalanceInquiryNetworkDetailsVisaFleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardBalanceInquiryNetworkDetailsVisaFleet>(
+                "fleet"
+            );
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -8934,6 +9043,7 @@ public sealed record class CardBalanceInquiryNetworkDetailsVisa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -9110,6 +9220,95 @@ sealed class CardBalanceInquiryNetworkDetailsVisaElectronicCommerceIndicatorConv
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardBalanceInquiryNetworkDetailsVisaFleet,
+        CardBalanceInquiryNetworkDetailsVisaFleetFromRaw
+    >)
+)]
+public sealed record class CardBalanceInquiryNetworkDetailsVisaFleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public CardBalanceInquiryNetworkDetailsVisaFleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardBalanceInquiryNetworkDetailsVisaFleet(
+        CardBalanceInquiryNetworkDetailsVisaFleet cardBalanceInquiryNetworkDetailsVisaFleet
+    )
+        : base(cardBalanceInquiryNetworkDetailsVisaFleet) { }
+#pragma warning restore CS8618
+
+    public CardBalanceInquiryNetworkDetailsVisaFleet(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardBalanceInquiryNetworkDetailsVisaFleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardBalanceInquiryNetworkDetailsVisaFleetFromRaw.FromRawUnchecked"/>
+    public static CardBalanceInquiryNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardBalanceInquiryNetworkDetailsVisaFleetFromRaw
+    : IFromRawJson<CardBalanceInquiryNetworkDetailsVisaFleet>
+{
+    /// <inheritdoc/>
+    public CardBalanceInquiryNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardBalanceInquiryNetworkDetailsVisaFleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -12775,6 +12974,21 @@ public sealed record class CardDeclineNetworkDetailsVisa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required CardDeclineNetworkDetailsVisaFleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardDeclineNetworkDetailsVisaFleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -12838,6 +13052,7 @@ public sealed record class CardDeclineNetworkDetailsVisa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -13010,6 +13225,92 @@ sealed class CardDeclineNetworkDetailsVisaElectronicCommerceIndicatorConverter
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardDeclineNetworkDetailsVisaFleet,
+        CardDeclineNetworkDetailsVisaFleetFromRaw
+    >)
+)]
+public sealed record class CardDeclineNetworkDetailsVisaFleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public CardDeclineNetworkDetailsVisaFleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardDeclineNetworkDetailsVisaFleet(
+        CardDeclineNetworkDetailsVisaFleet cardDeclineNetworkDetailsVisaFleet
+    )
+        : base(cardDeclineNetworkDetailsVisaFleet) { }
+#pragma warning restore CS8618
+
+    public CardDeclineNetworkDetailsVisaFleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardDeclineNetworkDetailsVisaFleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardDeclineNetworkDetailsVisaFleetFromRaw.FromRawUnchecked"/>
+    public static CardDeclineNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardDeclineNetworkDetailsVisaFleetFromRaw : IFromRawJson<CardDeclineNetworkDetailsVisaFleet>
+{
+    /// <inheritdoc/>
+    public CardDeclineNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardDeclineNetworkDetailsVisaFleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -16997,6 +17298,21 @@ public sealed record class CardFinancialNetworkDetailsVisa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required CardFinancialNetworkDetailsVisaFleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardFinancialNetworkDetailsVisaFleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -17060,6 +17376,7 @@ public sealed record class CardFinancialNetworkDetailsVisa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -17232,6 +17549,93 @@ sealed class CardFinancialNetworkDetailsVisaElectronicCommerceIndicatorConverter
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardFinancialNetworkDetailsVisaFleet,
+        CardFinancialNetworkDetailsVisaFleetFromRaw
+    >)
+)]
+public sealed record class CardFinancialNetworkDetailsVisaFleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public CardFinancialNetworkDetailsVisaFleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardFinancialNetworkDetailsVisaFleet(
+        CardFinancialNetworkDetailsVisaFleet cardFinancialNetworkDetailsVisaFleet
+    )
+        : base(cardFinancialNetworkDetailsVisaFleet) { }
+#pragma warning restore CS8618
+
+    public CardFinancialNetworkDetailsVisaFleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardFinancialNetworkDetailsVisaFleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardFinancialNetworkDetailsVisaFleetFromRaw.FromRawUnchecked"/>
+    public static CardFinancialNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardFinancialNetworkDetailsVisaFleetFromRaw
+    : IFromRawJson<CardFinancialNetworkDetailsVisaFleet>
+{
+    /// <inheritdoc/>
+    public CardFinancialNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardFinancialNetworkDetailsVisaFleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -19077,6 +19481,21 @@ public sealed record class CardFuelConfirmation : JsonModel
     }
 
     /// <summary>
+    /// Fields specific to the `network`.
+    /// </summary>
+    public required CardFuelConfirmationNetworkDetails NetworkDetails
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<CardFuelConfirmationNetworkDetails>(
+                "network_details"
+            );
+        }
+        init { this._rawData.Set("network_details", value); }
+    }
+
+    /// <summary>
     /// Network-specific identifiers for a specific request or transaction.
     /// </summary>
     public required CardFuelConfirmationNetworkIdentifiers NetworkIdentifiers
@@ -19160,6 +19579,7 @@ public sealed record class CardFuelConfirmation : JsonModel
         _ = this.CardAuthorizationID;
         this.Currency.Validate();
         this.Network.Validate();
+        this.NetworkDetails.Validate();
         this.NetworkIdentifiers.Validate();
         _ = this.PendingTransactionID;
         foreach (var item in this.SchemeFees)
@@ -19300,6 +19720,1748 @@ sealed class CardFuelConfirmationNetworkConverter : JsonConverter<CardFuelConfir
             {
                 CardFuelConfirmationNetwork.Visa => "visa",
                 CardFuelConfirmationNetwork.Pulse => "pulse",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Fields specific to the `network`.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardFuelConfirmationNetworkDetails,
+        CardFuelConfirmationNetworkDetailsFromRaw
+    >)
+)]
+public sealed record class CardFuelConfirmationNetworkDetails : JsonModel
+{
+    /// <summary>
+    /// The payment network used to process this card fuel confirmation.
+    /// </summary>
+    public required ApiEnum<string, CardFuelConfirmationNetworkDetailsCategory> Category
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, CardFuelConfirmationNetworkDetailsCategory>
+            >("category");
+        }
+        init { this._rawData.Set("category", value); }
+    }
+
+    /// <summary>
+    /// Fields specific to the `pulse` network.
+    /// </summary>
+    public required CardFuelConfirmationNetworkDetailsPulse? Pulse
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardFuelConfirmationNetworkDetailsPulse>("pulse");
+        }
+        init { this._rawData.Set("pulse", value); }
+    }
+
+    /// <summary>
+    /// Fields specific to the `visa` network.
+    /// </summary>
+    public required CardFuelConfirmationNetworkDetailsVisa? Visa
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardFuelConfirmationNetworkDetailsVisa>("visa");
+        }
+        init { this._rawData.Set("visa", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Category.Validate();
+        this.Pulse?.Validate();
+        this.Visa?.Validate();
+    }
+
+    public CardFuelConfirmationNetworkDetails() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardFuelConfirmationNetworkDetails(
+        CardFuelConfirmationNetworkDetails cardFuelConfirmationNetworkDetails
+    )
+        : base(cardFuelConfirmationNetworkDetails) { }
+#pragma warning restore CS8618
+
+    public CardFuelConfirmationNetworkDetails(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardFuelConfirmationNetworkDetails(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardFuelConfirmationNetworkDetailsFromRaw.FromRawUnchecked"/>
+    public static CardFuelConfirmationNetworkDetails FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardFuelConfirmationNetworkDetailsFromRaw : IFromRawJson<CardFuelConfirmationNetworkDetails>
+{
+    /// <inheritdoc/>
+    public CardFuelConfirmationNetworkDetails FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardFuelConfirmationNetworkDetails.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// The payment network used to process this card fuel confirmation.
+/// </summary>
+[JsonConverter(typeof(CardFuelConfirmationNetworkDetailsCategoryConverter))]
+public enum CardFuelConfirmationNetworkDetailsCategory
+{
+    /// <summary>
+    /// Visa
+    /// </summary>
+    Visa,
+
+    /// <summary>
+    /// Pulse
+    /// </summary>
+    Pulse,
+}
+
+sealed class CardFuelConfirmationNetworkDetailsCategoryConverter
+    : JsonConverter<CardFuelConfirmationNetworkDetailsCategory>
+{
+    public override CardFuelConfirmationNetworkDetailsCategory Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "visa" => CardFuelConfirmationNetworkDetailsCategory.Visa,
+            "pulse" => CardFuelConfirmationNetworkDetailsCategory.Pulse,
+            _ => (CardFuelConfirmationNetworkDetailsCategory)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        CardFuelConfirmationNetworkDetailsCategory value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                CardFuelConfirmationNetworkDetailsCategory.Visa => "visa",
+                CardFuelConfirmationNetworkDetailsCategory.Pulse => "pulse",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Fields specific to the `pulse` network.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardFuelConfirmationNetworkDetailsPulse,
+        CardFuelConfirmationNetworkDetailsPulseFromRaw
+    >)
+)]
+public sealed record class CardFuelConfirmationNetworkDetailsPulse : JsonModel
+{
+    /// <inheritdoc/>
+    public override void Validate() { }
+
+    public CardFuelConfirmationNetworkDetailsPulse() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardFuelConfirmationNetworkDetailsPulse(
+        CardFuelConfirmationNetworkDetailsPulse cardFuelConfirmationNetworkDetailsPulse
+    )
+        : base(cardFuelConfirmationNetworkDetailsPulse) { }
+#pragma warning restore CS8618
+
+    public CardFuelConfirmationNetworkDetailsPulse(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardFuelConfirmationNetworkDetailsPulse(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardFuelConfirmationNetworkDetailsPulseFromRaw.FromRawUnchecked"/>
+    public static CardFuelConfirmationNetworkDetailsPulse FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardFuelConfirmationNetworkDetailsPulseFromRaw
+    : IFromRawJson<CardFuelConfirmationNetworkDetailsPulse>
+{
+    /// <inheritdoc/>
+    public CardFuelConfirmationNetworkDetailsPulse FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardFuelConfirmationNetworkDetailsPulse.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Fields specific to the `visa` network.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardFuelConfirmationNetworkDetailsVisa,
+        CardFuelConfirmationNetworkDetailsVisaFromRaw
+    >)
+)]
+public sealed record class CardFuelConfirmationNetworkDetailsVisa : JsonModel
+{
+    /// <summary>
+    /// Fleet and fuel details reported by the merchant once fueling completed, such
+    /// as the quantity and type of fuel dispensed.
+    /// </summary>
+    public required CardFuelConfirmationNetworkDetailsVisaFleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardFuelConfirmationNetworkDetailsVisaFleet>(
+                "fleet"
+            );
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Fleet?.Validate();
+    }
+
+    public CardFuelConfirmationNetworkDetailsVisa() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardFuelConfirmationNetworkDetailsVisa(
+        CardFuelConfirmationNetworkDetailsVisa cardFuelConfirmationNetworkDetailsVisa
+    )
+        : base(cardFuelConfirmationNetworkDetailsVisa) { }
+#pragma warning restore CS8618
+
+    public CardFuelConfirmationNetworkDetailsVisa(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardFuelConfirmationNetworkDetailsVisa(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardFuelConfirmationNetworkDetailsVisaFromRaw.FromRawUnchecked"/>
+    public static CardFuelConfirmationNetworkDetailsVisa FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public CardFuelConfirmationNetworkDetailsVisa(
+        CardFuelConfirmationNetworkDetailsVisaFleet? fleet
+    )
+        : this()
+    {
+        this.Fleet = fleet;
+    }
+}
+
+class CardFuelConfirmationNetworkDetailsVisaFromRaw
+    : IFromRawJson<CardFuelConfirmationNetworkDetailsVisa>
+{
+    /// <inheritdoc/>
+    public CardFuelConfirmationNetworkDetailsVisa FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardFuelConfirmationNetworkDetailsVisa.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Fleet and fuel details reported by the merchant once fueling completed, such
+/// as the quantity and type of fuel dispensed.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardFuelConfirmationNetworkDetailsVisaFleet,
+        CardFuelConfirmationNetworkDetailsVisaFleetFromRaw
+    >)
+)]
+public sealed record class CardFuelConfirmationNetworkDetailsVisaFleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The quantity of fuel purchased, given as a string containing a decimal number
+    /// in the indicated unit of measure.
+    /// </summary>
+    public required string? FuelQuantity
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("fuel_quantity");
+        }
+        init { this._rawData.Set("fuel_quantity", value); }
+    }
+
+    /// <summary>
+    /// The type of fuel purchased.
+    /// </summary>
+    public required ApiEnum<string, FuelType>? FuelType
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, FuelType>>("fuel_type");
+        }
+        init { this._rawData.Set("fuel_type", value); }
+    }
+
+    /// <summary>
+    /// The cost per unit of fuel in minor units.
+    /// </summary>
+    public required long? FuelUnitCostAmount
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("fuel_unit_cost_amount");
+        }
+        init { this._rawData.Set("fuel_unit_cost_amount", value); }
+    }
+
+    /// <summary>
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the fuel unit cost.
+    /// </summary>
+    public required string? FuelUnitCostCurrency
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("fuel_unit_cost_currency");
+        }
+        init { this._rawData.Set("fuel_unit_cost_currency", value); }
+    }
+
+    /// <summary>
+    /// The unit of measure for the fuel quantity.
+    /// </summary>
+    public required ApiEnum<string, FuelUnitOfMeasure>? FuelUnitOfMeasure
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, FuelUnitOfMeasure>>(
+                "fuel_unit_of_measure"
+            );
+        }
+        init { this._rawData.Set("fuel_unit_of_measure", value); }
+    }
+
+    /// <summary>
+    /// The gross fuel price in minor units.
+    /// </summary>
+    public required long? GrossFuelPriceAmount
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("gross_fuel_price_amount");
+        }
+        init { this._rawData.Set("gross_fuel_price_amount", value); }
+    }
+
+    /// <summary>
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the gross
+    /// fuel price.
+    /// </summary>
+    public required string? GrossFuelPriceCurrency
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("gross_fuel_price_currency");
+        }
+        init { this._rawData.Set("gross_fuel_price_currency", value); }
+    }
+
+    /// <summary>
+    /// The gross non-fuel price in minor units.
+    /// </summary>
+    public required long? GrossNonFuelPriceAmount
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("gross_non_fuel_price_amount");
+        }
+        init { this._rawData.Set("gross_non_fuel_price_amount", value); }
+    }
+
+    /// <summary>
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the gross
+    /// non-fuel price.
+    /// </summary>
+    public required string? GrossNonFuelPriceCurrency
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("gross_non_fuel_price_currency");
+        }
+        init { this._rawData.Set("gross_non_fuel_price_currency", value); }
+    }
+
+    /// <summary>
+    /// The net non-fuel price in minor units.
+    /// </summary>
+    public required long? NetNonFuelPriceAmount
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("net_non_fuel_price_amount");
+        }
+        init { this._rawData.Set("net_non_fuel_price_amount", value); }
+    }
+
+    /// <summary>
+    /// The [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) code for the net non-fuel price.
+    /// </summary>
+    public required string? NetNonFuelPriceCurrency
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("net_non_fuel_price_currency");
+        }
+        init { this._rawData.Set("net_non_fuel_price_currency", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading reported by the merchant.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <summary>
+    /// The type of fleet purchase.
+    /// </summary>
+    public required ApiEnum<string, PurchaseType>? PurchaseType
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, PurchaseType>>("purchase_type");
+        }
+        init { this._rawData.Set("purchase_type", value); }
+    }
+
+    /// <summary>
+    /// The type of service provided.
+    /// </summary>
+    public required ApiEnum<string, ServiceType>? ServiceType
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, ServiceType>>("service_type");
+        }
+        init { this._rawData.Set("service_type", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.FuelQuantity;
+        this.FuelType?.Validate();
+        _ = this.FuelUnitCostAmount;
+        _ = this.FuelUnitCostCurrency;
+        this.FuelUnitOfMeasure?.Validate();
+        _ = this.GrossFuelPriceAmount;
+        _ = this.GrossFuelPriceCurrency;
+        _ = this.GrossNonFuelPriceAmount;
+        _ = this.GrossNonFuelPriceCurrency;
+        _ = this.NetNonFuelPriceAmount;
+        _ = this.NetNonFuelPriceCurrency;
+        _ = this.OdometerReading;
+        this.PurchaseType?.Validate();
+        this.ServiceType?.Validate();
+    }
+
+    public CardFuelConfirmationNetworkDetailsVisaFleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardFuelConfirmationNetworkDetailsVisaFleet(
+        CardFuelConfirmationNetworkDetailsVisaFleet cardFuelConfirmationNetworkDetailsVisaFleet
+    )
+        : base(cardFuelConfirmationNetworkDetailsVisaFleet) { }
+#pragma warning restore CS8618
+
+    public CardFuelConfirmationNetworkDetailsVisaFleet(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardFuelConfirmationNetworkDetailsVisaFleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardFuelConfirmationNetworkDetailsVisaFleetFromRaw.FromRawUnchecked"/>
+    public static CardFuelConfirmationNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardFuelConfirmationNetworkDetailsVisaFleetFromRaw
+    : IFromRawJson<CardFuelConfirmationNetworkDetailsVisaFleet>
+{
+    /// <inheritdoc/>
+    public CardFuelConfirmationNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardFuelConfirmationNetworkDetailsVisaFleet.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// The type of fuel purchased.
+/// </summary>
+[JsonConverter(typeof(FuelTypeConverter))]
+public enum FuelType
+{
+    /// <summary>
+    /// Regular
+    /// </summary>
+    Regular,
+
+    /// <summary>
+    /// Mid or plus
+    /// </summary>
+    MidOrPlus,
+
+    /// <summary>
+    /// Premium or super
+    /// </summary>
+    PremiumOrSuper,
+
+    /// <summary>
+    /// Mid or plus 2
+    /// </summary>
+    MidOrPlus2,
+
+    /// <summary>
+    /// Premium or super 2
+    /// </summary>
+    PremiumOrSuper2,
+
+    /// <summary>
+    /// Regular ethanol 5% blend outside the United States
+    /// </summary>
+    RegularEthanol5BlendNonUs,
+
+    /// <summary>
+    /// Mid or plus ethanol 5% blend outside the United States
+    /// </summary>
+    MidOrPlusEthanol5BlendNonUs,
+
+    /// <summary>
+    /// Premium or super ethanol 5% blend outside the United States
+    /// </summary>
+    PremiumOrSuperEthanol5BlendNonUs,
+
+    /// <summary>
+    /// Ethanol 7.7% blend
+    /// </summary>
+    Ethanol7_7Blend,
+
+    /// <summary>
+    /// Mid or plus 2 ethanol 5% blend outside the United States
+    /// </summary>
+    MidOrPlus2Ethanol5BlendNonUs,
+
+    /// <summary>
+    /// Green gasoline regular
+    /// </summary>
+    GreenGasolineRegular,
+
+    /// <summary>
+    /// Green gasoline mid or plus
+    /// </summary>
+    GreenGasolineMidOrPlus,
+
+    /// <summary>
+    /// Green gasoline premium or super
+    /// </summary>
+    GreenGasolinePremiumOrSuper,
+
+    /// <summary>
+    /// Regular diesel 2
+    /// </summary>
+    RegularDiesel2,
+
+    /// <summary>
+    /// Premium diesel 2
+    /// </summary>
+    PremiumDiesel2,
+
+    /// <summary>
+    /// Regular diesel 1
+    /// </summary>
+    RegularDiesel1,
+
+    /// <summary>
+    /// Compressed natural gas
+    /// </summary>
+    CompressedNaturalGas,
+
+    /// <summary>
+    /// Liquid propane gas
+    /// </summary>
+    LiquidPropaneGas,
+
+    /// <summary>
+    /// Liquid natural gas
+    /// </summary>
+    LiquidNaturalGas,
+
+    /// <summary>
+    /// E85
+    /// </summary>
+    E85,
+
+    /// <summary>
+    /// Regular reformulated
+    /// </summary>
+    RegularReformulated,
+
+    /// <summary>
+    /// Mid or plus reformulated
+    /// </summary>
+    MidOrPlusReformulated,
+
+    /// <summary>
+    /// Premium or super reformulated
+    /// </summary>
+    PremiumOrSuperReformulated,
+
+    /// <summary>
+    /// Mid or plus 2 reformulated
+    /// </summary>
+    MidOrPlus2Reformulated,
+
+    /// <summary>
+    /// Premium or super 2 reformulated
+    /// </summary>
+    PremiumOrSuper2Reformulated,
+
+    /// <summary>
+    /// Diesel off-road 1/2 non-taxable
+    /// </summary>
+    DieselOffRoad1_2NonTaxable,
+
+    /// <summary>
+    /// Diesel off-road non-taxable
+    /// </summary>
+    DieselOffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend off-road non-taxable
+    /// </summary>
+    BiodieselBlendOffRoadNonTaxable,
+
+    /// <summary>
+    /// Racing fuel
+    /// </summary>
+    RacingFuel,
+
+    /// <summary>
+    /// Mid or plus 2 ethanol 10% blend
+    /// </summary>
+    MidOrPlus2Ethanol10Blend,
+
+    /// <summary>
+    /// Premium or super 2 ethanol 10% blend
+    /// </summary>
+    PremiumOrSuper2Ethanol10Blend,
+
+    /// <summary>
+    /// Mid or plus ethanol 2–15% blend
+    /// </summary>
+    MidOrPlusEthanol2_15Blend,
+
+    /// <summary>
+    /// Premium or super ethanol 2–15% blend
+    /// </summary>
+    PremiumOrSuperEthanol2_15Blend,
+
+    /// <summary>
+    /// Premium or super 2 ethanol 5% blend outside the United States
+    /// </summary>
+    PremiumOrSuper2Ethanol5BlendNonUs,
+
+    /// <summary>
+    /// Regular ethanol 10% blend
+    /// </summary>
+    RegularEthanol10Blend,
+
+    /// <summary>
+    /// Mid or plus ethanol 10% blend
+    /// </summary>
+    MidOrPlusEthanol10Blend,
+
+    /// <summary>
+    /// Premium or super ethanol 10% blend
+    /// </summary>
+    PremiumOrSuperEthanol10Blend,
+
+    /// <summary>
+    /// B2 diesel blend 2% biodiesel
+    /// </summary>
+    B2DieselBlend2Biodiesel,
+
+    /// <summary>
+    /// B5 diesel blend 5% biodiesel
+    /// </summary>
+    B5DieselBlend5Biodiesel,
+
+    /// <summary>
+    /// B10 diesel blend 10% biodiesel
+    /// </summary>
+    B10DieselBlend10Biodiesel,
+
+    /// <summary>
+    /// B11 diesel blend 11% biodiesel
+    /// </summary>
+    B11DieselBlend11Biodiesel,
+
+    /// <summary>
+    /// B15 diesel blend 15% biodiesel
+    /// </summary>
+    B15DieselBlend15Biodiesel,
+
+    /// <summary>
+    /// B20 diesel blend 20% biodiesel
+    /// </summary>
+    B20DieselBlend20Biodiesel,
+
+    /// <summary>
+    /// B100 diesel blend 100% biodiesel
+    /// </summary>
+    B100DieselBlend100Biodiesel,
+
+    /// <summary>
+    /// B1 diesel blend 1% biodiesel
+    /// </summary>
+    B1DieselBlend1Biodiesel,
+
+    /// <summary>
+    /// Additized diesel 2
+    /// </summary>
+    AdditizedDiesel2,
+
+    /// <summary>
+    /// Additized diesel 3
+    /// </summary>
+    AdditizedDiesel3,
+
+    /// <summary>
+    /// B7 diesel blend 7% biodiesel outside the United States
+    /// </summary>
+    B7DieselBlend7BiodieselNonUs,
+
+    /// <summary>
+    /// B7 premium diesel blend 7% biodiesel outside the United States
+    /// </summary>
+    B7PremiumDieselBlend7BiodieselNonUs,
+
+    /// <summary>
+    /// Renewable diesel R95 or greater
+    /// </summary>
+    RenewableDieselR95OrGreater,
+
+    /// <summary>
+    /// Renewable diesel biodiesel 6% to 20%
+    /// </summary>
+    RenewableDieselBiodiesel6To20,
+
+    /// <summary>
+    /// Diesel exhaust fluid pump
+    /// </summary>
+    DieselExhaustFluidPump,
+
+    /// <summary>
+    /// Premium diesel 1
+    /// </summary>
+    PremiumDiesel1,
+
+    /// <summary>
+    /// Regular ethanol 15% blend
+    /// </summary>
+    RegularEthanol15Blend,
+
+    /// <summary>
+    /// Mid or plus ethanol 15% blend
+    /// </summary>
+    MidOrPlusEthanol15Blend,
+
+    /// <summary>
+    /// Premium or super ethanol 15% blend
+    /// </summary>
+    PremiumOrSuperEthanol15Blend,
+
+    /// <summary>
+    /// Premium diesel blend less than 20% biodiesel
+    /// </summary>
+    PremiumDieselBlendLessThan20Biodiesel,
+
+    /// <summary>
+    /// Premium diesel blend 20% or more biodiesel
+    /// </summary>
+    PremiumDieselBlend20OrMoreBiodiesel,
+
+    /// <summary>
+    /// B75 diesel blend 75% biodiesel
+    /// </summary>
+    B75DieselBlend75Biodiesel,
+
+    /// <summary>
+    /// B99 diesel blend 99% biodiesel
+    /// </summary>
+    B99DieselBlend99Biodiesel,
+
+    /// <summary>
+    /// Reserved for preauthorization use only
+    /// </summary>
+    ReservedForPreauthorizationUseOnly,
+
+    /// <summary>
+    /// Undefined fuel reserved for proprietary use
+    /// </summary>
+    UndefinedFuelReservedForProprietaryUse,
+
+    /// <summary>
+    /// Miscellaneous fuel
+    /// </summary>
+    MiscellaneousFuel,
+
+    /// <summary>
+    /// Jet fuel
+    /// </summary>
+    JetFuel,
+
+    /// <summary>
+    /// Aviation fuel regular
+    /// </summary>
+    AviationFuelRegular,
+
+    /// <summary>
+    /// Aviation fuel premium
+    /// </summary>
+    AviationFuelPremium,
+
+    /// <summary>
+    /// Aviation fuel JP8
+    /// </summary>
+    AviationFuelJp8,
+
+    /// <summary>
+    /// Aviation fuel 4
+    /// </summary>
+    AviationFuel4,
+
+    /// <summary>
+    /// Aviation fuel 5
+    /// </summary>
+    AviationFuel5,
+
+    /// <summary>
+    /// Biojet diesel
+    /// </summary>
+    BiojetDiesel,
+
+    /// <summary>
+    /// Aviation biofuel gasoline
+    /// </summary>
+    AviationBiofuelGasoline,
+
+    /// <summary>
+    /// Undefined aviation fuel reserved for proprietary use
+    /// </summary>
+    UndefinedAviationFuelReservedForProprietaryUse,
+
+    /// <summary>
+    /// Miscellaneous aviation fuel
+    /// </summary>
+    MiscellaneousAviationFuel,
+
+    /// <summary>
+    /// Marine fuel 1
+    /// </summary>
+    MarineFuel1,
+
+    /// <summary>
+    /// Marine fuel 2
+    /// </summary>
+    MarineFuel2,
+
+    /// <summary>
+    /// Marine fuel 3
+    /// </summary>
+    MarineFuel3,
+
+    /// <summary>
+    /// Marine fuel 4
+    /// </summary>
+    MarineFuel4,
+
+    /// <summary>
+    /// Marine fuel 5
+    /// </summary>
+    MarineFuel5,
+
+    /// <summary>
+    /// Marine other
+    /// </summary>
+    MarineOther,
+
+    /// <summary>
+    /// Marine diesel
+    /// </summary>
+    MarineDiesel,
+
+    /// <summary>
+    /// Miscellaneous marine fuel
+    /// </summary>
+    MiscellaneousMarineFuel,
+
+    /// <summary>
+    /// Kerosene low sulfur
+    /// </summary>
+    KeroseneLowSulfur,
+
+    /// <summary>
+    /// White gas
+    /// </summary>
+    WhiteGas,
+
+    /// <summary>
+    /// Heating oil
+    /// </summary>
+    HeatingOil,
+
+    /// <summary>
+    /// Other fuel non-taxable
+    /// </summary>
+    OtherFuelNonTaxable,
+
+    /// <summary>
+    /// Kerosene ultra low sulfur
+    /// </summary>
+    KeroseneUltraLowSulfur,
+
+    /// <summary>
+    /// Kerosene low sulfur non-taxable
+    /// </summary>
+    KeroseneLowSulfurNonTaxable,
+
+    /// <summary>
+    /// Kerosene ultra low sulfur non-taxable
+    /// </summary>
+    KeroseneUltraLowSulfurNonTaxable,
+
+    /// <summary>
+    /// Electric vehicle charging level 1 110 volt
+    /// </summary>
+    ElectricVehicleChargingLevel1_110Volt,
+
+    /// <summary>
+    /// Electric vehicle charging level 2 240 volt
+    /// </summary>
+    ElectricVehicleChargingLevel2_240Volt,
+
+    /// <summary>
+    /// Electric vehicle charging level 3 480 volt
+    /// </summary>
+    ElectricVehicleChargingLevel3_480Volt,
+
+    /// <summary>
+    /// Biodiesel blend 2% off-road non-taxable
+    /// </summary>
+    BiodieselBlend2OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 5% off-road non-taxable
+    /// </summary>
+    BiodieselBlend5OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 10% off-road non-taxable
+    /// </summary>
+    BiodieselBlend10OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 11% off-road non-taxable
+    /// </summary>
+    BiodieselBlend11OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 15% off-road non-taxable
+    /// </summary>
+    BiodieselBlend15OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 20% off-road non-taxable
+    /// </summary>
+    BiodieselBlend20OffRoadNonTaxable,
+
+    /// <summary>
+    /// Diesel 1 off-road non-taxable
+    /// </summary>
+    Diesel1OffRoadNonTaxable,
+
+    /// <summary>
+    /// Diesel 2 off-road non-taxable
+    /// </summary>
+    Diesel2OffRoadNonTaxable,
+
+    /// <summary>
+    /// Diesel 1 premium off-road non-taxable
+    /// </summary>
+    Diesel1PremiumOffRoadNonTaxable,
+
+    /// <summary>
+    /// Diesel 2 premium off-road non-taxable
+    /// </summary>
+    Diesel2PremiumOffRoadNonTaxable,
+
+    /// <summary>
+    /// Additive dosage
+    /// </summary>
+    AdditiveDosage,
+
+    /// <summary>
+    /// Ethanol blends E16 to E84
+    /// </summary>
+    EthanolBlendsE16ToE84,
+
+    /// <summary>
+    /// Low octane unleaded
+    /// </summary>
+    LowOctaneUnleaded,
+
+    /// <summary>
+    /// Blended diesel 1 and 2
+    /// </summary>
+    BlendedDiesel1And2,
+
+    /// <summary>
+    /// Off-road regular non-taxable
+    /// </summary>
+    OffRoadRegularNonTaxable,
+
+    /// <summary>
+    /// Off-road mid or plus non-taxable
+    /// </summary>
+    OffRoadMidOrPlusNonTaxable,
+
+    /// <summary>
+    /// Off-road premium or super non-taxable
+    /// </summary>
+    OffRoadPremiumOrSuperNonTaxable,
+
+    /// <summary>
+    /// Off-road mid or plus 2 non-taxable
+    /// </summary>
+    OffRoadMidOrPlus2NonTaxable,
+
+    /// <summary>
+    /// Off-road premium or super 2 non-taxable
+    /// </summary>
+    OffRoadPremiumOrSuper2NonTaxable,
+
+    /// <summary>
+    /// Recreational fuel 90 octane
+    /// </summary>
+    RecreationalFuel90Octane,
+
+    /// <summary>
+    /// Hydrogen H35
+    /// </summary>
+    HydrogenH35,
+
+    /// <summary>
+    /// Hydrogen H70
+    /// </summary>
+    HydrogenH70,
+
+    /// <summary>
+    /// Renewable diesel R95 or greater off-road non-taxable
+    /// </summary>
+    RenewableDieselR95OrGreaterOffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 1% off-road non-taxable
+    /// </summary>
+    BiodieselBlend1OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 75% off-road non-taxable
+    /// </summary>
+    BiodieselBlend75OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 99% off-road non-taxable
+    /// </summary>
+    BiodieselBlend99OffRoadNonTaxable,
+
+    /// <summary>
+    /// Biodiesel blend 100% off-road non-taxable
+    /// </summary>
+    BiodieselBlend100OffRoadNonTaxable,
+
+    /// <summary>
+    /// Renewable diesel biodiesel 6% to 20% off-road non-taxable
+    /// </summary>
+    RenewableDieselBiodiesel6To20OffRoadNonTaxable,
+
+    /// <summary>
+    /// Renewable diesel R25 hydrotreated vegetable oil 25% blend
+    /// </summary>
+    RenewableDieselR25HydrotreatedVegetableOil25Blend,
+
+    /// <summary>
+    /// Electric vehicle charging level 4 800 volt
+    /// </summary>
+    ElectricVehicleChargingLevel4_800Volt,
+
+    /// <summary>
+    /// Electric vehicle charging level 5 megawatt
+    /// </summary>
+    ElectricVehicleChargingLevel5Megawatt,
+
+    /// <summary>
+    /// Hydrotreated vegetable oil 100
+    /// </summary>
+    HydrotreatedVegetableOil100,
+
+    /// <summary>
+    /// Bio compressed natural gas
+    /// </summary>
+    BioCompressedNaturalGas,
+
+    /// <summary>
+    /// Miscellaneous other fuel
+    /// </summary>
+    MiscellaneousOtherFuel,
+}
+
+sealed class FuelTypeConverter : JsonConverter<FuelType>
+{
+    public override FuelType Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "regular" => FuelType.Regular,
+            "mid_or_plus" => FuelType.MidOrPlus,
+            "premium_or_super" => FuelType.PremiumOrSuper,
+            "mid_or_plus_2" => FuelType.MidOrPlus2,
+            "premium_or_super_2" => FuelType.PremiumOrSuper2,
+            "regular_ethanol_5_blend_non_us" => FuelType.RegularEthanol5BlendNonUs,
+            "mid_or_plus_ethanol_5_blend_non_us" => FuelType.MidOrPlusEthanol5BlendNonUs,
+            "premium_or_super_ethanol_5_blend_non_us" => FuelType.PremiumOrSuperEthanol5BlendNonUs,
+            "ethanol_7_7_blend" => FuelType.Ethanol7_7Blend,
+            "mid_or_plus_2_ethanol_5_blend_non_us" => FuelType.MidOrPlus2Ethanol5BlendNonUs,
+            "green_gasoline_regular" => FuelType.GreenGasolineRegular,
+            "green_gasoline_mid_or_plus" => FuelType.GreenGasolineMidOrPlus,
+            "green_gasoline_premium_or_super" => FuelType.GreenGasolinePremiumOrSuper,
+            "regular_diesel_2" => FuelType.RegularDiesel2,
+            "premium_diesel_2" => FuelType.PremiumDiesel2,
+            "regular_diesel_1" => FuelType.RegularDiesel1,
+            "compressed_natural_gas" => FuelType.CompressedNaturalGas,
+            "liquid_propane_gas" => FuelType.LiquidPropaneGas,
+            "liquid_natural_gas" => FuelType.LiquidNaturalGas,
+            "e85" => FuelType.E85,
+            "regular_reformulated" => FuelType.RegularReformulated,
+            "mid_or_plus_reformulated" => FuelType.MidOrPlusReformulated,
+            "premium_or_super_reformulated" => FuelType.PremiumOrSuperReformulated,
+            "mid_or_plus_2_reformulated" => FuelType.MidOrPlus2Reformulated,
+            "premium_or_super_2_reformulated" => FuelType.PremiumOrSuper2Reformulated,
+            "diesel_off_road_1_2_non_taxable" => FuelType.DieselOffRoad1_2NonTaxable,
+            "diesel_off_road_non_taxable" => FuelType.DieselOffRoadNonTaxable,
+            "biodiesel_blend_off_road_non_taxable" => FuelType.BiodieselBlendOffRoadNonTaxable,
+            "racing_fuel" => FuelType.RacingFuel,
+            "mid_or_plus_2_ethanol_10_blend" => FuelType.MidOrPlus2Ethanol10Blend,
+            "premium_or_super_2_ethanol_10_blend" => FuelType.PremiumOrSuper2Ethanol10Blend,
+            "mid_or_plus_ethanol_2_15_blend" => FuelType.MidOrPlusEthanol2_15Blend,
+            "premium_or_super_ethanol_2_15_blend" => FuelType.PremiumOrSuperEthanol2_15Blend,
+            "premium_or_super_2_ethanol_5_blend_non_us" =>
+                FuelType.PremiumOrSuper2Ethanol5BlendNonUs,
+            "regular_ethanol_10_blend" => FuelType.RegularEthanol10Blend,
+            "mid_or_plus_ethanol_10_blend" => FuelType.MidOrPlusEthanol10Blend,
+            "premium_or_super_ethanol_10_blend" => FuelType.PremiumOrSuperEthanol10Blend,
+            "b2_diesel_blend_2_biodiesel" => FuelType.B2DieselBlend2Biodiesel,
+            "b5_diesel_blend_5_biodiesel" => FuelType.B5DieselBlend5Biodiesel,
+            "b10_diesel_blend_10_biodiesel" => FuelType.B10DieselBlend10Biodiesel,
+            "b11_diesel_blend_11_biodiesel" => FuelType.B11DieselBlend11Biodiesel,
+            "b15_diesel_blend_15_biodiesel" => FuelType.B15DieselBlend15Biodiesel,
+            "b20_diesel_blend_20_biodiesel" => FuelType.B20DieselBlend20Biodiesel,
+            "b100_diesel_blend_100_biodiesel" => FuelType.B100DieselBlend100Biodiesel,
+            "b1_diesel_blend_1_biodiesel" => FuelType.B1DieselBlend1Biodiesel,
+            "additized_diesel_2" => FuelType.AdditizedDiesel2,
+            "additized_diesel_3" => FuelType.AdditizedDiesel3,
+            "b7_diesel_blend_7_biodiesel_non_us" => FuelType.B7DieselBlend7BiodieselNonUs,
+            "b7_premium_diesel_blend_7_biodiesel_non_us" =>
+                FuelType.B7PremiumDieselBlend7BiodieselNonUs,
+            "renewable_diesel_r95_or_greater" => FuelType.RenewableDieselR95OrGreater,
+            "renewable_diesel_biodiesel_6_to_20" => FuelType.RenewableDieselBiodiesel6To20,
+            "diesel_exhaust_fluid_pump" => FuelType.DieselExhaustFluidPump,
+            "premium_diesel_1" => FuelType.PremiumDiesel1,
+            "regular_ethanol_15_blend" => FuelType.RegularEthanol15Blend,
+            "mid_or_plus_ethanol_15_blend" => FuelType.MidOrPlusEthanol15Blend,
+            "premium_or_super_ethanol_15_blend" => FuelType.PremiumOrSuperEthanol15Blend,
+            "premium_diesel_blend_less_than_20_biodiesel" =>
+                FuelType.PremiumDieselBlendLessThan20Biodiesel,
+            "premium_diesel_blend_20_or_more_biodiesel" =>
+                FuelType.PremiumDieselBlend20OrMoreBiodiesel,
+            "b75_diesel_blend_75_biodiesel" => FuelType.B75DieselBlend75Biodiesel,
+            "b99_diesel_blend_99_biodiesel" => FuelType.B99DieselBlend99Biodiesel,
+            "reserved_for_preauthorization_use_only" => FuelType.ReservedForPreauthorizationUseOnly,
+            "undefined_fuel_reserved_for_proprietary_use" =>
+                FuelType.UndefinedFuelReservedForProprietaryUse,
+            "miscellaneous_fuel" => FuelType.MiscellaneousFuel,
+            "jet_fuel" => FuelType.JetFuel,
+            "aviation_fuel_regular" => FuelType.AviationFuelRegular,
+            "aviation_fuel_premium" => FuelType.AviationFuelPremium,
+            "aviation_fuel_jp8" => FuelType.AviationFuelJp8,
+            "aviation_fuel_4" => FuelType.AviationFuel4,
+            "aviation_fuel_5" => FuelType.AviationFuel5,
+            "biojet_diesel" => FuelType.BiojetDiesel,
+            "aviation_biofuel_gasoline" => FuelType.AviationBiofuelGasoline,
+            "undefined_aviation_fuel_reserved_for_proprietary_use" =>
+                FuelType.UndefinedAviationFuelReservedForProprietaryUse,
+            "miscellaneous_aviation_fuel" => FuelType.MiscellaneousAviationFuel,
+            "marine_fuel_1" => FuelType.MarineFuel1,
+            "marine_fuel_2" => FuelType.MarineFuel2,
+            "marine_fuel_3" => FuelType.MarineFuel3,
+            "marine_fuel_4" => FuelType.MarineFuel4,
+            "marine_fuel_5" => FuelType.MarineFuel5,
+            "marine_other" => FuelType.MarineOther,
+            "marine_diesel" => FuelType.MarineDiesel,
+            "miscellaneous_marine_fuel" => FuelType.MiscellaneousMarineFuel,
+            "kerosene_low_sulfur" => FuelType.KeroseneLowSulfur,
+            "white_gas" => FuelType.WhiteGas,
+            "heating_oil" => FuelType.HeatingOil,
+            "other_fuel_non_taxable" => FuelType.OtherFuelNonTaxable,
+            "kerosene_ultra_low_sulfur" => FuelType.KeroseneUltraLowSulfur,
+            "kerosene_low_sulfur_non_taxable" => FuelType.KeroseneLowSulfurNonTaxable,
+            "kerosene_ultra_low_sulfur_non_taxable" => FuelType.KeroseneUltraLowSulfurNonTaxable,
+            "electric_vehicle_charging_level_1_110_volt" =>
+                FuelType.ElectricVehicleChargingLevel1_110Volt,
+            "electric_vehicle_charging_level_2_240_volt" =>
+                FuelType.ElectricVehicleChargingLevel2_240Volt,
+            "electric_vehicle_charging_level_3_480_volt" =>
+                FuelType.ElectricVehicleChargingLevel3_480Volt,
+            "biodiesel_blend_2_off_road_non_taxable" => FuelType.BiodieselBlend2OffRoadNonTaxable,
+            "biodiesel_blend_5_off_road_non_taxable" => FuelType.BiodieselBlend5OffRoadNonTaxable,
+            "biodiesel_blend_10_off_road_non_taxable" => FuelType.BiodieselBlend10OffRoadNonTaxable,
+            "biodiesel_blend_11_off_road_non_taxable" => FuelType.BiodieselBlend11OffRoadNonTaxable,
+            "biodiesel_blend_15_off_road_non_taxable" => FuelType.BiodieselBlend15OffRoadNonTaxable,
+            "biodiesel_blend_20_off_road_non_taxable" => FuelType.BiodieselBlend20OffRoadNonTaxable,
+            "diesel_1_off_road_non_taxable" => FuelType.Diesel1OffRoadNonTaxable,
+            "diesel_2_off_road_non_taxable" => FuelType.Diesel2OffRoadNonTaxable,
+            "diesel_1_premium_off_road_non_taxable" => FuelType.Diesel1PremiumOffRoadNonTaxable,
+            "diesel_2_premium_off_road_non_taxable" => FuelType.Diesel2PremiumOffRoadNonTaxable,
+            "additive_dosage" => FuelType.AdditiveDosage,
+            "ethanol_blends_e16_to_e84" => FuelType.EthanolBlendsE16ToE84,
+            "low_octane_unleaded" => FuelType.LowOctaneUnleaded,
+            "blended_diesel_1_and_2" => FuelType.BlendedDiesel1And2,
+            "off_road_regular_non_taxable" => FuelType.OffRoadRegularNonTaxable,
+            "off_road_mid_or_plus_non_taxable" => FuelType.OffRoadMidOrPlusNonTaxable,
+            "off_road_premium_or_super_non_taxable" => FuelType.OffRoadPremiumOrSuperNonTaxable,
+            "off_road_mid_or_plus_2_non_taxable" => FuelType.OffRoadMidOrPlus2NonTaxable,
+            "off_road_premium_or_super_2_non_taxable" => FuelType.OffRoadPremiumOrSuper2NonTaxable,
+            "recreational_fuel_90_octane" => FuelType.RecreationalFuel90Octane,
+            "hydrogen_h35" => FuelType.HydrogenH35,
+            "hydrogen_h70" => FuelType.HydrogenH70,
+            "renewable_diesel_r95_or_greater_off_road_non_taxable" =>
+                FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable,
+            "biodiesel_blend_1_off_road_non_taxable" => FuelType.BiodieselBlend1OffRoadNonTaxable,
+            "biodiesel_blend_75_off_road_non_taxable" => FuelType.BiodieselBlend75OffRoadNonTaxable,
+            "biodiesel_blend_99_off_road_non_taxable" => FuelType.BiodieselBlend99OffRoadNonTaxable,
+            "biodiesel_blend_100_off_road_non_taxable" =>
+                FuelType.BiodieselBlend100OffRoadNonTaxable,
+            "renewable_diesel_biodiesel_6_to_20_off_road_non_taxable" =>
+                FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable,
+            "renewable_diesel_r25_hydrotreated_vegetable_oil_25_blend" =>
+                FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend,
+            "electric_vehicle_charging_level_4_800_volt" =>
+                FuelType.ElectricVehicleChargingLevel4_800Volt,
+            "electric_vehicle_charging_level_5_megawatt" =>
+                FuelType.ElectricVehicleChargingLevel5Megawatt,
+            "hydrotreated_vegetable_oil_100" => FuelType.HydrotreatedVegetableOil100,
+            "bio_compressed_natural_gas" => FuelType.BioCompressedNaturalGas,
+            "miscellaneous_other_fuel" => FuelType.MiscellaneousOtherFuel,
+            _ => (FuelType)(-1),
+        };
+    }
+
+    public override void Write(Utf8JsonWriter writer, FuelType value, JsonSerializerOptions options)
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                FuelType.Regular => "regular",
+                FuelType.MidOrPlus => "mid_or_plus",
+                FuelType.PremiumOrSuper => "premium_or_super",
+                FuelType.MidOrPlus2 => "mid_or_plus_2",
+                FuelType.PremiumOrSuper2 => "premium_or_super_2",
+                FuelType.RegularEthanol5BlendNonUs => "regular_ethanol_5_blend_non_us",
+                FuelType.MidOrPlusEthanol5BlendNonUs => "mid_or_plus_ethanol_5_blend_non_us",
+                FuelType.PremiumOrSuperEthanol5BlendNonUs =>
+                    "premium_or_super_ethanol_5_blend_non_us",
+                FuelType.Ethanol7_7Blend => "ethanol_7_7_blend",
+                FuelType.MidOrPlus2Ethanol5BlendNonUs => "mid_or_plus_2_ethanol_5_blend_non_us",
+                FuelType.GreenGasolineRegular => "green_gasoline_regular",
+                FuelType.GreenGasolineMidOrPlus => "green_gasoline_mid_or_plus",
+                FuelType.GreenGasolinePremiumOrSuper => "green_gasoline_premium_or_super",
+                FuelType.RegularDiesel2 => "regular_diesel_2",
+                FuelType.PremiumDiesel2 => "premium_diesel_2",
+                FuelType.RegularDiesel1 => "regular_diesel_1",
+                FuelType.CompressedNaturalGas => "compressed_natural_gas",
+                FuelType.LiquidPropaneGas => "liquid_propane_gas",
+                FuelType.LiquidNaturalGas => "liquid_natural_gas",
+                FuelType.E85 => "e85",
+                FuelType.RegularReformulated => "regular_reformulated",
+                FuelType.MidOrPlusReformulated => "mid_or_plus_reformulated",
+                FuelType.PremiumOrSuperReformulated => "premium_or_super_reformulated",
+                FuelType.MidOrPlus2Reformulated => "mid_or_plus_2_reformulated",
+                FuelType.PremiumOrSuper2Reformulated => "premium_or_super_2_reformulated",
+                FuelType.DieselOffRoad1_2NonTaxable => "diesel_off_road_1_2_non_taxable",
+                FuelType.DieselOffRoadNonTaxable => "diesel_off_road_non_taxable",
+                FuelType.BiodieselBlendOffRoadNonTaxable => "biodiesel_blend_off_road_non_taxable",
+                FuelType.RacingFuel => "racing_fuel",
+                FuelType.MidOrPlus2Ethanol10Blend => "mid_or_plus_2_ethanol_10_blend",
+                FuelType.PremiumOrSuper2Ethanol10Blend => "premium_or_super_2_ethanol_10_blend",
+                FuelType.MidOrPlusEthanol2_15Blend => "mid_or_plus_ethanol_2_15_blend",
+                FuelType.PremiumOrSuperEthanol2_15Blend => "premium_or_super_ethanol_2_15_blend",
+                FuelType.PremiumOrSuper2Ethanol5BlendNonUs =>
+                    "premium_or_super_2_ethanol_5_blend_non_us",
+                FuelType.RegularEthanol10Blend => "regular_ethanol_10_blend",
+                FuelType.MidOrPlusEthanol10Blend => "mid_or_plus_ethanol_10_blend",
+                FuelType.PremiumOrSuperEthanol10Blend => "premium_or_super_ethanol_10_blend",
+                FuelType.B2DieselBlend2Biodiesel => "b2_diesel_blend_2_biodiesel",
+                FuelType.B5DieselBlend5Biodiesel => "b5_diesel_blend_5_biodiesel",
+                FuelType.B10DieselBlend10Biodiesel => "b10_diesel_blend_10_biodiesel",
+                FuelType.B11DieselBlend11Biodiesel => "b11_diesel_blend_11_biodiesel",
+                FuelType.B15DieselBlend15Biodiesel => "b15_diesel_blend_15_biodiesel",
+                FuelType.B20DieselBlend20Biodiesel => "b20_diesel_blend_20_biodiesel",
+                FuelType.B100DieselBlend100Biodiesel => "b100_diesel_blend_100_biodiesel",
+                FuelType.B1DieselBlend1Biodiesel => "b1_diesel_blend_1_biodiesel",
+                FuelType.AdditizedDiesel2 => "additized_diesel_2",
+                FuelType.AdditizedDiesel3 => "additized_diesel_3",
+                FuelType.B7DieselBlend7BiodieselNonUs => "b7_diesel_blend_7_biodiesel_non_us",
+                FuelType.B7PremiumDieselBlend7BiodieselNonUs =>
+                    "b7_premium_diesel_blend_7_biodiesel_non_us",
+                FuelType.RenewableDieselR95OrGreater => "renewable_diesel_r95_or_greater",
+                FuelType.RenewableDieselBiodiesel6To20 => "renewable_diesel_biodiesel_6_to_20",
+                FuelType.DieselExhaustFluidPump => "diesel_exhaust_fluid_pump",
+                FuelType.PremiumDiesel1 => "premium_diesel_1",
+                FuelType.RegularEthanol15Blend => "regular_ethanol_15_blend",
+                FuelType.MidOrPlusEthanol15Blend => "mid_or_plus_ethanol_15_blend",
+                FuelType.PremiumOrSuperEthanol15Blend => "premium_or_super_ethanol_15_blend",
+                FuelType.PremiumDieselBlendLessThan20Biodiesel =>
+                    "premium_diesel_blend_less_than_20_biodiesel",
+                FuelType.PremiumDieselBlend20OrMoreBiodiesel =>
+                    "premium_diesel_blend_20_or_more_biodiesel",
+                FuelType.B75DieselBlend75Biodiesel => "b75_diesel_blend_75_biodiesel",
+                FuelType.B99DieselBlend99Biodiesel => "b99_diesel_blend_99_biodiesel",
+                FuelType.ReservedForPreauthorizationUseOnly =>
+                    "reserved_for_preauthorization_use_only",
+                FuelType.UndefinedFuelReservedForProprietaryUse =>
+                    "undefined_fuel_reserved_for_proprietary_use",
+                FuelType.MiscellaneousFuel => "miscellaneous_fuel",
+                FuelType.JetFuel => "jet_fuel",
+                FuelType.AviationFuelRegular => "aviation_fuel_regular",
+                FuelType.AviationFuelPremium => "aviation_fuel_premium",
+                FuelType.AviationFuelJp8 => "aviation_fuel_jp8",
+                FuelType.AviationFuel4 => "aviation_fuel_4",
+                FuelType.AviationFuel5 => "aviation_fuel_5",
+                FuelType.BiojetDiesel => "biojet_diesel",
+                FuelType.AviationBiofuelGasoline => "aviation_biofuel_gasoline",
+                FuelType.UndefinedAviationFuelReservedForProprietaryUse =>
+                    "undefined_aviation_fuel_reserved_for_proprietary_use",
+                FuelType.MiscellaneousAviationFuel => "miscellaneous_aviation_fuel",
+                FuelType.MarineFuel1 => "marine_fuel_1",
+                FuelType.MarineFuel2 => "marine_fuel_2",
+                FuelType.MarineFuel3 => "marine_fuel_3",
+                FuelType.MarineFuel4 => "marine_fuel_4",
+                FuelType.MarineFuel5 => "marine_fuel_5",
+                FuelType.MarineOther => "marine_other",
+                FuelType.MarineDiesel => "marine_diesel",
+                FuelType.MiscellaneousMarineFuel => "miscellaneous_marine_fuel",
+                FuelType.KeroseneLowSulfur => "kerosene_low_sulfur",
+                FuelType.WhiteGas => "white_gas",
+                FuelType.HeatingOil => "heating_oil",
+                FuelType.OtherFuelNonTaxable => "other_fuel_non_taxable",
+                FuelType.KeroseneUltraLowSulfur => "kerosene_ultra_low_sulfur",
+                FuelType.KeroseneLowSulfurNonTaxable => "kerosene_low_sulfur_non_taxable",
+                FuelType.KeroseneUltraLowSulfurNonTaxable =>
+                    "kerosene_ultra_low_sulfur_non_taxable",
+                FuelType.ElectricVehicleChargingLevel1_110Volt =>
+                    "electric_vehicle_charging_level_1_110_volt",
+                FuelType.ElectricVehicleChargingLevel2_240Volt =>
+                    "electric_vehicle_charging_level_2_240_volt",
+                FuelType.ElectricVehicleChargingLevel3_480Volt =>
+                    "electric_vehicle_charging_level_3_480_volt",
+                FuelType.BiodieselBlend2OffRoadNonTaxable =>
+                    "biodiesel_blend_2_off_road_non_taxable",
+                FuelType.BiodieselBlend5OffRoadNonTaxable =>
+                    "biodiesel_blend_5_off_road_non_taxable",
+                FuelType.BiodieselBlend10OffRoadNonTaxable =>
+                    "biodiesel_blend_10_off_road_non_taxable",
+                FuelType.BiodieselBlend11OffRoadNonTaxable =>
+                    "biodiesel_blend_11_off_road_non_taxable",
+                FuelType.BiodieselBlend15OffRoadNonTaxable =>
+                    "biodiesel_blend_15_off_road_non_taxable",
+                FuelType.BiodieselBlend20OffRoadNonTaxable =>
+                    "biodiesel_blend_20_off_road_non_taxable",
+                FuelType.Diesel1OffRoadNonTaxable => "diesel_1_off_road_non_taxable",
+                FuelType.Diesel2OffRoadNonTaxable => "diesel_2_off_road_non_taxable",
+                FuelType.Diesel1PremiumOffRoadNonTaxable => "diesel_1_premium_off_road_non_taxable",
+                FuelType.Diesel2PremiumOffRoadNonTaxable => "diesel_2_premium_off_road_non_taxable",
+                FuelType.AdditiveDosage => "additive_dosage",
+                FuelType.EthanolBlendsE16ToE84 => "ethanol_blends_e16_to_e84",
+                FuelType.LowOctaneUnleaded => "low_octane_unleaded",
+                FuelType.BlendedDiesel1And2 => "blended_diesel_1_and_2",
+                FuelType.OffRoadRegularNonTaxable => "off_road_regular_non_taxable",
+                FuelType.OffRoadMidOrPlusNonTaxable => "off_road_mid_or_plus_non_taxable",
+                FuelType.OffRoadPremiumOrSuperNonTaxable => "off_road_premium_or_super_non_taxable",
+                FuelType.OffRoadMidOrPlus2NonTaxable => "off_road_mid_or_plus_2_non_taxable",
+                FuelType.OffRoadPremiumOrSuper2NonTaxable =>
+                    "off_road_premium_or_super_2_non_taxable",
+                FuelType.RecreationalFuel90Octane => "recreational_fuel_90_octane",
+                FuelType.HydrogenH35 => "hydrogen_h35",
+                FuelType.HydrogenH70 => "hydrogen_h70",
+                FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable =>
+                    "renewable_diesel_r95_or_greater_off_road_non_taxable",
+                FuelType.BiodieselBlend1OffRoadNonTaxable =>
+                    "biodiesel_blend_1_off_road_non_taxable",
+                FuelType.BiodieselBlend75OffRoadNonTaxable =>
+                    "biodiesel_blend_75_off_road_non_taxable",
+                FuelType.BiodieselBlend99OffRoadNonTaxable =>
+                    "biodiesel_blend_99_off_road_non_taxable",
+                FuelType.BiodieselBlend100OffRoadNonTaxable =>
+                    "biodiesel_blend_100_off_road_non_taxable",
+                FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable =>
+                    "renewable_diesel_biodiesel_6_to_20_off_road_non_taxable",
+                FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend =>
+                    "renewable_diesel_r25_hydrotreated_vegetable_oil_25_blend",
+                FuelType.ElectricVehicleChargingLevel4_800Volt =>
+                    "electric_vehicle_charging_level_4_800_volt",
+                FuelType.ElectricVehicleChargingLevel5Megawatt =>
+                    "electric_vehicle_charging_level_5_megawatt",
+                FuelType.HydrotreatedVegetableOil100 => "hydrotreated_vegetable_oil_100",
+                FuelType.BioCompressedNaturalGas => "bio_compressed_natural_gas",
+                FuelType.MiscellaneousOtherFuel => "miscellaneous_other_fuel",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// The unit of measure for the fuel quantity.
+/// </summary>
+[JsonConverter(typeof(FuelUnitOfMeasureConverter))]
+public enum FuelUnitOfMeasure
+{
+    /// <summary>
+    /// Liter
+    /// </summary>
+    Liter,
+
+    /// <summary>
+    /// US gallon
+    /// </summary>
+    UsGallon,
+
+    /// <summary>
+    /// Imperial gallon
+    /// </summary>
+    ImperialGallon,
+
+    /// <summary>
+    /// Kilogram
+    /// </summary>
+    Kilogram,
+
+    /// <summary>
+    /// Pound
+    /// </summary>
+    Pound,
+
+    /// <summary>
+    /// Charging minutes
+    /// </summary>
+    ChargingMinutes,
+
+    /// <summary>
+    /// Kilowatt hour
+    /// </summary>
+    KilowattHour,
+}
+
+sealed class FuelUnitOfMeasureConverter : JsonConverter<FuelUnitOfMeasure>
+{
+    public override FuelUnitOfMeasure Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "liter" => FuelUnitOfMeasure.Liter,
+            "us_gallon" => FuelUnitOfMeasure.UsGallon,
+            "imperial_gallon" => FuelUnitOfMeasure.ImperialGallon,
+            "kilogram" => FuelUnitOfMeasure.Kilogram,
+            "pound" => FuelUnitOfMeasure.Pound,
+            "charging_minutes" => FuelUnitOfMeasure.ChargingMinutes,
+            "kilowatt_hour" => FuelUnitOfMeasure.KilowattHour,
+            _ => (FuelUnitOfMeasure)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        FuelUnitOfMeasure value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                FuelUnitOfMeasure.Liter => "liter",
+                FuelUnitOfMeasure.UsGallon => "us_gallon",
+                FuelUnitOfMeasure.ImperialGallon => "imperial_gallon",
+                FuelUnitOfMeasure.Kilogram => "kilogram",
+                FuelUnitOfMeasure.Pound => "pound",
+                FuelUnitOfMeasure.ChargingMinutes => "charging_minutes",
+                FuelUnitOfMeasure.KilowattHour => "kilowatt_hour",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// The type of fleet purchase.
+/// </summary>
+[JsonConverter(typeof(PurchaseTypeConverter))]
+public enum PurchaseType
+{
+    /// <summary>
+    /// Fuel purchase
+    /// </summary>
+    FuelPurchase,
+
+    /// <summary>
+    /// Non-fuel purchase
+    /// </summary>
+    NonFuelPurchase,
+
+    /// <summary>
+    /// Fuel and non-fuel purchase
+    /// </summary>
+    FuelAndNonFuelPurchase,
+
+    /// <summary>
+    /// Fuel purchase with multiple fuel types
+    /// </summary>
+    FuelPurchaseWithMultipleFuelTypes,
+}
+
+sealed class PurchaseTypeConverter : JsonConverter<PurchaseType>
+{
+    public override PurchaseType Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "fuel_purchase" => PurchaseType.FuelPurchase,
+            "non_fuel_purchase" => PurchaseType.NonFuelPurchase,
+            "fuel_and_non_fuel_purchase" => PurchaseType.FuelAndNonFuelPurchase,
+            "fuel_purchase_with_multiple_fuel_types" =>
+                PurchaseType.FuelPurchaseWithMultipleFuelTypes,
+            _ => (PurchaseType)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        PurchaseType value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                PurchaseType.FuelPurchase => "fuel_purchase",
+                PurchaseType.NonFuelPurchase => "non_fuel_purchase",
+                PurchaseType.FuelAndNonFuelPurchase => "fuel_and_non_fuel_purchase",
+                PurchaseType.FuelPurchaseWithMultipleFuelTypes =>
+                    "fuel_purchase_with_multiple_fuel_types",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// The type of service provided.
+/// </summary>
+[JsonConverter(typeof(ServiceTypeConverter))]
+public enum ServiceType
+{
+    /// <summary>
+    /// Full service
+    /// </summary>
+    FullService,
+
+    /// <summary>
+    /// Self service
+    /// </summary>
+    SelfService,
+
+    /// <summary>
+    /// High speed dispense
+    /// </summary>
+    HighSpeedDispense,
+}
+
+sealed class ServiceTypeConverter : JsonConverter<ServiceType>
+{
+    public override ServiceType Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "full_service" => ServiceType.FullService,
+            "self_service" => ServiceType.SelfService,
+            "high_speed_dispense" => ServiceType.HighSpeedDispense,
+            _ => (ServiceType)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        ServiceType value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                ServiceType.FullService => "full_service",
+                ServiceType.SelfService => "self_service",
+                ServiceType.HighSpeedDispense => "high_speed_dispense",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -23313,12 +25475,12 @@ public sealed record class PurchaseDetails : JsonModel
     /// <summary>
     /// Fields specific to fleet purchases.
     /// </summary>
-    public required Fleet? Fleet
+    public required PurchaseDetailsFleet? Fleet
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<Fleet>("fleet");
+            return this._rawData.GetNullableClass<PurchaseDetailsFleet>("fleet");
         }
         init { this._rawData.Set("fleet", value); }
     }
@@ -23901,8 +26063,8 @@ sealed class NoShowIndicatorConverter : JsonConverter<NoShowIndicator>
 /// <summary>
 /// Fields specific to fleet purchases.
 /// </summary>
-[JsonConverter(typeof(JsonModelConverter<Fleet, FleetFromRaw>))]
-public sealed record class Fleet : JsonModel
+[JsonConverter(typeof(JsonModelConverter<PurchaseDetailsFleet, PurchaseDetailsFleetFromRaw>))]
+public sealed record class PurchaseDetailsFleet : JsonModel
 {
     /// <summary>
     /// The fleet employee number.
@@ -23934,12 +26096,14 @@ public sealed record class Fleet : JsonModel
     /// <summary>
     /// The type of fuel purchased.
     /// </summary>
-    public required ApiEnum<string, FuelType>? FuelType
+    public required ApiEnum<string, PurchaseDetailsFleetFuelType>? FuelType
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, FuelType>>("fuel_type");
+            return this._rawData.GetNullableClass<ApiEnum<string, PurchaseDetailsFleetFuelType>>(
+                "fuel_type"
+            );
         }
         init { this._rawData.Set("fuel_type", value); }
     }
@@ -23973,14 +26137,14 @@ public sealed record class Fleet : JsonModel
     /// <summary>
     /// The unit of measure for the fuel quantity.
     /// </summary>
-    public required ApiEnum<string, FuelUnitOfMeasure>? FuelUnitOfMeasure
+    public required ApiEnum<string, PurchaseDetailsFleetFuelUnitOfMeasure>? FuelUnitOfMeasure
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, FuelUnitOfMeasure>>(
-                "fuel_unit_of_measure"
-            );
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, PurchaseDetailsFleetFuelUnitOfMeasure>
+            >("fuel_unit_of_measure");
         }
         init { this._rawData.Set("fuel_unit_of_measure", value); }
     }
@@ -24128,12 +26292,14 @@ public sealed record class Fleet : JsonModel
     /// <summary>
     /// The type of fleet purchase.
     /// </summary>
-    public required ApiEnum<string, PurchaseType>? PurchaseType
+    public required ApiEnum<string, PurchaseDetailsFleetPurchaseType>? PurchaseType
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, PurchaseType>>("purchase_type");
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, PurchaseDetailsFleetPurchaseType>
+            >("purchase_type");
         }
         init { this._rawData.Set("purchase_type", value); }
     }
@@ -24141,12 +26307,14 @@ public sealed record class Fleet : JsonModel
     /// <summary>
     /// The type of service provided.
     /// </summary>
-    public required ApiEnum<string, ServiceType>? ServiceType
+    public required ApiEnum<string, PurchaseDetailsFleetServiceType>? ServiceType
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, ServiceType>>("service_type");
+            return this._rawData.GetNullableClass<ApiEnum<string, PurchaseDetailsFleetServiceType>>(
+                "service_type"
+            );
         }
         init { this._rawData.Set("service_type", value); }
     }
@@ -24191,46 +26359,49 @@ public sealed record class Fleet : JsonModel
         _ = this.TrailerNumber;
     }
 
-    public Fleet() { }
+    public PurchaseDetailsFleet() { }
 
 #pragma warning disable CS8618
     [SetsRequiredMembers]
-    public Fleet(Fleet fleet)
-        : base(fleet) { }
+    public PurchaseDetailsFleet(PurchaseDetailsFleet purchaseDetailsFleet)
+        : base(purchaseDetailsFleet) { }
 #pragma warning restore CS8618
 
-    public Fleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    public PurchaseDetailsFleet(IReadOnlyDictionary<string, JsonElement> rawData)
     {
         this._rawData = new(rawData);
     }
 
 #pragma warning disable CS8618
     [SetsRequiredMembers]
-    Fleet(FrozenDictionary<string, JsonElement> rawData)
+    PurchaseDetailsFleet(FrozenDictionary<string, JsonElement> rawData)
     {
         this._rawData = new(rawData);
     }
 #pragma warning restore CS8618
 
-    /// <inheritdoc cref="FleetFromRaw.FromRawUnchecked"/>
-    public static Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    /// <inheritdoc cref="PurchaseDetailsFleetFromRaw.FromRawUnchecked"/>
+    public static PurchaseDetailsFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
 }
 
-class FleetFromRaw : IFromRawJson<Fleet>
+class PurchaseDetailsFleetFromRaw : IFromRawJson<PurchaseDetailsFleet>
 {
     /// <inheritdoc/>
-    public Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
-        Fleet.FromRawUnchecked(rawData);
+    public PurchaseDetailsFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => PurchaseDetailsFleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
 /// The type of fuel purchased.
 /// </summary>
-[JsonConverter(typeof(FuelTypeConverter))]
-public enum FuelType
+[JsonConverter(typeof(PurchaseDetailsFleetFuelTypeConverter))]
+public enum PurchaseDetailsFleetFuelType
 {
     /// <summary>
     /// Regular
@@ -24858,9 +27029,9 @@ public enum FuelType
     MiscellaneousOtherFuel,
 }
 
-sealed class FuelTypeConverter : JsonConverter<FuelType>
+sealed class PurchaseDetailsFleetFuelTypeConverter : JsonConverter<PurchaseDetailsFleetFuelType>
 {
-    public override FuelType Read(
+    public override PurchaseDetailsFleetFuelType Read(
         ref Utf8JsonReader reader,
         System::Type typeToConvert,
         JsonSerializerOptions options
@@ -24868,309 +27039,402 @@ sealed class FuelTypeConverter : JsonConverter<FuelType>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
-            "regular" => FuelType.Regular,
-            "mid_or_plus" => FuelType.MidOrPlus,
-            "premium_or_super" => FuelType.PremiumOrSuper,
-            "mid_or_plus_2" => FuelType.MidOrPlus2,
-            "premium_or_super_2" => FuelType.PremiumOrSuper2,
-            "regular_ethanol_5_blend_non_us" => FuelType.RegularEthanol5BlendNonUs,
-            "mid_or_plus_ethanol_5_blend_non_us" => FuelType.MidOrPlusEthanol5BlendNonUs,
-            "premium_or_super_ethanol_5_blend_non_us" => FuelType.PremiumOrSuperEthanol5BlendNonUs,
-            "ethanol_7_7_blend" => FuelType.Ethanol7_7Blend,
-            "mid_or_plus_2_ethanol_5_blend_non_us" => FuelType.MidOrPlus2Ethanol5BlendNonUs,
-            "green_gasoline_regular" => FuelType.GreenGasolineRegular,
-            "green_gasoline_mid_or_plus" => FuelType.GreenGasolineMidOrPlus,
-            "green_gasoline_premium_or_super" => FuelType.GreenGasolinePremiumOrSuper,
-            "regular_diesel_2" => FuelType.RegularDiesel2,
-            "premium_diesel_2" => FuelType.PremiumDiesel2,
-            "regular_diesel_1" => FuelType.RegularDiesel1,
-            "compressed_natural_gas" => FuelType.CompressedNaturalGas,
-            "liquid_propane_gas" => FuelType.LiquidPropaneGas,
-            "liquid_natural_gas" => FuelType.LiquidNaturalGas,
-            "e85" => FuelType.E85,
-            "regular_reformulated" => FuelType.RegularReformulated,
-            "mid_or_plus_reformulated" => FuelType.MidOrPlusReformulated,
-            "premium_or_super_reformulated" => FuelType.PremiumOrSuperReformulated,
-            "mid_or_plus_2_reformulated" => FuelType.MidOrPlus2Reformulated,
-            "premium_or_super_2_reformulated" => FuelType.PremiumOrSuper2Reformulated,
-            "diesel_off_road_1_2_non_taxable" => FuelType.DieselOffRoad1_2NonTaxable,
-            "diesel_off_road_non_taxable" => FuelType.DieselOffRoadNonTaxable,
-            "biodiesel_blend_off_road_non_taxable" => FuelType.BiodieselBlendOffRoadNonTaxable,
-            "racing_fuel" => FuelType.RacingFuel,
-            "mid_or_plus_2_ethanol_10_blend" => FuelType.MidOrPlus2Ethanol10Blend,
-            "premium_or_super_2_ethanol_10_blend" => FuelType.PremiumOrSuper2Ethanol10Blend,
-            "mid_or_plus_ethanol_2_15_blend" => FuelType.MidOrPlusEthanol2_15Blend,
-            "premium_or_super_ethanol_2_15_blend" => FuelType.PremiumOrSuperEthanol2_15Blend,
+            "regular" => PurchaseDetailsFleetFuelType.Regular,
+            "mid_or_plus" => PurchaseDetailsFleetFuelType.MidOrPlus,
+            "premium_or_super" => PurchaseDetailsFleetFuelType.PremiumOrSuper,
+            "mid_or_plus_2" => PurchaseDetailsFleetFuelType.MidOrPlus2,
+            "premium_or_super_2" => PurchaseDetailsFleetFuelType.PremiumOrSuper2,
+            "regular_ethanol_5_blend_non_us" =>
+                PurchaseDetailsFleetFuelType.RegularEthanol5BlendNonUs,
+            "mid_or_plus_ethanol_5_blend_non_us" =>
+                PurchaseDetailsFleetFuelType.MidOrPlusEthanol5BlendNonUs,
+            "premium_or_super_ethanol_5_blend_non_us" =>
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol5BlendNonUs,
+            "ethanol_7_7_blend" => PurchaseDetailsFleetFuelType.Ethanol7_7Blend,
+            "mid_or_plus_2_ethanol_5_blend_non_us" =>
+                PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol5BlendNonUs,
+            "green_gasoline_regular" => PurchaseDetailsFleetFuelType.GreenGasolineRegular,
+            "green_gasoline_mid_or_plus" => PurchaseDetailsFleetFuelType.GreenGasolineMidOrPlus,
+            "green_gasoline_premium_or_super" =>
+                PurchaseDetailsFleetFuelType.GreenGasolinePremiumOrSuper,
+            "regular_diesel_2" => PurchaseDetailsFleetFuelType.RegularDiesel2,
+            "premium_diesel_2" => PurchaseDetailsFleetFuelType.PremiumDiesel2,
+            "regular_diesel_1" => PurchaseDetailsFleetFuelType.RegularDiesel1,
+            "compressed_natural_gas" => PurchaseDetailsFleetFuelType.CompressedNaturalGas,
+            "liquid_propane_gas" => PurchaseDetailsFleetFuelType.LiquidPropaneGas,
+            "liquid_natural_gas" => PurchaseDetailsFleetFuelType.LiquidNaturalGas,
+            "e85" => PurchaseDetailsFleetFuelType.E85,
+            "regular_reformulated" => PurchaseDetailsFleetFuelType.RegularReformulated,
+            "mid_or_plus_reformulated" => PurchaseDetailsFleetFuelType.MidOrPlusReformulated,
+            "premium_or_super_reformulated" =>
+                PurchaseDetailsFleetFuelType.PremiumOrSuperReformulated,
+            "mid_or_plus_2_reformulated" => PurchaseDetailsFleetFuelType.MidOrPlus2Reformulated,
+            "premium_or_super_2_reformulated" =>
+                PurchaseDetailsFleetFuelType.PremiumOrSuper2Reformulated,
+            "diesel_off_road_1_2_non_taxable" =>
+                PurchaseDetailsFleetFuelType.DieselOffRoad1_2NonTaxable,
+            "diesel_off_road_non_taxable" => PurchaseDetailsFleetFuelType.DieselOffRoadNonTaxable,
+            "biodiesel_blend_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlendOffRoadNonTaxable,
+            "racing_fuel" => PurchaseDetailsFleetFuelType.RacingFuel,
+            "mid_or_plus_2_ethanol_10_blend" =>
+                PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol10Blend,
+            "premium_or_super_2_ethanol_10_blend" =>
+                PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol10Blend,
+            "mid_or_plus_ethanol_2_15_blend" =>
+                PurchaseDetailsFleetFuelType.MidOrPlusEthanol2_15Blend,
+            "premium_or_super_ethanol_2_15_blend" =>
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol2_15Blend,
             "premium_or_super_2_ethanol_5_blend_non_us" =>
-                FuelType.PremiumOrSuper2Ethanol5BlendNonUs,
-            "regular_ethanol_10_blend" => FuelType.RegularEthanol10Blend,
-            "mid_or_plus_ethanol_10_blend" => FuelType.MidOrPlusEthanol10Blend,
-            "premium_or_super_ethanol_10_blend" => FuelType.PremiumOrSuperEthanol10Blend,
-            "b2_diesel_blend_2_biodiesel" => FuelType.B2DieselBlend2Biodiesel,
-            "b5_diesel_blend_5_biodiesel" => FuelType.B5DieselBlend5Biodiesel,
-            "b10_diesel_blend_10_biodiesel" => FuelType.B10DieselBlend10Biodiesel,
-            "b11_diesel_blend_11_biodiesel" => FuelType.B11DieselBlend11Biodiesel,
-            "b15_diesel_blend_15_biodiesel" => FuelType.B15DieselBlend15Biodiesel,
-            "b20_diesel_blend_20_biodiesel" => FuelType.B20DieselBlend20Biodiesel,
-            "b100_diesel_blend_100_biodiesel" => FuelType.B100DieselBlend100Biodiesel,
-            "b1_diesel_blend_1_biodiesel" => FuelType.B1DieselBlend1Biodiesel,
-            "additized_diesel_2" => FuelType.AdditizedDiesel2,
-            "additized_diesel_3" => FuelType.AdditizedDiesel3,
-            "b7_diesel_blend_7_biodiesel_non_us" => FuelType.B7DieselBlend7BiodieselNonUs,
+                PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol5BlendNonUs,
+            "regular_ethanol_10_blend" => PurchaseDetailsFleetFuelType.RegularEthanol10Blend,
+            "mid_or_plus_ethanol_10_blend" => PurchaseDetailsFleetFuelType.MidOrPlusEthanol10Blend,
+            "premium_or_super_ethanol_10_blend" =>
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol10Blend,
+            "b2_diesel_blend_2_biodiesel" => PurchaseDetailsFleetFuelType.B2DieselBlend2Biodiesel,
+            "b5_diesel_blend_5_biodiesel" => PurchaseDetailsFleetFuelType.B5DieselBlend5Biodiesel,
+            "b10_diesel_blend_10_biodiesel" =>
+                PurchaseDetailsFleetFuelType.B10DieselBlend10Biodiesel,
+            "b11_diesel_blend_11_biodiesel" =>
+                PurchaseDetailsFleetFuelType.B11DieselBlend11Biodiesel,
+            "b15_diesel_blend_15_biodiesel" =>
+                PurchaseDetailsFleetFuelType.B15DieselBlend15Biodiesel,
+            "b20_diesel_blend_20_biodiesel" =>
+                PurchaseDetailsFleetFuelType.B20DieselBlend20Biodiesel,
+            "b100_diesel_blend_100_biodiesel" =>
+                PurchaseDetailsFleetFuelType.B100DieselBlend100Biodiesel,
+            "b1_diesel_blend_1_biodiesel" => PurchaseDetailsFleetFuelType.B1DieselBlend1Biodiesel,
+            "additized_diesel_2" => PurchaseDetailsFleetFuelType.AdditizedDiesel2,
+            "additized_diesel_3" => PurchaseDetailsFleetFuelType.AdditizedDiesel3,
+            "b7_diesel_blend_7_biodiesel_non_us" =>
+                PurchaseDetailsFleetFuelType.B7DieselBlend7BiodieselNonUs,
             "b7_premium_diesel_blend_7_biodiesel_non_us" =>
-                FuelType.B7PremiumDieselBlend7BiodieselNonUs,
-            "renewable_diesel_r95_or_greater" => FuelType.RenewableDieselR95OrGreater,
-            "renewable_diesel_biodiesel_6_to_20" => FuelType.RenewableDieselBiodiesel6To20,
-            "diesel_exhaust_fluid_pump" => FuelType.DieselExhaustFluidPump,
-            "premium_diesel_1" => FuelType.PremiumDiesel1,
-            "regular_ethanol_15_blend" => FuelType.RegularEthanol15Blend,
-            "mid_or_plus_ethanol_15_blend" => FuelType.MidOrPlusEthanol15Blend,
-            "premium_or_super_ethanol_15_blend" => FuelType.PremiumOrSuperEthanol15Blend,
+                PurchaseDetailsFleetFuelType.B7PremiumDieselBlend7BiodieselNonUs,
+            "renewable_diesel_r95_or_greater" =>
+                PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreater,
+            "renewable_diesel_biodiesel_6_to_20" =>
+                PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20,
+            "diesel_exhaust_fluid_pump" => PurchaseDetailsFleetFuelType.DieselExhaustFluidPump,
+            "premium_diesel_1" => PurchaseDetailsFleetFuelType.PremiumDiesel1,
+            "regular_ethanol_15_blend" => PurchaseDetailsFleetFuelType.RegularEthanol15Blend,
+            "mid_or_plus_ethanol_15_blend" => PurchaseDetailsFleetFuelType.MidOrPlusEthanol15Blend,
+            "premium_or_super_ethanol_15_blend" =>
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol15Blend,
             "premium_diesel_blend_less_than_20_biodiesel" =>
-                FuelType.PremiumDieselBlendLessThan20Biodiesel,
+                PurchaseDetailsFleetFuelType.PremiumDieselBlendLessThan20Biodiesel,
             "premium_diesel_blend_20_or_more_biodiesel" =>
-                FuelType.PremiumDieselBlend20OrMoreBiodiesel,
-            "b75_diesel_blend_75_biodiesel" => FuelType.B75DieselBlend75Biodiesel,
-            "b99_diesel_blend_99_biodiesel" => FuelType.B99DieselBlend99Biodiesel,
-            "reserved_for_preauthorization_use_only" => FuelType.ReservedForPreauthorizationUseOnly,
+                PurchaseDetailsFleetFuelType.PremiumDieselBlend20OrMoreBiodiesel,
+            "b75_diesel_blend_75_biodiesel" =>
+                PurchaseDetailsFleetFuelType.B75DieselBlend75Biodiesel,
+            "b99_diesel_blend_99_biodiesel" =>
+                PurchaseDetailsFleetFuelType.B99DieselBlend99Biodiesel,
+            "reserved_for_preauthorization_use_only" =>
+                PurchaseDetailsFleetFuelType.ReservedForPreauthorizationUseOnly,
             "undefined_fuel_reserved_for_proprietary_use" =>
-                FuelType.UndefinedFuelReservedForProprietaryUse,
-            "miscellaneous_fuel" => FuelType.MiscellaneousFuel,
-            "jet_fuel" => FuelType.JetFuel,
-            "aviation_fuel_regular" => FuelType.AviationFuelRegular,
-            "aviation_fuel_premium" => FuelType.AviationFuelPremium,
-            "aviation_fuel_jp8" => FuelType.AviationFuelJp8,
-            "aviation_fuel_4" => FuelType.AviationFuel4,
-            "aviation_fuel_5" => FuelType.AviationFuel5,
-            "biojet_diesel" => FuelType.BiojetDiesel,
-            "aviation_biofuel_gasoline" => FuelType.AviationBiofuelGasoline,
+                PurchaseDetailsFleetFuelType.UndefinedFuelReservedForProprietaryUse,
+            "miscellaneous_fuel" => PurchaseDetailsFleetFuelType.MiscellaneousFuel,
+            "jet_fuel" => PurchaseDetailsFleetFuelType.JetFuel,
+            "aviation_fuel_regular" => PurchaseDetailsFleetFuelType.AviationFuelRegular,
+            "aviation_fuel_premium" => PurchaseDetailsFleetFuelType.AviationFuelPremium,
+            "aviation_fuel_jp8" => PurchaseDetailsFleetFuelType.AviationFuelJp8,
+            "aviation_fuel_4" => PurchaseDetailsFleetFuelType.AviationFuel4,
+            "aviation_fuel_5" => PurchaseDetailsFleetFuelType.AviationFuel5,
+            "biojet_diesel" => PurchaseDetailsFleetFuelType.BiojetDiesel,
+            "aviation_biofuel_gasoline" => PurchaseDetailsFleetFuelType.AviationBiofuelGasoline,
             "undefined_aviation_fuel_reserved_for_proprietary_use" =>
-                FuelType.UndefinedAviationFuelReservedForProprietaryUse,
-            "miscellaneous_aviation_fuel" => FuelType.MiscellaneousAviationFuel,
-            "marine_fuel_1" => FuelType.MarineFuel1,
-            "marine_fuel_2" => FuelType.MarineFuel2,
-            "marine_fuel_3" => FuelType.MarineFuel3,
-            "marine_fuel_4" => FuelType.MarineFuel4,
-            "marine_fuel_5" => FuelType.MarineFuel5,
-            "marine_other" => FuelType.MarineOther,
-            "marine_diesel" => FuelType.MarineDiesel,
-            "miscellaneous_marine_fuel" => FuelType.MiscellaneousMarineFuel,
-            "kerosene_low_sulfur" => FuelType.KeroseneLowSulfur,
-            "white_gas" => FuelType.WhiteGas,
-            "heating_oil" => FuelType.HeatingOil,
-            "other_fuel_non_taxable" => FuelType.OtherFuelNonTaxable,
-            "kerosene_ultra_low_sulfur" => FuelType.KeroseneUltraLowSulfur,
-            "kerosene_low_sulfur_non_taxable" => FuelType.KeroseneLowSulfurNonTaxable,
-            "kerosene_ultra_low_sulfur_non_taxable" => FuelType.KeroseneUltraLowSulfurNonTaxable,
+                PurchaseDetailsFleetFuelType.UndefinedAviationFuelReservedForProprietaryUse,
+            "miscellaneous_aviation_fuel" => PurchaseDetailsFleetFuelType.MiscellaneousAviationFuel,
+            "marine_fuel_1" => PurchaseDetailsFleetFuelType.MarineFuel1,
+            "marine_fuel_2" => PurchaseDetailsFleetFuelType.MarineFuel2,
+            "marine_fuel_3" => PurchaseDetailsFleetFuelType.MarineFuel3,
+            "marine_fuel_4" => PurchaseDetailsFleetFuelType.MarineFuel4,
+            "marine_fuel_5" => PurchaseDetailsFleetFuelType.MarineFuel5,
+            "marine_other" => PurchaseDetailsFleetFuelType.MarineOther,
+            "marine_diesel" => PurchaseDetailsFleetFuelType.MarineDiesel,
+            "miscellaneous_marine_fuel" => PurchaseDetailsFleetFuelType.MiscellaneousMarineFuel,
+            "kerosene_low_sulfur" => PurchaseDetailsFleetFuelType.KeroseneLowSulfur,
+            "white_gas" => PurchaseDetailsFleetFuelType.WhiteGas,
+            "heating_oil" => PurchaseDetailsFleetFuelType.HeatingOil,
+            "other_fuel_non_taxable" => PurchaseDetailsFleetFuelType.OtherFuelNonTaxable,
+            "kerosene_ultra_low_sulfur" => PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfur,
+            "kerosene_low_sulfur_non_taxable" =>
+                PurchaseDetailsFleetFuelType.KeroseneLowSulfurNonTaxable,
+            "kerosene_ultra_low_sulfur_non_taxable" =>
+                PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfurNonTaxable,
             "electric_vehicle_charging_level_1_110_volt" =>
-                FuelType.ElectricVehicleChargingLevel1_110Volt,
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel1_110Volt,
             "electric_vehicle_charging_level_2_240_volt" =>
-                FuelType.ElectricVehicleChargingLevel2_240Volt,
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel2_240Volt,
             "electric_vehicle_charging_level_3_480_volt" =>
-                FuelType.ElectricVehicleChargingLevel3_480Volt,
-            "biodiesel_blend_2_off_road_non_taxable" => FuelType.BiodieselBlend2OffRoadNonTaxable,
-            "biodiesel_blend_5_off_road_non_taxable" => FuelType.BiodieselBlend5OffRoadNonTaxable,
-            "biodiesel_blend_10_off_road_non_taxable" => FuelType.BiodieselBlend10OffRoadNonTaxable,
-            "biodiesel_blend_11_off_road_non_taxable" => FuelType.BiodieselBlend11OffRoadNonTaxable,
-            "biodiesel_blend_15_off_road_non_taxable" => FuelType.BiodieselBlend15OffRoadNonTaxable,
-            "biodiesel_blend_20_off_road_non_taxable" => FuelType.BiodieselBlend20OffRoadNonTaxable,
-            "diesel_1_off_road_non_taxable" => FuelType.Diesel1OffRoadNonTaxable,
-            "diesel_2_off_road_non_taxable" => FuelType.Diesel2OffRoadNonTaxable,
-            "diesel_1_premium_off_road_non_taxable" => FuelType.Diesel1PremiumOffRoadNonTaxable,
-            "diesel_2_premium_off_road_non_taxable" => FuelType.Diesel2PremiumOffRoadNonTaxable,
-            "additive_dosage" => FuelType.AdditiveDosage,
-            "ethanol_blends_e16_to_e84" => FuelType.EthanolBlendsE16ToE84,
-            "low_octane_unleaded" => FuelType.LowOctaneUnleaded,
-            "blended_diesel_1_and_2" => FuelType.BlendedDiesel1And2,
-            "off_road_regular_non_taxable" => FuelType.OffRoadRegularNonTaxable,
-            "off_road_mid_or_plus_non_taxable" => FuelType.OffRoadMidOrPlusNonTaxable,
-            "off_road_premium_or_super_non_taxable" => FuelType.OffRoadPremiumOrSuperNonTaxable,
-            "off_road_mid_or_plus_2_non_taxable" => FuelType.OffRoadMidOrPlus2NonTaxable,
-            "off_road_premium_or_super_2_non_taxable" => FuelType.OffRoadPremiumOrSuper2NonTaxable,
-            "recreational_fuel_90_octane" => FuelType.RecreationalFuel90Octane,
-            "hydrogen_h35" => FuelType.HydrogenH35,
-            "hydrogen_h70" => FuelType.HydrogenH70,
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel3_480Volt,
+            "biodiesel_blend_2_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend2OffRoadNonTaxable,
+            "biodiesel_blend_5_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend5OffRoadNonTaxable,
+            "biodiesel_blend_10_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend10OffRoadNonTaxable,
+            "biodiesel_blend_11_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend11OffRoadNonTaxable,
+            "biodiesel_blend_15_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend15OffRoadNonTaxable,
+            "biodiesel_blend_20_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend20OffRoadNonTaxable,
+            "diesel_1_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.Diesel1OffRoadNonTaxable,
+            "diesel_2_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.Diesel2OffRoadNonTaxable,
+            "diesel_1_premium_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.Diesel1PremiumOffRoadNonTaxable,
+            "diesel_2_premium_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.Diesel2PremiumOffRoadNonTaxable,
+            "additive_dosage" => PurchaseDetailsFleetFuelType.AdditiveDosage,
+            "ethanol_blends_e16_to_e84" => PurchaseDetailsFleetFuelType.EthanolBlendsE16ToE84,
+            "low_octane_unleaded" => PurchaseDetailsFleetFuelType.LowOctaneUnleaded,
+            "blended_diesel_1_and_2" => PurchaseDetailsFleetFuelType.BlendedDiesel1And2,
+            "off_road_regular_non_taxable" => PurchaseDetailsFleetFuelType.OffRoadRegularNonTaxable,
+            "off_road_mid_or_plus_non_taxable" =>
+                PurchaseDetailsFleetFuelType.OffRoadMidOrPlusNonTaxable,
+            "off_road_premium_or_super_non_taxable" =>
+                PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuperNonTaxable,
+            "off_road_mid_or_plus_2_non_taxable" =>
+                PurchaseDetailsFleetFuelType.OffRoadMidOrPlus2NonTaxable,
+            "off_road_premium_or_super_2_non_taxable" =>
+                PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuper2NonTaxable,
+            "recreational_fuel_90_octane" => PurchaseDetailsFleetFuelType.RecreationalFuel90Octane,
+            "hydrogen_h35" => PurchaseDetailsFleetFuelType.HydrogenH35,
+            "hydrogen_h70" => PurchaseDetailsFleetFuelType.HydrogenH70,
             "renewable_diesel_r95_or_greater_off_road_non_taxable" =>
-                FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable,
-            "biodiesel_blend_1_off_road_non_taxable" => FuelType.BiodieselBlend1OffRoadNonTaxable,
-            "biodiesel_blend_75_off_road_non_taxable" => FuelType.BiodieselBlend75OffRoadNonTaxable,
-            "biodiesel_blend_99_off_road_non_taxable" => FuelType.BiodieselBlend99OffRoadNonTaxable,
+                PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable,
+            "biodiesel_blend_1_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend1OffRoadNonTaxable,
+            "biodiesel_blend_75_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend75OffRoadNonTaxable,
+            "biodiesel_blend_99_off_road_non_taxable" =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend99OffRoadNonTaxable,
             "biodiesel_blend_100_off_road_non_taxable" =>
-                FuelType.BiodieselBlend100OffRoadNonTaxable,
+                PurchaseDetailsFleetFuelType.BiodieselBlend100OffRoadNonTaxable,
             "renewable_diesel_biodiesel_6_to_20_off_road_non_taxable" =>
-                FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable,
+                PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable,
             "renewable_diesel_r25_hydrotreated_vegetable_oil_25_blend" =>
-                FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend,
+                PurchaseDetailsFleetFuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend,
             "electric_vehicle_charging_level_4_800_volt" =>
-                FuelType.ElectricVehicleChargingLevel4_800Volt,
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel4_800Volt,
             "electric_vehicle_charging_level_5_megawatt" =>
-                FuelType.ElectricVehicleChargingLevel5Megawatt,
-            "hydrotreated_vegetable_oil_100" => FuelType.HydrotreatedVegetableOil100,
-            "bio_compressed_natural_gas" => FuelType.BioCompressedNaturalGas,
-            "miscellaneous_other_fuel" => FuelType.MiscellaneousOtherFuel,
-            _ => (FuelType)(-1),
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel5Megawatt,
+            "hydrotreated_vegetable_oil_100" =>
+                PurchaseDetailsFleetFuelType.HydrotreatedVegetableOil100,
+            "bio_compressed_natural_gas" => PurchaseDetailsFleetFuelType.BioCompressedNaturalGas,
+            "miscellaneous_other_fuel" => PurchaseDetailsFleetFuelType.MiscellaneousOtherFuel,
+            _ => (PurchaseDetailsFleetFuelType)(-1),
         };
     }
 
-    public override void Write(Utf8JsonWriter writer, FuelType value, JsonSerializerOptions options)
+    public override void Write(
+        Utf8JsonWriter writer,
+        PurchaseDetailsFleetFuelType value,
+        JsonSerializerOptions options
+    )
     {
         JsonSerializer.Serialize(
             writer,
             value switch
             {
-                FuelType.Regular => "regular",
-                FuelType.MidOrPlus => "mid_or_plus",
-                FuelType.PremiumOrSuper => "premium_or_super",
-                FuelType.MidOrPlus2 => "mid_or_plus_2",
-                FuelType.PremiumOrSuper2 => "premium_or_super_2",
-                FuelType.RegularEthanol5BlendNonUs => "regular_ethanol_5_blend_non_us",
-                FuelType.MidOrPlusEthanol5BlendNonUs => "mid_or_plus_ethanol_5_blend_non_us",
-                FuelType.PremiumOrSuperEthanol5BlendNonUs =>
+                PurchaseDetailsFleetFuelType.Regular => "regular",
+                PurchaseDetailsFleetFuelType.MidOrPlus => "mid_or_plus",
+                PurchaseDetailsFleetFuelType.PremiumOrSuper => "premium_or_super",
+                PurchaseDetailsFleetFuelType.MidOrPlus2 => "mid_or_plus_2",
+                PurchaseDetailsFleetFuelType.PremiumOrSuper2 => "premium_or_super_2",
+                PurchaseDetailsFleetFuelType.RegularEthanol5BlendNonUs =>
+                    "regular_ethanol_5_blend_non_us",
+                PurchaseDetailsFleetFuelType.MidOrPlusEthanol5BlendNonUs =>
+                    "mid_or_plus_ethanol_5_blend_non_us",
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol5BlendNonUs =>
                     "premium_or_super_ethanol_5_blend_non_us",
-                FuelType.Ethanol7_7Blend => "ethanol_7_7_blend",
-                FuelType.MidOrPlus2Ethanol5BlendNonUs => "mid_or_plus_2_ethanol_5_blend_non_us",
-                FuelType.GreenGasolineRegular => "green_gasoline_regular",
-                FuelType.GreenGasolineMidOrPlus => "green_gasoline_mid_or_plus",
-                FuelType.GreenGasolinePremiumOrSuper => "green_gasoline_premium_or_super",
-                FuelType.RegularDiesel2 => "regular_diesel_2",
-                FuelType.PremiumDiesel2 => "premium_diesel_2",
-                FuelType.RegularDiesel1 => "regular_diesel_1",
-                FuelType.CompressedNaturalGas => "compressed_natural_gas",
-                FuelType.LiquidPropaneGas => "liquid_propane_gas",
-                FuelType.LiquidNaturalGas => "liquid_natural_gas",
-                FuelType.E85 => "e85",
-                FuelType.RegularReformulated => "regular_reformulated",
-                FuelType.MidOrPlusReformulated => "mid_or_plus_reformulated",
-                FuelType.PremiumOrSuperReformulated => "premium_or_super_reformulated",
-                FuelType.MidOrPlus2Reformulated => "mid_or_plus_2_reformulated",
-                FuelType.PremiumOrSuper2Reformulated => "premium_or_super_2_reformulated",
-                FuelType.DieselOffRoad1_2NonTaxable => "diesel_off_road_1_2_non_taxable",
-                FuelType.DieselOffRoadNonTaxable => "diesel_off_road_non_taxable",
-                FuelType.BiodieselBlendOffRoadNonTaxable => "biodiesel_blend_off_road_non_taxable",
-                FuelType.RacingFuel => "racing_fuel",
-                FuelType.MidOrPlus2Ethanol10Blend => "mid_or_plus_2_ethanol_10_blend",
-                FuelType.PremiumOrSuper2Ethanol10Blend => "premium_or_super_2_ethanol_10_blend",
-                FuelType.MidOrPlusEthanol2_15Blend => "mid_or_plus_ethanol_2_15_blend",
-                FuelType.PremiumOrSuperEthanol2_15Blend => "premium_or_super_ethanol_2_15_blend",
-                FuelType.PremiumOrSuper2Ethanol5BlendNonUs =>
+                PurchaseDetailsFleetFuelType.Ethanol7_7Blend => "ethanol_7_7_blend",
+                PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol5BlendNonUs =>
+                    "mid_or_plus_2_ethanol_5_blend_non_us",
+                PurchaseDetailsFleetFuelType.GreenGasolineRegular => "green_gasoline_regular",
+                PurchaseDetailsFleetFuelType.GreenGasolineMidOrPlus => "green_gasoline_mid_or_plus",
+                PurchaseDetailsFleetFuelType.GreenGasolinePremiumOrSuper =>
+                    "green_gasoline_premium_or_super",
+                PurchaseDetailsFleetFuelType.RegularDiesel2 => "regular_diesel_2",
+                PurchaseDetailsFleetFuelType.PremiumDiesel2 => "premium_diesel_2",
+                PurchaseDetailsFleetFuelType.RegularDiesel1 => "regular_diesel_1",
+                PurchaseDetailsFleetFuelType.CompressedNaturalGas => "compressed_natural_gas",
+                PurchaseDetailsFleetFuelType.LiquidPropaneGas => "liquid_propane_gas",
+                PurchaseDetailsFleetFuelType.LiquidNaturalGas => "liquid_natural_gas",
+                PurchaseDetailsFleetFuelType.E85 => "e85",
+                PurchaseDetailsFleetFuelType.RegularReformulated => "regular_reformulated",
+                PurchaseDetailsFleetFuelType.MidOrPlusReformulated => "mid_or_plus_reformulated",
+                PurchaseDetailsFleetFuelType.PremiumOrSuperReformulated =>
+                    "premium_or_super_reformulated",
+                PurchaseDetailsFleetFuelType.MidOrPlus2Reformulated => "mid_or_plus_2_reformulated",
+                PurchaseDetailsFleetFuelType.PremiumOrSuper2Reformulated =>
+                    "premium_or_super_2_reformulated",
+                PurchaseDetailsFleetFuelType.DieselOffRoad1_2NonTaxable =>
+                    "diesel_off_road_1_2_non_taxable",
+                PurchaseDetailsFleetFuelType.DieselOffRoadNonTaxable =>
+                    "diesel_off_road_non_taxable",
+                PurchaseDetailsFleetFuelType.BiodieselBlendOffRoadNonTaxable =>
+                    "biodiesel_blend_off_road_non_taxable",
+                PurchaseDetailsFleetFuelType.RacingFuel => "racing_fuel",
+                PurchaseDetailsFleetFuelType.MidOrPlus2Ethanol10Blend =>
+                    "mid_or_plus_2_ethanol_10_blend",
+                PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol10Blend =>
+                    "premium_or_super_2_ethanol_10_blend",
+                PurchaseDetailsFleetFuelType.MidOrPlusEthanol2_15Blend =>
+                    "mid_or_plus_ethanol_2_15_blend",
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol2_15Blend =>
+                    "premium_or_super_ethanol_2_15_blend",
+                PurchaseDetailsFleetFuelType.PremiumOrSuper2Ethanol5BlendNonUs =>
                     "premium_or_super_2_ethanol_5_blend_non_us",
-                FuelType.RegularEthanol10Blend => "regular_ethanol_10_blend",
-                FuelType.MidOrPlusEthanol10Blend => "mid_or_plus_ethanol_10_blend",
-                FuelType.PremiumOrSuperEthanol10Blend => "premium_or_super_ethanol_10_blend",
-                FuelType.B2DieselBlend2Biodiesel => "b2_diesel_blend_2_biodiesel",
-                FuelType.B5DieselBlend5Biodiesel => "b5_diesel_blend_5_biodiesel",
-                FuelType.B10DieselBlend10Biodiesel => "b10_diesel_blend_10_biodiesel",
-                FuelType.B11DieselBlend11Biodiesel => "b11_diesel_blend_11_biodiesel",
-                FuelType.B15DieselBlend15Biodiesel => "b15_diesel_blend_15_biodiesel",
-                FuelType.B20DieselBlend20Biodiesel => "b20_diesel_blend_20_biodiesel",
-                FuelType.B100DieselBlend100Biodiesel => "b100_diesel_blend_100_biodiesel",
-                FuelType.B1DieselBlend1Biodiesel => "b1_diesel_blend_1_biodiesel",
-                FuelType.AdditizedDiesel2 => "additized_diesel_2",
-                FuelType.AdditizedDiesel3 => "additized_diesel_3",
-                FuelType.B7DieselBlend7BiodieselNonUs => "b7_diesel_blend_7_biodiesel_non_us",
-                FuelType.B7PremiumDieselBlend7BiodieselNonUs =>
+                PurchaseDetailsFleetFuelType.RegularEthanol10Blend => "regular_ethanol_10_blend",
+                PurchaseDetailsFleetFuelType.MidOrPlusEthanol10Blend =>
+                    "mid_or_plus_ethanol_10_blend",
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol10Blend =>
+                    "premium_or_super_ethanol_10_blend",
+                PurchaseDetailsFleetFuelType.B2DieselBlend2Biodiesel =>
+                    "b2_diesel_blend_2_biodiesel",
+                PurchaseDetailsFleetFuelType.B5DieselBlend5Biodiesel =>
+                    "b5_diesel_blend_5_biodiesel",
+                PurchaseDetailsFleetFuelType.B10DieselBlend10Biodiesel =>
+                    "b10_diesel_blend_10_biodiesel",
+                PurchaseDetailsFleetFuelType.B11DieselBlend11Biodiesel =>
+                    "b11_diesel_blend_11_biodiesel",
+                PurchaseDetailsFleetFuelType.B15DieselBlend15Biodiesel =>
+                    "b15_diesel_blend_15_biodiesel",
+                PurchaseDetailsFleetFuelType.B20DieselBlend20Biodiesel =>
+                    "b20_diesel_blend_20_biodiesel",
+                PurchaseDetailsFleetFuelType.B100DieselBlend100Biodiesel =>
+                    "b100_diesel_blend_100_biodiesel",
+                PurchaseDetailsFleetFuelType.B1DieselBlend1Biodiesel =>
+                    "b1_diesel_blend_1_biodiesel",
+                PurchaseDetailsFleetFuelType.AdditizedDiesel2 => "additized_diesel_2",
+                PurchaseDetailsFleetFuelType.AdditizedDiesel3 => "additized_diesel_3",
+                PurchaseDetailsFleetFuelType.B7DieselBlend7BiodieselNonUs =>
+                    "b7_diesel_blend_7_biodiesel_non_us",
+                PurchaseDetailsFleetFuelType.B7PremiumDieselBlend7BiodieselNonUs =>
                     "b7_premium_diesel_blend_7_biodiesel_non_us",
-                FuelType.RenewableDieselR95OrGreater => "renewable_diesel_r95_or_greater",
-                FuelType.RenewableDieselBiodiesel6To20 => "renewable_diesel_biodiesel_6_to_20",
-                FuelType.DieselExhaustFluidPump => "diesel_exhaust_fluid_pump",
-                FuelType.PremiumDiesel1 => "premium_diesel_1",
-                FuelType.RegularEthanol15Blend => "regular_ethanol_15_blend",
-                FuelType.MidOrPlusEthanol15Blend => "mid_or_plus_ethanol_15_blend",
-                FuelType.PremiumOrSuperEthanol15Blend => "premium_or_super_ethanol_15_blend",
-                FuelType.PremiumDieselBlendLessThan20Biodiesel =>
+                PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreater =>
+                    "renewable_diesel_r95_or_greater",
+                PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20 =>
+                    "renewable_diesel_biodiesel_6_to_20",
+                PurchaseDetailsFleetFuelType.DieselExhaustFluidPump => "diesel_exhaust_fluid_pump",
+                PurchaseDetailsFleetFuelType.PremiumDiesel1 => "premium_diesel_1",
+                PurchaseDetailsFleetFuelType.RegularEthanol15Blend => "regular_ethanol_15_blend",
+                PurchaseDetailsFleetFuelType.MidOrPlusEthanol15Blend =>
+                    "mid_or_plus_ethanol_15_blend",
+                PurchaseDetailsFleetFuelType.PremiumOrSuperEthanol15Blend =>
+                    "premium_or_super_ethanol_15_blend",
+                PurchaseDetailsFleetFuelType.PremiumDieselBlendLessThan20Biodiesel =>
                     "premium_diesel_blend_less_than_20_biodiesel",
-                FuelType.PremiumDieselBlend20OrMoreBiodiesel =>
+                PurchaseDetailsFleetFuelType.PremiumDieselBlend20OrMoreBiodiesel =>
                     "premium_diesel_blend_20_or_more_biodiesel",
-                FuelType.B75DieselBlend75Biodiesel => "b75_diesel_blend_75_biodiesel",
-                FuelType.B99DieselBlend99Biodiesel => "b99_diesel_blend_99_biodiesel",
-                FuelType.ReservedForPreauthorizationUseOnly =>
+                PurchaseDetailsFleetFuelType.B75DieselBlend75Biodiesel =>
+                    "b75_diesel_blend_75_biodiesel",
+                PurchaseDetailsFleetFuelType.B99DieselBlend99Biodiesel =>
+                    "b99_diesel_blend_99_biodiesel",
+                PurchaseDetailsFleetFuelType.ReservedForPreauthorizationUseOnly =>
                     "reserved_for_preauthorization_use_only",
-                FuelType.UndefinedFuelReservedForProprietaryUse =>
+                PurchaseDetailsFleetFuelType.UndefinedFuelReservedForProprietaryUse =>
                     "undefined_fuel_reserved_for_proprietary_use",
-                FuelType.MiscellaneousFuel => "miscellaneous_fuel",
-                FuelType.JetFuel => "jet_fuel",
-                FuelType.AviationFuelRegular => "aviation_fuel_regular",
-                FuelType.AviationFuelPremium => "aviation_fuel_premium",
-                FuelType.AviationFuelJp8 => "aviation_fuel_jp8",
-                FuelType.AviationFuel4 => "aviation_fuel_4",
-                FuelType.AviationFuel5 => "aviation_fuel_5",
-                FuelType.BiojetDiesel => "biojet_diesel",
-                FuelType.AviationBiofuelGasoline => "aviation_biofuel_gasoline",
-                FuelType.UndefinedAviationFuelReservedForProprietaryUse =>
+                PurchaseDetailsFleetFuelType.MiscellaneousFuel => "miscellaneous_fuel",
+                PurchaseDetailsFleetFuelType.JetFuel => "jet_fuel",
+                PurchaseDetailsFleetFuelType.AviationFuelRegular => "aviation_fuel_regular",
+                PurchaseDetailsFleetFuelType.AviationFuelPremium => "aviation_fuel_premium",
+                PurchaseDetailsFleetFuelType.AviationFuelJp8 => "aviation_fuel_jp8",
+                PurchaseDetailsFleetFuelType.AviationFuel4 => "aviation_fuel_4",
+                PurchaseDetailsFleetFuelType.AviationFuel5 => "aviation_fuel_5",
+                PurchaseDetailsFleetFuelType.BiojetDiesel => "biojet_diesel",
+                PurchaseDetailsFleetFuelType.AviationBiofuelGasoline => "aviation_biofuel_gasoline",
+                PurchaseDetailsFleetFuelType.UndefinedAviationFuelReservedForProprietaryUse =>
                     "undefined_aviation_fuel_reserved_for_proprietary_use",
-                FuelType.MiscellaneousAviationFuel => "miscellaneous_aviation_fuel",
-                FuelType.MarineFuel1 => "marine_fuel_1",
-                FuelType.MarineFuel2 => "marine_fuel_2",
-                FuelType.MarineFuel3 => "marine_fuel_3",
-                FuelType.MarineFuel4 => "marine_fuel_4",
-                FuelType.MarineFuel5 => "marine_fuel_5",
-                FuelType.MarineOther => "marine_other",
-                FuelType.MarineDiesel => "marine_diesel",
-                FuelType.MiscellaneousMarineFuel => "miscellaneous_marine_fuel",
-                FuelType.KeroseneLowSulfur => "kerosene_low_sulfur",
-                FuelType.WhiteGas => "white_gas",
-                FuelType.HeatingOil => "heating_oil",
-                FuelType.OtherFuelNonTaxable => "other_fuel_non_taxable",
-                FuelType.KeroseneUltraLowSulfur => "kerosene_ultra_low_sulfur",
-                FuelType.KeroseneLowSulfurNonTaxable => "kerosene_low_sulfur_non_taxable",
-                FuelType.KeroseneUltraLowSulfurNonTaxable =>
+                PurchaseDetailsFleetFuelType.MiscellaneousAviationFuel =>
+                    "miscellaneous_aviation_fuel",
+                PurchaseDetailsFleetFuelType.MarineFuel1 => "marine_fuel_1",
+                PurchaseDetailsFleetFuelType.MarineFuel2 => "marine_fuel_2",
+                PurchaseDetailsFleetFuelType.MarineFuel3 => "marine_fuel_3",
+                PurchaseDetailsFleetFuelType.MarineFuel4 => "marine_fuel_4",
+                PurchaseDetailsFleetFuelType.MarineFuel5 => "marine_fuel_5",
+                PurchaseDetailsFleetFuelType.MarineOther => "marine_other",
+                PurchaseDetailsFleetFuelType.MarineDiesel => "marine_diesel",
+                PurchaseDetailsFleetFuelType.MiscellaneousMarineFuel => "miscellaneous_marine_fuel",
+                PurchaseDetailsFleetFuelType.KeroseneLowSulfur => "kerosene_low_sulfur",
+                PurchaseDetailsFleetFuelType.WhiteGas => "white_gas",
+                PurchaseDetailsFleetFuelType.HeatingOil => "heating_oil",
+                PurchaseDetailsFleetFuelType.OtherFuelNonTaxable => "other_fuel_non_taxable",
+                PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfur => "kerosene_ultra_low_sulfur",
+                PurchaseDetailsFleetFuelType.KeroseneLowSulfurNonTaxable =>
+                    "kerosene_low_sulfur_non_taxable",
+                PurchaseDetailsFleetFuelType.KeroseneUltraLowSulfurNonTaxable =>
                     "kerosene_ultra_low_sulfur_non_taxable",
-                FuelType.ElectricVehicleChargingLevel1_110Volt =>
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel1_110Volt =>
                     "electric_vehicle_charging_level_1_110_volt",
-                FuelType.ElectricVehicleChargingLevel2_240Volt =>
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel2_240Volt =>
                     "electric_vehicle_charging_level_2_240_volt",
-                FuelType.ElectricVehicleChargingLevel3_480Volt =>
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel3_480Volt =>
                     "electric_vehicle_charging_level_3_480_volt",
-                FuelType.BiodieselBlend2OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend2OffRoadNonTaxable =>
                     "biodiesel_blend_2_off_road_non_taxable",
-                FuelType.BiodieselBlend5OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend5OffRoadNonTaxable =>
                     "biodiesel_blend_5_off_road_non_taxable",
-                FuelType.BiodieselBlend10OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend10OffRoadNonTaxable =>
                     "biodiesel_blend_10_off_road_non_taxable",
-                FuelType.BiodieselBlend11OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend11OffRoadNonTaxable =>
                     "biodiesel_blend_11_off_road_non_taxable",
-                FuelType.BiodieselBlend15OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend15OffRoadNonTaxable =>
                     "biodiesel_blend_15_off_road_non_taxable",
-                FuelType.BiodieselBlend20OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend20OffRoadNonTaxable =>
                     "biodiesel_blend_20_off_road_non_taxable",
-                FuelType.Diesel1OffRoadNonTaxable => "diesel_1_off_road_non_taxable",
-                FuelType.Diesel2OffRoadNonTaxable => "diesel_2_off_road_non_taxable",
-                FuelType.Diesel1PremiumOffRoadNonTaxable => "diesel_1_premium_off_road_non_taxable",
-                FuelType.Diesel2PremiumOffRoadNonTaxable => "diesel_2_premium_off_road_non_taxable",
-                FuelType.AdditiveDosage => "additive_dosage",
-                FuelType.EthanolBlendsE16ToE84 => "ethanol_blends_e16_to_e84",
-                FuelType.LowOctaneUnleaded => "low_octane_unleaded",
-                FuelType.BlendedDiesel1And2 => "blended_diesel_1_and_2",
-                FuelType.OffRoadRegularNonTaxable => "off_road_regular_non_taxable",
-                FuelType.OffRoadMidOrPlusNonTaxable => "off_road_mid_or_plus_non_taxable",
-                FuelType.OffRoadPremiumOrSuperNonTaxable => "off_road_premium_or_super_non_taxable",
-                FuelType.OffRoadMidOrPlus2NonTaxable => "off_road_mid_or_plus_2_non_taxable",
-                FuelType.OffRoadPremiumOrSuper2NonTaxable =>
+                PurchaseDetailsFleetFuelType.Diesel1OffRoadNonTaxable =>
+                    "diesel_1_off_road_non_taxable",
+                PurchaseDetailsFleetFuelType.Diesel2OffRoadNonTaxable =>
+                    "diesel_2_off_road_non_taxable",
+                PurchaseDetailsFleetFuelType.Diesel1PremiumOffRoadNonTaxable =>
+                    "diesel_1_premium_off_road_non_taxable",
+                PurchaseDetailsFleetFuelType.Diesel2PremiumOffRoadNonTaxable =>
+                    "diesel_2_premium_off_road_non_taxable",
+                PurchaseDetailsFleetFuelType.AdditiveDosage => "additive_dosage",
+                PurchaseDetailsFleetFuelType.EthanolBlendsE16ToE84 => "ethanol_blends_e16_to_e84",
+                PurchaseDetailsFleetFuelType.LowOctaneUnleaded => "low_octane_unleaded",
+                PurchaseDetailsFleetFuelType.BlendedDiesel1And2 => "blended_diesel_1_and_2",
+                PurchaseDetailsFleetFuelType.OffRoadRegularNonTaxable =>
+                    "off_road_regular_non_taxable",
+                PurchaseDetailsFleetFuelType.OffRoadMidOrPlusNonTaxable =>
+                    "off_road_mid_or_plus_non_taxable",
+                PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuperNonTaxable =>
+                    "off_road_premium_or_super_non_taxable",
+                PurchaseDetailsFleetFuelType.OffRoadMidOrPlus2NonTaxable =>
+                    "off_road_mid_or_plus_2_non_taxable",
+                PurchaseDetailsFleetFuelType.OffRoadPremiumOrSuper2NonTaxable =>
                     "off_road_premium_or_super_2_non_taxable",
-                FuelType.RecreationalFuel90Octane => "recreational_fuel_90_octane",
-                FuelType.HydrogenH35 => "hydrogen_h35",
-                FuelType.HydrogenH70 => "hydrogen_h70",
-                FuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.RecreationalFuel90Octane =>
+                    "recreational_fuel_90_octane",
+                PurchaseDetailsFleetFuelType.HydrogenH35 => "hydrogen_h35",
+                PurchaseDetailsFleetFuelType.HydrogenH70 => "hydrogen_h70",
+                PurchaseDetailsFleetFuelType.RenewableDieselR95OrGreaterOffRoadNonTaxable =>
                     "renewable_diesel_r95_or_greater_off_road_non_taxable",
-                FuelType.BiodieselBlend1OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend1OffRoadNonTaxable =>
                     "biodiesel_blend_1_off_road_non_taxable",
-                FuelType.BiodieselBlend75OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend75OffRoadNonTaxable =>
                     "biodiesel_blend_75_off_road_non_taxable",
-                FuelType.BiodieselBlend99OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend99OffRoadNonTaxable =>
                     "biodiesel_blend_99_off_road_non_taxable",
-                FuelType.BiodieselBlend100OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.BiodieselBlend100OffRoadNonTaxable =>
                     "biodiesel_blend_100_off_road_non_taxable",
-                FuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable =>
+                PurchaseDetailsFleetFuelType.RenewableDieselBiodiesel6To20OffRoadNonTaxable =>
                     "renewable_diesel_biodiesel_6_to_20_off_road_non_taxable",
-                FuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend =>
+                PurchaseDetailsFleetFuelType.RenewableDieselR25HydrotreatedVegetableOil25Blend =>
                     "renewable_diesel_r25_hydrotreated_vegetable_oil_25_blend",
-                FuelType.ElectricVehicleChargingLevel4_800Volt =>
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel4_800Volt =>
                     "electric_vehicle_charging_level_4_800_volt",
-                FuelType.ElectricVehicleChargingLevel5Megawatt =>
+                PurchaseDetailsFleetFuelType.ElectricVehicleChargingLevel5Megawatt =>
                     "electric_vehicle_charging_level_5_megawatt",
-                FuelType.HydrotreatedVegetableOil100 => "hydrotreated_vegetable_oil_100",
-                FuelType.BioCompressedNaturalGas => "bio_compressed_natural_gas",
-                FuelType.MiscellaneousOtherFuel => "miscellaneous_other_fuel",
+                PurchaseDetailsFleetFuelType.HydrotreatedVegetableOil100 =>
+                    "hydrotreated_vegetable_oil_100",
+                PurchaseDetailsFleetFuelType.BioCompressedNaturalGas =>
+                    "bio_compressed_natural_gas",
+                PurchaseDetailsFleetFuelType.MiscellaneousOtherFuel => "miscellaneous_other_fuel",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -25183,8 +27447,8 @@ sealed class FuelTypeConverter : JsonConverter<FuelType>
 /// <summary>
 /// The unit of measure for the fuel quantity.
 /// </summary>
-[JsonConverter(typeof(FuelUnitOfMeasureConverter))]
-public enum FuelUnitOfMeasure
+[JsonConverter(typeof(PurchaseDetailsFleetFuelUnitOfMeasureConverter))]
+public enum PurchaseDetailsFleetFuelUnitOfMeasure
 {
     /// <summary>
     /// Liter
@@ -25222,9 +27486,10 @@ public enum FuelUnitOfMeasure
     KilowattHour,
 }
 
-sealed class FuelUnitOfMeasureConverter : JsonConverter<FuelUnitOfMeasure>
+sealed class PurchaseDetailsFleetFuelUnitOfMeasureConverter
+    : JsonConverter<PurchaseDetailsFleetFuelUnitOfMeasure>
 {
-    public override FuelUnitOfMeasure Read(
+    public override PurchaseDetailsFleetFuelUnitOfMeasure Read(
         ref Utf8JsonReader reader,
         System::Type typeToConvert,
         JsonSerializerOptions options
@@ -25232,20 +27497,20 @@ sealed class FuelUnitOfMeasureConverter : JsonConverter<FuelUnitOfMeasure>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
-            "liter" => FuelUnitOfMeasure.Liter,
-            "us_gallon" => FuelUnitOfMeasure.UsGallon,
-            "imperial_gallon" => FuelUnitOfMeasure.ImperialGallon,
-            "kilogram" => FuelUnitOfMeasure.Kilogram,
-            "pound" => FuelUnitOfMeasure.Pound,
-            "charging_minutes" => FuelUnitOfMeasure.ChargingMinutes,
-            "kilowatt_hour" => FuelUnitOfMeasure.KilowattHour,
-            _ => (FuelUnitOfMeasure)(-1),
+            "liter" => PurchaseDetailsFleetFuelUnitOfMeasure.Liter,
+            "us_gallon" => PurchaseDetailsFleetFuelUnitOfMeasure.UsGallon,
+            "imperial_gallon" => PurchaseDetailsFleetFuelUnitOfMeasure.ImperialGallon,
+            "kilogram" => PurchaseDetailsFleetFuelUnitOfMeasure.Kilogram,
+            "pound" => PurchaseDetailsFleetFuelUnitOfMeasure.Pound,
+            "charging_minutes" => PurchaseDetailsFleetFuelUnitOfMeasure.ChargingMinutes,
+            "kilowatt_hour" => PurchaseDetailsFleetFuelUnitOfMeasure.KilowattHour,
+            _ => (PurchaseDetailsFleetFuelUnitOfMeasure)(-1),
         };
     }
 
     public override void Write(
         Utf8JsonWriter writer,
-        FuelUnitOfMeasure value,
+        PurchaseDetailsFleetFuelUnitOfMeasure value,
         JsonSerializerOptions options
     )
     {
@@ -25253,13 +27518,13 @@ sealed class FuelUnitOfMeasureConverter : JsonConverter<FuelUnitOfMeasure>
             writer,
             value switch
             {
-                FuelUnitOfMeasure.Liter => "liter",
-                FuelUnitOfMeasure.UsGallon => "us_gallon",
-                FuelUnitOfMeasure.ImperialGallon => "imperial_gallon",
-                FuelUnitOfMeasure.Kilogram => "kilogram",
-                FuelUnitOfMeasure.Pound => "pound",
-                FuelUnitOfMeasure.ChargingMinutes => "charging_minutes",
-                FuelUnitOfMeasure.KilowattHour => "kilowatt_hour",
+                PurchaseDetailsFleetFuelUnitOfMeasure.Liter => "liter",
+                PurchaseDetailsFleetFuelUnitOfMeasure.UsGallon => "us_gallon",
+                PurchaseDetailsFleetFuelUnitOfMeasure.ImperialGallon => "imperial_gallon",
+                PurchaseDetailsFleetFuelUnitOfMeasure.Kilogram => "kilogram",
+                PurchaseDetailsFleetFuelUnitOfMeasure.Pound => "pound",
+                PurchaseDetailsFleetFuelUnitOfMeasure.ChargingMinutes => "charging_minutes",
+                PurchaseDetailsFleetFuelUnitOfMeasure.KilowattHour => "kilowatt_hour",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -26877,8 +29142,8 @@ sealed class NonFuelProductCodeConverter : JsonConverter<NonFuelProductCode>
 /// <summary>
 /// The type of fleet purchase.
 /// </summary>
-[JsonConverter(typeof(PurchaseTypeConverter))]
-public enum PurchaseType
+[JsonConverter(typeof(PurchaseDetailsFleetPurchaseTypeConverter))]
+public enum PurchaseDetailsFleetPurchaseType
 {
     /// <summary>
     /// Fuel purchase
@@ -26901,9 +29166,10 @@ public enum PurchaseType
     FuelPurchaseWithMultipleFuelTypes,
 }
 
-sealed class PurchaseTypeConverter : JsonConverter<PurchaseType>
+sealed class PurchaseDetailsFleetPurchaseTypeConverter
+    : JsonConverter<PurchaseDetailsFleetPurchaseType>
 {
-    public override PurchaseType Read(
+    public override PurchaseDetailsFleetPurchaseType Read(
         ref Utf8JsonReader reader,
         System::Type typeToConvert,
         JsonSerializerOptions options
@@ -26911,18 +29177,18 @@ sealed class PurchaseTypeConverter : JsonConverter<PurchaseType>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
-            "fuel_purchase" => PurchaseType.FuelPurchase,
-            "non_fuel_purchase" => PurchaseType.NonFuelPurchase,
-            "fuel_and_non_fuel_purchase" => PurchaseType.FuelAndNonFuelPurchase,
+            "fuel_purchase" => PurchaseDetailsFleetPurchaseType.FuelPurchase,
+            "non_fuel_purchase" => PurchaseDetailsFleetPurchaseType.NonFuelPurchase,
+            "fuel_and_non_fuel_purchase" => PurchaseDetailsFleetPurchaseType.FuelAndNonFuelPurchase,
             "fuel_purchase_with_multiple_fuel_types" =>
-                PurchaseType.FuelPurchaseWithMultipleFuelTypes,
-            _ => (PurchaseType)(-1),
+                PurchaseDetailsFleetPurchaseType.FuelPurchaseWithMultipleFuelTypes,
+            _ => (PurchaseDetailsFleetPurchaseType)(-1),
         };
     }
 
     public override void Write(
         Utf8JsonWriter writer,
-        PurchaseType value,
+        PurchaseDetailsFleetPurchaseType value,
         JsonSerializerOptions options
     )
     {
@@ -26930,10 +29196,11 @@ sealed class PurchaseTypeConverter : JsonConverter<PurchaseType>
             writer,
             value switch
             {
-                PurchaseType.FuelPurchase => "fuel_purchase",
-                PurchaseType.NonFuelPurchase => "non_fuel_purchase",
-                PurchaseType.FuelAndNonFuelPurchase => "fuel_and_non_fuel_purchase",
-                PurchaseType.FuelPurchaseWithMultipleFuelTypes =>
+                PurchaseDetailsFleetPurchaseType.FuelPurchase => "fuel_purchase",
+                PurchaseDetailsFleetPurchaseType.NonFuelPurchase => "non_fuel_purchase",
+                PurchaseDetailsFleetPurchaseType.FuelAndNonFuelPurchase =>
+                    "fuel_and_non_fuel_purchase",
+                PurchaseDetailsFleetPurchaseType.FuelPurchaseWithMultipleFuelTypes =>
                     "fuel_purchase_with_multiple_fuel_types",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
@@ -26947,8 +29214,8 @@ sealed class PurchaseTypeConverter : JsonConverter<PurchaseType>
 /// <summary>
 /// The type of service provided.
 /// </summary>
-[JsonConverter(typeof(ServiceTypeConverter))]
-public enum ServiceType
+[JsonConverter(typeof(PurchaseDetailsFleetServiceTypeConverter))]
+public enum PurchaseDetailsFleetServiceType
 {
     /// <summary>
     /// Full service
@@ -26966,9 +29233,10 @@ public enum ServiceType
     HighSpeedDispense,
 }
 
-sealed class ServiceTypeConverter : JsonConverter<ServiceType>
+sealed class PurchaseDetailsFleetServiceTypeConverter
+    : JsonConverter<PurchaseDetailsFleetServiceType>
 {
-    public override ServiceType Read(
+    public override PurchaseDetailsFleetServiceType Read(
         ref Utf8JsonReader reader,
         System::Type typeToConvert,
         JsonSerializerOptions options
@@ -26976,16 +29244,16 @@ sealed class ServiceTypeConverter : JsonConverter<ServiceType>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
-            "full_service" => ServiceType.FullService,
-            "self_service" => ServiceType.SelfService,
-            "high_speed_dispense" => ServiceType.HighSpeedDispense,
-            _ => (ServiceType)(-1),
+            "full_service" => PurchaseDetailsFleetServiceType.FullService,
+            "self_service" => PurchaseDetailsFleetServiceType.SelfService,
+            "high_speed_dispense" => PurchaseDetailsFleetServiceType.HighSpeedDispense,
+            _ => (PurchaseDetailsFleetServiceType)(-1),
         };
     }
 
     public override void Write(
         Utf8JsonWriter writer,
-        ServiceType value,
+        PurchaseDetailsFleetServiceType value,
         JsonSerializerOptions options
     )
     {
@@ -26993,9 +29261,9 @@ sealed class ServiceTypeConverter : JsonConverter<ServiceType>
             writer,
             value switch
             {
-                ServiceType.FullService => "full_service",
-                ServiceType.SelfService => "self_service",
-                ServiceType.HighSpeedDispense => "high_speed_dispense",
+                PurchaseDetailsFleetServiceType.FullService => "full_service",
+                PurchaseDetailsFleetServiceType.SelfService => "self_service",
+                PurchaseDetailsFleetServiceType.HighSpeedDispense => "high_speed_dispense",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -39968,6 +42236,21 @@ public sealed record class CardValidationNetworkDetailsVisa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required CardValidationNetworkDetailsVisaFleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardValidationNetworkDetailsVisaFleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -40031,6 +42314,7 @@ public sealed record class CardValidationNetworkDetailsVisa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -40205,6 +42489,93 @@ sealed class CardValidationNetworkDetailsVisaElectronicCommerceIndicatorConverte
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardValidationNetworkDetailsVisaFleet,
+        CardValidationNetworkDetailsVisaFleetFromRaw
+    >)
+)]
+public sealed record class CardValidationNetworkDetailsVisaFleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public CardValidationNetworkDetailsVisaFleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardValidationNetworkDetailsVisaFleet(
+        CardValidationNetworkDetailsVisaFleet cardValidationNetworkDetailsVisaFleet
+    )
+        : base(cardValidationNetworkDetailsVisaFleet) { }
+#pragma warning restore CS8618
+
+    public CardValidationNetworkDetailsVisaFleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardValidationNetworkDetailsVisaFleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardValidationNetworkDetailsVisaFleetFromRaw.FromRawUnchecked"/>
+    public static CardValidationNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardValidationNetworkDetailsVisaFleetFromRaw
+    : IFromRawJson<CardValidationNetworkDetailsVisaFleet>
+{
+    /// <inheritdoc/>
+    public CardValidationNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardValidationNetworkDetailsVisaFleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>

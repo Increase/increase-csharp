@@ -103,6 +103,11 @@ public class PendingTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         PendingTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -329,6 +334,11 @@ public class PendingTransactionListPageResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     PendingTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -563,6 +573,11 @@ public class PendingTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         PendingTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -805,6 +820,11 @@ public class PendingTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         PendingTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -1039,6 +1059,11 @@ public class PendingTransactionListPageResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     PendingTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1273,6 +1298,11 @@ public class PendingTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         PendingTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -1508,6 +1538,11 @@ public class PendingTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         PendingTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,

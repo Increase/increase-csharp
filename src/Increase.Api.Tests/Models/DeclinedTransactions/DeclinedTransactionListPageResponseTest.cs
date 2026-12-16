@@ -82,6 +82,11 @@ public class DeclinedTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -262,6 +267,11 @@ public class DeclinedTransactionListPageResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -452,6 +462,11 @@ public class DeclinedTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -647,6 +662,11 @@ public class DeclinedTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -835,6 +855,11 @@ public class DeclinedTransactionListPageResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1025,6 +1050,11 @@ public class DeclinedTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,
@@ -1213,6 +1243,11 @@ public class DeclinedTransactionListPageResponseTest : TestBase
                                 {
                                     ElectronicCommerceIndicator =
                                         DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                    Fleet = new()
+                                    {
+                                        DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        OdometerReading = 0,
+                                    },
                                     PointOfServiceEntryMode =
                                         DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                     StandInProcessingReason = null,

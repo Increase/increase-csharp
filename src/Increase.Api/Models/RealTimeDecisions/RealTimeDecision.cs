@@ -4408,6 +4408,21 @@ public sealed record class Visa : JsonModel
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required Fleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<Fleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -4462,6 +4477,7 @@ public sealed record class Visa : JsonModel
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -4620,6 +4636,82 @@ sealed class ElectronicCommerceIndicatorConverter : JsonConverter<ElectronicComm
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<Fleet, FleetFromRaw>))]
+public sealed record class Fleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public Fleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Fleet(Fleet fleet)
+        : base(fleet) { }
+#pragma warning restore CS8618
+
+    public Fleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Fleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="FleetFromRaw.FromRawUnchecked"/>
+    public static Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class FleetFromRaw : IFromRawJson<Fleet>
+{
+    /// <inheritdoc/>
+    public Fleet FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Fleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -7935,6 +8027,23 @@ public sealed record class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisa 
     }
 
     /// <summary>
+    /// Fleet details reported by the merchant with the authorization request. The
+    /// quantity and type of fuel are not known until fueling completes and are reported
+    /// on the Card Fuel Confirmation and Card Settlement.
+    /// </summary>
+    public required RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet>(
+                "fleet"
+            );
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
     /// The method used to enter the cardholder's primary account number and card
     /// expiration date.
     /// </summary>
@@ -8007,6 +8116,7 @@ public sealed record class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisa 
     public override void Validate()
     {
         this.ElectronicCommerceIndicator?.Validate();
+        this.Fleet?.Validate();
         this.PointOfServiceEntryMode?.Validate();
         this.StandInProcessingReason?.Validate();
         this.TerminalEntryCapability?.Validate();
@@ -8191,6 +8301,97 @@ sealed class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaElectronicComme
             options
         );
     }
+}
+
+/// <summary>
+/// Fleet details reported by the merchant with the authorization request. The quantity
+/// and type of fuel are not known until fueling completes and are reported on the
+/// Card Fuel Confirmation and Card Settlement.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet,
+        RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetFromRaw
+    >)
+)]
+public sealed record class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet : JsonModel
+{
+    /// <summary>
+    /// The driver or vehicle identifier entered at the terminal.
+    /// </summary>
+    public required string? DriverOrVehicleIdentifier
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("driver_or_vehicle_identifier");
+        }
+        init { this._rawData.Set("driver_or_vehicle_identifier", value); }
+    }
+
+    /// <summary>
+    /// The odometer reading entered at the terminal.
+    /// </summary>
+    public required long? OdometerReading
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("odometer_reading");
+        }
+        init { this._rawData.Set("odometer_reading", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.DriverOrVehicleIdentifier;
+        _ = this.OdometerReading;
+    }
+
+    public RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet(
+        RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet realTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
+    )
+        : base(realTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet) { }
+#pragma warning restore CS8618
+
+    public RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet(
+        FrozenDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetFromRaw.FromRawUnchecked"/>
+    public static RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetFromRaw
+    : IFromRawJson<RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet>
+{
+    /// <inheritdoc/>
+    public RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet.FromRawUnchecked(rawData);
 }
 
 /// <summary>

@@ -83,6 +83,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -275,6 +280,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     PendingTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -473,6 +483,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 DeclinedTransactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -665,6 +680,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 PendingTransactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -873,6 +893,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1065,6 +1090,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     PendingTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1278,6 +1308,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1470,6 +1505,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     PendingTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -1676,6 +1716,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 DeclinedTransactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -1868,6 +1913,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                         {
                             ElectronicCommerceIndicator =
                                 PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                            Fleet = new()
+                            {
+                                DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                OdometerReading = 0,
+                            },
                             PointOfServiceEntryMode =
                                 PendingTransactions::PointOfServiceEntryMode.Manual,
                             StandInProcessingReason = null,
@@ -2076,6 +2126,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2268,6 +2323,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     PendingTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2474,6 +2534,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     DeclinedTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     DeclinedTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,
@@ -2666,6 +2731,11 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             {
                                 ElectronicCommerceIndicator =
                                     PendingTransactions::ElectronicCommerceIndicator.SecureElectronicCommerce,
+                                Fleet = new()
+                                {
+                                    DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    OdometerReading = 0,
+                                },
                                 PointOfServiceEntryMode =
                                     PendingTransactions::PointOfServiceEntryMode.Manual,
                                 StandInProcessingReason = null,

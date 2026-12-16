@@ -1477,6 +1477,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(FednowTransfers::RejectReasonCode.InvalidCreditorAddress)]
     [InlineData(FednowTransfers::RejectReasonCode.InvalidDebtorAddress)]
     [InlineData(FednowTransfers::RejectReasonCode.Timeout)]
+    [InlineData(FednowTransfers::RejectReasonCode.InstructedAgentSignedOff)]
     [InlineData(FednowTransfers::RejectReasonCode.ProcessingError)]
     [InlineData(FednowTransfers::RejectReasonCode.Other)]
     public void Validation_Works(FednowTransfers::RejectReasonCode rawValue)
@@ -1512,6 +1513,7 @@ public class RejectReasonCodeTest : TestBase
     [InlineData(FednowTransfers::RejectReasonCode.InvalidCreditorAddress)]
     [InlineData(FednowTransfers::RejectReasonCode.InvalidDebtorAddress)]
     [InlineData(FednowTransfers::RejectReasonCode.Timeout)]
+    [InlineData(FednowTransfers::RejectReasonCode.InstructedAgentSignedOff)]
     [InlineData(FednowTransfers::RejectReasonCode.ProcessingError)]
     [InlineData(FednowTransfers::RejectReasonCode.Other)]
     public void SerializationRoundtrip_Works(FednowTransfers::RejectReasonCode rawValue)
