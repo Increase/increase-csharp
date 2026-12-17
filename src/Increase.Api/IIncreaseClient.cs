@@ -155,6 +155,8 @@ public interface IIncreaseClient : IDisposable
 
     IRealTimeDecisionService RealTimeDecisions { get; }
 
+    ISecurityAuditLogService SecurityAuditLogs { get; }
+
     IIntrafiAccountEnrollmentService IntrafiAccountEnrollments { get; }
 
     IIntrafiBalanceService IntrafiBalances { get; }
@@ -304,6 +306,8 @@ public interface IIncreaseClientWithRawResponse : IDisposable
     IEventSubscriptionServiceWithRawResponse EventSubscriptions { get; }
 
     IRealTimeDecisionServiceWithRawResponse RealTimeDecisions { get; }
+
+    ISecurityAuditLogServiceWithRawResponse SecurityAuditLogs { get; }
 
     IIntrafiAccountEnrollmentServiceWithRawResponse IntrafiAccountEnrollments { get; }
 

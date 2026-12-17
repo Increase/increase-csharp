@@ -102,6 +102,10 @@ public class PendingTransactionTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    PendingTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -317,6 +321,10 @@ public class PendingTransactionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                PendingTransactions::NonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -557,6 +565,10 @@ public class PendingTransactionTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    PendingTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -790,6 +802,10 @@ public class PendingTransactionTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    PendingTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -1012,6 +1028,10 @@ public class PendingTransactionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                PendingTransactions::NonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -1252,6 +1272,10 @@ public class PendingTransactionTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    PendingTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -1479,6 +1503,10 @@ public class PendingTransactionTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    PendingTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -1809,6 +1837,10 @@ public class SourceTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                PendingTransactions::NonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -2013,6 +2045,7 @@ public class SourceTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -2261,6 +2294,10 @@ public class SourceTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                PendingTransactions::NonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -2477,6 +2514,10 @@ public class SourceTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                PendingTransactions::NonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -2688,6 +2729,7 @@ public class SourceTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -2939,6 +2981,10 @@ public class SourceTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                PendingTransactions::NonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -3307,6 +3353,10 @@ public class SourceTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                PendingTransactions::NonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -4254,6 +4304,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -4356,6 +4407,7 @@ public class CardAuthorizationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -4492,6 +4544,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -4604,6 +4657,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -4713,6 +4767,7 @@ public class CardAuthorizationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -4849,6 +4904,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -4955,6 +5011,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Manual,
@@ -6213,6 +6270,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6231,6 +6289,7 @@ public class NetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6257,6 +6316,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6288,6 +6348,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6313,6 +6374,7 @@ public class NetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6339,6 +6401,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6364,6 +6427,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6498,6 +6562,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6513,6 +6578,7 @@ public class VisaTest : TestBase
         PendingTransactions::Fleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -6546,6 +6612,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6572,6 +6639,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6594,6 +6662,7 @@ public class VisaTest : TestBase
         PendingTransactions::Fleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -6627,6 +6696,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6647,6 +6717,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = PendingTransactions::PointOfServiceEntryMode.Unknown,
@@ -6744,13 +6815,23 @@ public class FleetTest : TestBase
         var model = new PendingTransactions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, PendingTransactions::NonFuelProductCode>
+        > expectedNonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -6760,6 +6841,7 @@ public class FleetTest : TestBase
         var model = new PendingTransactions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -6778,6 +6860,7 @@ public class FleetTest : TestBase
         var model = new PendingTransactions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -6789,9 +6872,18 @@ public class FleetTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, PendingTransactions::NonFuelProductCode>
+        > expectedNonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -6801,6 +6893,7 @@ public class FleetTest : TestBase
         var model = new PendingTransactions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -6813,12 +6906,509 @@ public class FleetTest : TestBase
         var model = new PendingTransactions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [PendingTransactions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
         PendingTransactions::Fleet copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class NonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(PendingTransactions::NonFuelProductCode.MotorOil)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OilChange)]
+    [InlineData(PendingTransactions::NonFuelProductCode.EngineService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TransmissionService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BrakeService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Repairs)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Tires)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Batteries)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleGlass)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CarWash)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DeIcing)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(PendingTransactions::NonFuelProductCode.HangarFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LandingFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RampFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CallOutFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftRental)]
+    [InlineData(PendingTransactions::NonFuelProductCode.InstructionFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WeatherFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CharterFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CommunicationFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CargoHandling)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Avionics)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Catering)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Soda)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralDairy)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Miscellaneous)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SalesTax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Storage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftLabor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Transportation)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PilotSupplies)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftParts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Oxygen)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DeFuel)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ReService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AirportFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OvertimeFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ItBladder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SecureFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FlowFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OilFilter)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WorkOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AntiFreeze)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WasherFluid)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BrakeFluid)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TireRotation)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Lube)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Inspection)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Labor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Towing)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RoadService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleParts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AirConditioningService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ExhaustService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BodyWork)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SyntheticOil)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Lamps)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Wipers)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Hoses)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ServicePackage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleParking)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherLubricants)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleRental)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AirFilter)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FuelSystem)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SaltySnacks)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralCandy)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherDairy)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BreadPackaged)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FrozenFoods)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Wine)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Liquor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralDeli)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PreparedFoods)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DeliItems)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralLottery)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryInstant)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryOnline)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryOther)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.HomeDelivery)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPublications)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(PendingTransactions::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedB99)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedB100)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedPropane)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MarineService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MarineLabor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LaunchFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SlipRental)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Scales)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Shower)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TireRepair)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Lodging)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WashOut)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TrailerWash)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TollPayments)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Cannabidiol)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Discount)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Coupon)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SplitTender)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LocalDiscount)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Tax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CashBack)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CashBackFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Fee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        PendingTransactions::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        PendingTransactions::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(PendingTransactions::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(PendingTransactions::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Charity)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Gratuity)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BottleDeposit)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralIce)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Cigarettes)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TobaccoOther)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedJuice)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Unknown)]
+    public void Validation_Works(PendingTransactions::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, PendingTransactions::NonFuelProductCode> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, PendingTransactions::NonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(PendingTransactions::NonFuelProductCode.MotorOil)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OilChange)]
+    [InlineData(PendingTransactions::NonFuelProductCode.EngineService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TransmissionService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BrakeService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Repairs)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Tires)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Batteries)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleGlass)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CarWash)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DeIcing)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(PendingTransactions::NonFuelProductCode.HangarFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LandingFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RampFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CallOutFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftRental)]
+    [InlineData(PendingTransactions::NonFuelProductCode.InstructionFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WeatherFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CharterFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CommunicationFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CargoHandling)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Avionics)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Catering)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Soda)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralDairy)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Miscellaneous)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SalesTax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Storage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftLabor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Transportation)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PilotSupplies)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AircraftParts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Oxygen)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DeFuel)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ReService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AirportFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OvertimeFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ItBladder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SecureFees)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FlowFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OilFilter)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WorkOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AntiFreeze)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WasherFluid)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BrakeFluid)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TireRotation)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Lube)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Inspection)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Labor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Towing)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RoadService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleParts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AirConditioningService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ExhaustService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BodyWork)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SyntheticOil)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Lamps)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Wipers)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Hoses)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ServicePackage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleParking)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherLubricants)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehicleRental)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AirFilter)]
+    [InlineData(PendingTransactions::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FuelSystem)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SaltySnacks)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralCandy)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherDairy)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BreadPackaged)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FrozenFoods)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Wine)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Liquor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralDeli)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PreparedFoods)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DeliItems)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralLottery)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryInstant)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryOnline)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryOther)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.HomeDelivery)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPublications)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(PendingTransactions::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(PendingTransactions::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedB99)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedB100)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedPropane)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MarineService)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MarineLabor)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LaunchFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SlipRental)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Scales)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Shower)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TireRepair)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Lodging)]
+    [InlineData(PendingTransactions::NonFuelProductCode.WashOut)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TrailerWash)]
+    [InlineData(PendingTransactions::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TollPayments)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Cannabidiol)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Discount)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Coupon)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(PendingTransactions::NonFuelProductCode.SplitTender)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(PendingTransactions::NonFuelProductCode.LocalDiscount)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Tax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CashBack)]
+    [InlineData(PendingTransactions::NonFuelProductCode.CashBackFee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Fee)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        PendingTransactions::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        PendingTransactions::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(PendingTransactions::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(PendingTransactions::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Charity)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Gratuity)]
+    [InlineData(PendingTransactions::NonFuelProductCode.BottleDeposit)]
+    [InlineData(PendingTransactions::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralIce)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Cigarettes)]
+    [InlineData(PendingTransactions::NonFuelProductCode.TobaccoOther)]
+    [InlineData(PendingTransactions::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(PendingTransactions::NonFuelProductCode.PackagedJuice)]
+    [InlineData(PendingTransactions::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(PendingTransactions::NonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(PendingTransactions::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, PendingTransactions::NonFuelProductCode> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, PendingTransactions::NonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, PendingTransactions::NonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, PendingTransactions::NonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 

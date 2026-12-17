@@ -169,19 +169,6 @@ public sealed record class Account : JsonModel
     }
 
     /// <summary>
-    /// The Account's loan-related information, if the Account is a loan account.
-    /// </summary>
-    public required AccountLoan? Loan
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<AccountLoan>("loan");
-        }
-        init { this._rawData.Set("loan", value); }
-    }
-
-    /// <summary>
     /// The name you choose for the Account.
     /// </summary>
     public required string Name
@@ -251,7 +238,6 @@ public sealed record class Account : JsonModel
         _ = this.IdempotencyKey;
         _ = this.InformationalEntityID;
         _ = this.InterestRate;
-        this.Loan?.Validate();
         _ = this.Name;
         _ = this.ProgramID;
         this.Status.Validate();
@@ -446,173 +432,6 @@ sealed class AccountFundingConverter : JsonConverter<AccountFunding>
             {
                 AccountFunding.Loan => "loan",
                 AccountFunding.Deposits => "deposits",
-                _ => throw new IncreaseInvalidDataException(
-                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
-                ),
-            },
-            options
-        );
-    }
-}
-
-/// <summary>
-/// The Account's loan-related information, if the Account is a loan account.
-/// </summary>
-[JsonConverter(typeof(JsonModelConverter<AccountLoan, AccountLoanFromRaw>))]
-public sealed record class AccountLoan : JsonModel
-{
-    /// <summary>
-    /// The maximum amount of money that can be borrowed on the Account.
-    /// </summary>
-    public required long CreditLimit
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<long>("credit_limit");
-        }
-        init { this._rawData.Set("credit_limit", value); }
-    }
-
-    /// <summary>
-    /// The number of days after the statement date that the Account can be past
-    /// due before being considered delinquent.
-    /// </summary>
-    public required long GracePeriodDays
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<long>("grace_period_days");
-        }
-        init { this._rawData.Set("grace_period_days", value); }
-    }
-
-    /// <summary>
-    /// The date on which the loan matures.
-    /// </summary>
-    public required string? MaturityDate
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("maturity_date");
-        }
-        init { this._rawData.Set("maturity_date", value); }
-    }
-
-    /// <summary>
-    /// The day of the month on which the loan statement is generated.
-    /// </summary>
-    public required long StatementDayOfMonth
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<long>("statement_day_of_month");
-        }
-        init { this._rawData.Set("statement_day_of_month", value); }
-    }
-
-    /// <summary>
-    /// The type of payment for the loan.
-    /// </summary>
-    public required ApiEnum<string, AccountLoanStatementPaymentType> StatementPaymentType
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullClass<ApiEnum<string, AccountLoanStatementPaymentType>>(
-                "statement_payment_type"
-            );
-        }
-        init { this._rawData.Set("statement_payment_type", value); }
-    }
-
-    /// <inheritdoc/>
-    public override void Validate()
-    {
-        _ = this.CreditLimit;
-        _ = this.GracePeriodDays;
-        _ = this.MaturityDate;
-        _ = this.StatementDayOfMonth;
-        this.StatementPaymentType.Validate();
-    }
-
-    public AccountLoan() { }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    public AccountLoan(AccountLoan accountLoan)
-        : base(accountLoan) { }
-#pragma warning restore CS8618
-
-    public AccountLoan(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    AccountLoan(FrozenDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-#pragma warning restore CS8618
-
-    /// <inheritdoc cref="AccountLoanFromRaw.FromRawUnchecked"/>
-    public static AccountLoan FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-}
-
-class AccountLoanFromRaw : IFromRawJson<AccountLoan>
-{
-    /// <inheritdoc/>
-    public AccountLoan FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
-        AccountLoan.FromRawUnchecked(rawData);
-}
-
-/// <summary>
-/// The type of payment for the loan.
-/// </summary>
-[JsonConverter(typeof(AccountLoanStatementPaymentTypeConverter))]
-public enum AccountLoanStatementPaymentType
-{
-    /// <summary>
-    /// The borrower must pay the full balance of the loan at the end of the statement period.
-    /// </summary>
-    Balance,
-}
-
-sealed class AccountLoanStatementPaymentTypeConverter
-    : JsonConverter<AccountLoanStatementPaymentType>
-{
-    public override AccountLoanStatementPaymentType Read(
-        ref Utf8JsonReader reader,
-        System::Type typeToConvert,
-        JsonSerializerOptions options
-    )
-    {
-        return JsonSerializer.Deserialize<string>(ref reader, options) switch
-        {
-            "balance" => AccountLoanStatementPaymentType.Balance,
-            _ => (AccountLoanStatementPaymentType)(-1),
-        };
-    }
-
-    public override void Write(
-        Utf8JsonWriter writer,
-        AccountLoanStatementPaymentType value,
-        JsonSerializerOptions options
-    )
-    {
-        JsonSerializer.Serialize(
-            writer,
-            value switch
-            {
-                AccountLoanStatementPaymentType.Balance => "balance",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

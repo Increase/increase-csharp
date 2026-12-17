@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Text.Json;
 using Increase.Api.Core;
 using Increase.Api.Exceptions;
@@ -17,13 +18,9 @@ public class AccountCreateParamsTest : TestBase
             EntityID = "entity_n8y8tnk2p9339ti393yi",
             Funding = Funding.Loan,
             InformationalEntityID = "informational_entity_id",
-            Loan = new()
+            Loan = new Dictionary<string, JsonElement>()
             {
-                CreditLimit = 0,
-                GracePeriodDays = 0,
-                MaturityDate = "2019-12-27",
-                StatementDayOfMonth = 1,
-                StatementPaymentType = StatementPaymentType.Balance,
+                { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             ProgramID = "program_i2v2os4mwza1oetokh9i",
         };
@@ -32,13 +29,9 @@ public class AccountCreateParamsTest : TestBase
         string expectedEntityID = "entity_n8y8tnk2p9339ti393yi";
         ApiEnum<string, Funding> expectedFunding = Funding.Loan;
         string expectedInformationalEntityID = "informational_entity_id";
-        Loan expectedLoan = new()
+        Dictionary<string, JsonElement> expectedLoan = new()
         {
-            CreditLimit = 0,
-            GracePeriodDays = 0,
-            MaturityDate = "2019-12-27",
-            StatementDayOfMonth = 1,
-            StatementPaymentType = StatementPaymentType.Balance,
+            { "foo", JsonSerializer.SerializeToElement("bar") },
         };
         string expectedProgramID = "program_i2v2os4mwza1oetokh9i";
 
@@ -46,7 +39,14 @@ public class AccountCreateParamsTest : TestBase
         Assert.Equal(expectedEntityID, parameters.EntityID);
         Assert.Equal(expectedFunding, parameters.Funding);
         Assert.Equal(expectedInformationalEntityID, parameters.InformationalEntityID);
-        Assert.Equal(expectedLoan, parameters.Loan);
+        Assert.NotNull(parameters.Loan);
+        Assert.Equal(expectedLoan.Count, parameters.Loan.Count);
+        foreach (var item in expectedLoan)
+        {
+            Assert.True(parameters.Loan.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, parameters.Loan[item.Key]));
+        }
         Assert.Equal(expectedProgramID, parameters.ProgramID);
     }
 
@@ -113,13 +113,9 @@ public class AccountCreateParamsTest : TestBase
             EntityID = "entity_n8y8tnk2p9339ti393yi",
             Funding = Funding.Loan,
             InformationalEntityID = "informational_entity_id",
-            Loan = new()
+            Loan = new Dictionary<string, JsonElement>()
             {
-                CreditLimit = 0,
-                GracePeriodDays = 0,
-                MaturityDate = "2019-12-27",
-                StatementDayOfMonth = 1,
-                StatementPaymentType = StatementPaymentType.Balance,
+                { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             ProgramID = "program_i2v2os4mwza1oetokh9i",
         };
@@ -180,235 +176,6 @@ public class FundingTest : TestBase
         );
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Funding>>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(value, deserialized);
-    }
-}
-
-public class LoanTest : TestBase
-{
-    [Fact]
-    public void FieldRoundtrip_Works()
-    {
-        var model = new Loan
-        {
-            CreditLimit = 0,
-            GracePeriodDays = 0,
-            MaturityDate = "2019-12-27",
-            StatementDayOfMonth = 1,
-            StatementPaymentType = StatementPaymentType.Balance,
-        };
-
-        long expectedCreditLimit = 0;
-        long expectedGracePeriodDays = 0;
-        string expectedMaturityDate = "2019-12-27";
-        long expectedStatementDayOfMonth = 1;
-        ApiEnum<string, StatementPaymentType> expectedStatementPaymentType =
-            StatementPaymentType.Balance;
-
-        Assert.Equal(expectedCreditLimit, model.CreditLimit);
-        Assert.Equal(expectedGracePeriodDays, model.GracePeriodDays);
-        Assert.Equal(expectedMaturityDate, model.MaturityDate);
-        Assert.Equal(expectedStatementDayOfMonth, model.StatementDayOfMonth);
-        Assert.Equal(expectedStatementPaymentType, model.StatementPaymentType);
-    }
-
-    [Fact]
-    public void SerializationRoundtrip_Works()
-    {
-        var model = new Loan
-        {
-            CreditLimit = 0,
-            GracePeriodDays = 0,
-            MaturityDate = "2019-12-27",
-            StatementDayOfMonth = 1,
-            StatementPaymentType = StatementPaymentType.Balance,
-        };
-
-        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Loan>(json, ModelBase.SerializerOptions);
-
-        Assert.Equal(model, deserialized);
-    }
-
-    [Fact]
-    public void FieldRoundtripThroughSerialization_Works()
-    {
-        var model = new Loan
-        {
-            CreditLimit = 0,
-            GracePeriodDays = 0,
-            MaturityDate = "2019-12-27",
-            StatementDayOfMonth = 1,
-            StatementPaymentType = StatementPaymentType.Balance,
-        };
-
-        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Loan>(element, ModelBase.SerializerOptions);
-        Assert.NotNull(deserialized);
-
-        long expectedCreditLimit = 0;
-        long expectedGracePeriodDays = 0;
-        string expectedMaturityDate = "2019-12-27";
-        long expectedStatementDayOfMonth = 1;
-        ApiEnum<string, StatementPaymentType> expectedStatementPaymentType =
-            StatementPaymentType.Balance;
-
-        Assert.Equal(expectedCreditLimit, deserialized.CreditLimit);
-        Assert.Equal(expectedGracePeriodDays, deserialized.GracePeriodDays);
-        Assert.Equal(expectedMaturityDate, deserialized.MaturityDate);
-        Assert.Equal(expectedStatementDayOfMonth, deserialized.StatementDayOfMonth);
-        Assert.Equal(expectedStatementPaymentType, deserialized.StatementPaymentType);
-    }
-
-    [Fact]
-    public void Validation_Works()
-    {
-        var model = new Loan
-        {
-            CreditLimit = 0,
-            GracePeriodDays = 0,
-            MaturityDate = "2019-12-27",
-            StatementDayOfMonth = 1,
-            StatementPaymentType = StatementPaymentType.Balance,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new Loan { CreditLimit = 0 };
-
-        Assert.Null(model.GracePeriodDays);
-        Assert.False(model.RawData.ContainsKey("grace_period_days"));
-        Assert.Null(model.MaturityDate);
-        Assert.False(model.RawData.ContainsKey("maturity_date"));
-        Assert.Null(model.StatementDayOfMonth);
-        Assert.False(model.RawData.ContainsKey("statement_day_of_month"));
-        Assert.Null(model.StatementPaymentType);
-        Assert.False(model.RawData.ContainsKey("statement_payment_type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new Loan { CreditLimit = 0 };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new Loan
-        {
-            CreditLimit = 0,
-
-            // Null should be interpreted as omitted for these properties
-            GracePeriodDays = null,
-            MaturityDate = null,
-            StatementDayOfMonth = null,
-            StatementPaymentType = null,
-        };
-
-        Assert.Null(model.GracePeriodDays);
-        Assert.False(model.RawData.ContainsKey("grace_period_days"));
-        Assert.Null(model.MaturityDate);
-        Assert.False(model.RawData.ContainsKey("maturity_date"));
-        Assert.Null(model.StatementDayOfMonth);
-        Assert.False(model.RawData.ContainsKey("statement_day_of_month"));
-        Assert.Null(model.StatementPaymentType);
-        Assert.False(model.RawData.ContainsKey("statement_payment_type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new Loan
-        {
-            CreditLimit = 0,
-
-            // Null should be interpreted as omitted for these properties
-            GracePeriodDays = null,
-            MaturityDate = null,
-            StatementDayOfMonth = null,
-            StatementPaymentType = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void CopyConstructor_Works()
-    {
-        var model = new Loan
-        {
-            CreditLimit = 0,
-            GracePeriodDays = 0,
-            MaturityDate = "2019-12-27",
-            StatementDayOfMonth = 1,
-            StatementPaymentType = StatementPaymentType.Balance,
-        };
-
-        Loan copied = new(model);
-
-        Assert.Equal(model, copied);
-    }
-}
-
-public class StatementPaymentTypeTest : TestBase
-{
-    [Theory]
-    [InlineData(StatementPaymentType.Balance)]
-    public void Validation_Works(StatementPaymentType rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, StatementPaymentType> value = rawValue;
-        value.Validate();
-    }
-
-    [Fact]
-    public void InvalidEnumValidationThrows_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, StatementPaymentType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-
-        Assert.NotNull(value);
-        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
-    }
-
-    [Theory]
-    [InlineData(StatementPaymentType.Balance)]
-    public void SerializationRoundtrip_Works(StatementPaymentType rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, StatementPaymentType> value = rawValue;
-
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, StatementPaymentType>>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(value, deserialized);
-    }
-
-    [Fact]
-    public void InvalidEnumSerializationRoundtrip_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, StatementPaymentType>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, StatementPaymentType>>(
             json,
             ModelBase.SerializerOptions
         );

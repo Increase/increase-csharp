@@ -22,12 +22,6 @@ public class AccountStatementListPageResponseTest : TestBase
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
                     EndingBalance = 100,
                     FileID = "file_makxrc67oh9l6sg7w9yc",
-                    Loan = new()
-                    {
-                        DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                        DueBalance = 0,
-                        PastDueBalance = 0,
-                    },
                     StartingBalance = 0,
                     StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
                     StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -46,12 +40,6 @@ public class AccountStatementListPageResponseTest : TestBase
                 CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
                 EndingBalance = 100,
                 FileID = "file_makxrc67oh9l6sg7w9yc",
-                Loan = new()
-                {
-                    DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    DueBalance = 0,
-                    PastDueBalance = 0,
-                },
                 StartingBalance = 0,
                 StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
                 StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -82,12 +70,6 @@ public class AccountStatementListPageResponseTest : TestBase
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
                     EndingBalance = 100,
                     FileID = "file_makxrc67oh9l6sg7w9yc",
-                    Loan = new()
-                    {
-                        DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                        DueBalance = 0,
-                        PastDueBalance = 0,
-                    },
                     StartingBalance = 0,
                     StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
                     StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -121,12 +103,6 @@ public class AccountStatementListPageResponseTest : TestBase
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
                     EndingBalance = 100,
                     FileID = "file_makxrc67oh9l6sg7w9yc",
-                    Loan = new()
-                    {
-                        DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                        DueBalance = 0,
-                        PastDueBalance = 0,
-                    },
                     StartingBalance = 0,
                     StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
                     StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -153,12 +129,6 @@ public class AccountStatementListPageResponseTest : TestBase
                 CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
                 EndingBalance = 100,
                 FileID = "file_makxrc67oh9l6sg7w9yc",
-                Loan = new()
-                {
-                    DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    DueBalance = 0,
-                    PastDueBalance = 0,
-                },
                 StartingBalance = 0,
                 StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
                 StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -189,12 +159,6 @@ public class AccountStatementListPageResponseTest : TestBase
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
                     EndingBalance = 100,
                     FileID = "file_makxrc67oh9l6sg7w9yc",
-                    Loan = new()
-                    {
-                        DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                        DueBalance = 0,
-                        PastDueBalance = 0,
-                    },
                     StartingBalance = 0,
                     StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
                     StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),
@@ -221,12 +185,6 @@ public class AccountStatementListPageResponseTest : TestBase
                     CreatedAt = DateTimeOffset.Parse("2020-01-31T23:59:59Z"),
                     EndingBalance = 100,
                     FileID = "file_makxrc67oh9l6sg7w9yc",
-                    Loan = new()
-                    {
-                        DueAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                        DueBalance = 0,
-                        PastDueBalance = 0,
-                    },
                     StartingBalance = 0,
                     StatementPeriodEnd = DateTimeOffset.Parse("2020-01-01T00:00:00Z"),
                     StatementPeriodStart = DateTimeOffset.Parse("2019-12-01T00:00:00Z"),

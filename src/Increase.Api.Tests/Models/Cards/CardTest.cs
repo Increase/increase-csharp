@@ -58,6 +58,30 @@ public class CardTest : TestBase
                 State = "NY",
             },
             Bin = "42424242",
+            CardProgram = new()
+            {
+                CommercialChoiceOmni = new("-16699"),
+                Fleet = new()
+                {
+                    Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                    PurchaseRestrictions = new()
+                    {
+                        AllowedCategories =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                            ),
+                        ],
+                        AllowedGasolineGrades =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                            ),
+                        ],
+                    },
+                },
+                ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+            },
             CardholderName = new()
             {
                 First = "Ian",
@@ -139,6 +163,30 @@ public class CardTest : TestBase
             State = "NY",
         };
         string expectedBin = "42424242";
+        Cards::CardCardProgram expectedCardProgram = new()
+        {
+            CommercialChoiceOmni = new("-16699"),
+            Fleet = new()
+            {
+                Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                        ),
+                    ],
+                    AllowedGasolineGrades =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                        ),
+                    ],
+                },
+            },
+            ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+        };
         Cards::CardCardholderName expectedCardholderName = new()
         {
             First = "Ian",
@@ -178,6 +226,7 @@ public class CardTest : TestBase
         Assert.Equal(expectedAuthorizationControls, model.AuthorizationControls);
         Assert.Equal(expectedBillingAddress, model.BillingAddress);
         Assert.Equal(expectedBin, model.Bin);
+        Assert.Equal(expectedCardProgram, model.CardProgram);
         Assert.Equal(expectedCardholderName, model.CardholderName);
         Assert.Equal(expectedCreatedAt, model.CreatedAt);
         Assert.Equal(expectedDescription, model.Description);
@@ -246,6 +295,30 @@ public class CardTest : TestBase
                 State = "NY",
             },
             Bin = "42424242",
+            CardProgram = new()
+            {
+                CommercialChoiceOmni = new("-16699"),
+                Fleet = new()
+                {
+                    Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                    PurchaseRestrictions = new()
+                    {
+                        AllowedCategories =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                            ),
+                        ],
+                        AllowedGasolineGrades =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                            ),
+                        ],
+                    },
+                },
+                ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+            },
             CardholderName = new()
             {
                 First = "Ian",
@@ -341,6 +414,30 @@ public class CardTest : TestBase
                 State = "NY",
             },
             Bin = "42424242",
+            CardProgram = new()
+            {
+                CommercialChoiceOmni = new("-16699"),
+                Fleet = new()
+                {
+                    Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                    PurchaseRestrictions = new()
+                    {
+                        AllowedCategories =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                            ),
+                        ],
+                        AllowedGasolineGrades =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                            ),
+                        ],
+                    },
+                },
+                ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+            },
             CardholderName = new()
             {
                 First = "Ian",
@@ -429,6 +526,30 @@ public class CardTest : TestBase
             State = "NY",
         };
         string expectedBin = "42424242";
+        Cards::CardCardProgram expectedCardProgram = new()
+        {
+            CommercialChoiceOmni = new("-16699"),
+            Fleet = new()
+            {
+                Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                        ),
+                    ],
+                    AllowedGasolineGrades =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                        ),
+                    ],
+                },
+            },
+            ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+        };
         Cards::CardCardholderName expectedCardholderName = new()
         {
             First = "Ian",
@@ -468,6 +589,7 @@ public class CardTest : TestBase
         Assert.Equal(expectedAuthorizationControls, deserialized.AuthorizationControls);
         Assert.Equal(expectedBillingAddress, deserialized.BillingAddress);
         Assert.Equal(expectedBin, deserialized.Bin);
+        Assert.Equal(expectedCardProgram, deserialized.CardProgram);
         Assert.Equal(expectedCardholderName, deserialized.CardholderName);
         Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
         Assert.Equal(expectedDescription, deserialized.Description);
@@ -536,6 +658,30 @@ public class CardTest : TestBase
                 State = "NY",
             },
             Bin = "42424242",
+            CardProgram = new()
+            {
+                CommercialChoiceOmni = new("-16699"),
+                Fleet = new()
+                {
+                    Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                    PurchaseRestrictions = new()
+                    {
+                        AllowedCategories =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                            ),
+                        ],
+                        AllowedGasolineGrades =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                            ),
+                        ],
+                    },
+                },
+                ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+            },
             CardholderName = new()
             {
                 First = "Ian",
@@ -625,6 +771,30 @@ public class CardTest : TestBase
                 State = "NY",
             },
             Bin = "42424242",
+            CardProgram = new()
+            {
+                CommercialChoiceOmni = new("-16699"),
+                Fleet = new()
+                {
+                    Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                    PurchaseRestrictions = new()
+                    {
+                        AllowedCategories =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                            ),
+                        ],
+                        AllowedGasolineGrades =
+                        [
+                            new(
+                                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                            ),
+                        ],
+                    },
+                },
+                ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+            },
             CardholderName = new()
             {
                 First = "Ian",
@@ -2898,6 +3068,1290 @@ public class CardBillingAddressTest : TestBase
         Cards::CardBillingAddress copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgram
+        {
+            CommercialChoiceOmni = new("-16699"),
+            Fleet = new()
+            {
+                Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                        ),
+                    ],
+                    AllowedGasolineGrades =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                        ),
+                    ],
+                },
+            },
+            ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+        };
+
+        Cards::CardCardProgramCommercialChoiceOmni expectedCommercialChoiceOmni = new("-16699");
+        Cards::CardCardProgramFleet expectedFleet = new()
+        {
+            Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                    ),
+                ],
+                AllowedGasolineGrades =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                    ),
+                ],
+            },
+        };
+        ApiEnum<string, Cards::CardCardProgramProgramType> expectedProgramType =
+            Cards::CardCardProgramProgramType.CorporateCredit;
+
+        Assert.Equal(expectedCommercialChoiceOmni, model.CommercialChoiceOmni);
+        Assert.Equal(expectedFleet, model.Fleet);
+        Assert.Equal(expectedProgramType, model.ProgramType);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgram
+        {
+            CommercialChoiceOmni = new("-16699"),
+            Fleet = new()
+            {
+                Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                        ),
+                    ],
+                    AllowedGasolineGrades =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                        ),
+                    ],
+                },
+            },
+            ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgram>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardCardProgram
+        {
+            CommercialChoiceOmni = new("-16699"),
+            Fleet = new()
+            {
+                Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                        ),
+                    ],
+                    AllowedGasolineGrades =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                        ),
+                    ],
+                },
+            },
+            ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgram>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        Cards::CardCardProgramCommercialChoiceOmni expectedCommercialChoiceOmni = new("-16699");
+        Cards::CardCardProgramFleet expectedFleet = new()
+        {
+            Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                    ),
+                ],
+                AllowedGasolineGrades =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                    ),
+                ],
+            },
+        };
+        ApiEnum<string, Cards::CardCardProgramProgramType> expectedProgramType =
+            Cards::CardCardProgramProgramType.CorporateCredit;
+
+        Assert.Equal(expectedCommercialChoiceOmni, deserialized.CommercialChoiceOmni);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
+        Assert.Equal(expectedProgramType, deserialized.ProgramType);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardCardProgram
+        {
+            CommercialChoiceOmni = new("-16699"),
+            Fleet = new()
+            {
+                Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                        ),
+                    ],
+                    AllowedGasolineGrades =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                        ),
+                    ],
+                },
+            },
+            ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardCardProgram
+        {
+            CommercialChoiceOmni = new("-16699"),
+            Fleet = new()
+            {
+                Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                        ),
+                    ],
+                    AllowedGasolineGrades =
+                    [
+                        new(
+                            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                        ),
+                    ],
+                },
+            },
+            ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+        };
+
+        Cards::CardCardProgram copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramCommercialChoiceOmniTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramCommercialChoiceOmni { Rate = "-16699" };
+
+        string expectedRate = "-16699";
+
+        Assert.Equal(expectedRate, model.Rate);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramCommercialChoiceOmni { Rate = "-16699" };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgramCommercialChoiceOmni>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardCardProgramCommercialChoiceOmni { Rate = "-16699" };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgramCommercialChoiceOmni>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedRate = "-16699";
+
+        Assert.Equal(expectedRate, deserialized.Rate);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardCardProgramCommercialChoiceOmni { Rate = "-16699" };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardCardProgramCommercialChoiceOmni { Rate = "-16699" };
+
+        Cards::CardCardProgramCommercialChoiceOmni copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramFleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleet
+        {
+            Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                    ),
+                ],
+                AllowedGasolineGrades =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                    ),
+                ],
+            },
+        };
+
+        List<Cards::CardCardProgramFleetPrompt> expectedPrompts =
+        [
+            new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+        ];
+        Cards::CardCardProgramFleetPurchaseRestrictions expectedPurchaseRestrictions = new()
+        {
+            AllowedCategories =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                ),
+            ],
+            AllowedGasolineGrades =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                ),
+            ],
+        };
+
+        Assert.NotNull(model.Prompts);
+        Assert.Equal(expectedPrompts.Count, model.Prompts.Count);
+        for (int i = 0; i < expectedPrompts.Count; i++)
+        {
+            Assert.Equal(expectedPrompts[i], model.Prompts[i]);
+        }
+        Assert.Equal(expectedPurchaseRestrictions, model.PurchaseRestrictions);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleet
+        {
+            Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                    ),
+                ],
+                AllowedGasolineGrades =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                    ),
+                ],
+            },
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgramFleet>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardCardProgramFleet
+        {
+            Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                    ),
+                ],
+                AllowedGasolineGrades =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                    ),
+                ],
+            },
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgramFleet>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        List<Cards::CardCardProgramFleetPrompt> expectedPrompts =
+        [
+            new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+        ];
+        Cards::CardCardProgramFleetPurchaseRestrictions expectedPurchaseRestrictions = new()
+        {
+            AllowedCategories =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                ),
+            ],
+            AllowedGasolineGrades =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                ),
+            ],
+        };
+
+        Assert.NotNull(deserialized.Prompts);
+        Assert.Equal(expectedPrompts.Count, deserialized.Prompts.Count);
+        for (int i = 0; i < expectedPrompts.Count; i++)
+        {
+            Assert.Equal(expectedPrompts[i], deserialized.Prompts[i]);
+        }
+        Assert.Equal(expectedPurchaseRestrictions, deserialized.PurchaseRestrictions);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardCardProgramFleet
+        {
+            Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                    ),
+                ],
+                AllowedGasolineGrades =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                    ),
+                ],
+            },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardCardProgramFleet
+        {
+            Prompts = [new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                    ),
+                ],
+                AllowedGasolineGrades =
+                [
+                    new(
+                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                    ),
+                ],
+            },
+        };
+
+        Cards::CardCardProgramFleet copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramFleetPromptTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPrompt
+        {
+            Category = Cards::CardCardProgramFleetPromptCategory.GenericIdentifier,
+        };
+
+        ApiEnum<string, Cards::CardCardProgramFleetPromptCategory> expectedCategory =
+            Cards::CardCardProgramFleetPromptCategory.GenericIdentifier;
+
+        Assert.Equal(expectedCategory, model.Category);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPrompt
+        {
+            Category = Cards::CardCardProgramFleetPromptCategory.GenericIdentifier,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgramFleetPrompt>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPrompt
+        {
+            Category = Cards::CardCardProgramFleetPromptCategory.GenericIdentifier,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardCardProgramFleetPrompt>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Cards::CardCardProgramFleetPromptCategory> expectedCategory =
+            Cards::CardCardProgramFleetPromptCategory.GenericIdentifier;
+
+        Assert.Equal(expectedCategory, deserialized.Category);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPrompt
+        {
+            Category = Cards::CardCardProgramFleetPromptCategory.GenericIdentifier,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPrompt
+        {
+            Category = Cards::CardCardProgramFleetPromptCategory.GenericIdentifier,
+        };
+
+        Cards::CardCardProgramFleetPrompt copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramFleetPromptCategoryTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.VehicleIdentifier)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.DriverIdentifier)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.OdometerReading)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.TrailerNumber)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.EmployeeNumber)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.WorkOrderOrPurchaseOrderNumber)]
+    public void Validation_Works(Cards::CardCardProgramFleetPromptCategory rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::CardCardProgramFleetPromptCategory> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPromptCategory>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.VehicleIdentifier)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.DriverIdentifier)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.OdometerReading)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.TrailerNumber)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.EmployeeNumber)]
+    [InlineData(Cards::CardCardProgramFleetPromptCategory.WorkOrderOrPurchaseOrderNumber)]
+    public void SerializationRoundtrip_Works(Cards::CardCardProgramFleetPromptCategory rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::CardCardProgramFleetPromptCategory> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPromptCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPromptCategory>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPromptCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardCardProgramFleetPurchaseRestrictionsTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictions
+        {
+            AllowedCategories =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                ),
+            ],
+            AllowedGasolineGrades =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                ),
+            ],
+        };
+
+        List<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory> expectedAllowedCategories =
+        [
+            new(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline),
+        ];
+        List<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade> expectedAllowedGasolineGrades =
+        [
+            new(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular),
+        ];
+
+        Assert.Equal(expectedAllowedCategories.Count, model.AllowedCategories.Count);
+        for (int i = 0; i < expectedAllowedCategories.Count; i++)
+        {
+            Assert.Equal(expectedAllowedCategories[i], model.AllowedCategories[i]);
+        }
+        Assert.NotNull(model.AllowedGasolineGrades);
+        Assert.Equal(expectedAllowedGasolineGrades.Count, model.AllowedGasolineGrades.Count);
+        for (int i = 0; i < expectedAllowedGasolineGrades.Count; i++)
+        {
+            Assert.Equal(expectedAllowedGasolineGrades[i], model.AllowedGasolineGrades[i]);
+        }
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictions
+        {
+            AllowedCategories =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                ),
+            ],
+            AllowedGasolineGrades =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                ),
+            ],
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Cards::CardCardProgramFleetPurchaseRestrictions>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictions
+        {
+            AllowedCategories =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                ),
+            ],
+            AllowedGasolineGrades =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                ),
+            ],
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Cards::CardCardProgramFleetPurchaseRestrictions>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        List<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory> expectedAllowedCategories =
+        [
+            new(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline),
+        ];
+        List<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade> expectedAllowedGasolineGrades =
+        [
+            new(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular),
+        ];
+
+        Assert.Equal(expectedAllowedCategories.Count, deserialized.AllowedCategories.Count);
+        for (int i = 0; i < expectedAllowedCategories.Count; i++)
+        {
+            Assert.Equal(expectedAllowedCategories[i], deserialized.AllowedCategories[i]);
+        }
+        Assert.NotNull(deserialized.AllowedGasolineGrades);
+        Assert.Equal(expectedAllowedGasolineGrades.Count, deserialized.AllowedGasolineGrades.Count);
+        for (int i = 0; i < expectedAllowedGasolineGrades.Count; i++)
+        {
+            Assert.Equal(expectedAllowedGasolineGrades[i], deserialized.AllowedGasolineGrades[i]);
+        }
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictions
+        {
+            AllowedCategories =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                ),
+            ],
+            AllowedGasolineGrades =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                ),
+            ],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictions
+        {
+            AllowedCategories =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                ),
+            ],
+            AllowedGasolineGrades =
+            [
+                new(
+                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                ),
+            ],
+        };
+
+        Cards::CardCardProgramFleetPurchaseRestrictions copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramFleetPurchaseRestrictionsAllowedCategoryTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory
+        {
+            Category =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline,
+        };
+
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory
+        > expectedCategory =
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline;
+
+        Assert.Equal(expectedCategory, model.Category);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory
+        {
+            Category =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory
+        {
+            Category =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory
+        > expectedCategory =
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline;
+
+        Assert.Equal(expectedCategory, deserialized.Category);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory
+        {
+            Category =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory
+        {
+            Category =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline,
+        };
+
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategory copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategoryTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Diesel)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.OffRoadFuel)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.ElectricVehicleCharging
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.NaturalGas)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Kerosene)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationFuel
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineFuel)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PackagedFuel
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.VehicleProductsAndServices
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationProductsAndServices
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineProductsAndServices
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Merchandise)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.StoreServices
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Tobacco)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Alcohol)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Food)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Lottery)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MoneyOrders)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.HealthAndBeauty
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.GeneralPublications
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PrepaidAndBillPay
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Cannabinoids
+    )]
+    public void Validation_Works(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory
+        > value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Diesel)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.OffRoadFuel)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.ElectricVehicleCharging
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.NaturalGas)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Kerosene)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationFuel
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineFuel)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PackagedFuel
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.VehicleProductsAndServices
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationProductsAndServices
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineProductsAndServices
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Merchandise)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.StoreServices
+    )]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Tobacco)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Alcohol)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Food)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Lottery)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MoneyOrders)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.HealthAndBeauty
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.GeneralPublications
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PrepaidAndBillPay
+    )]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Cannabinoids
+    )]
+    public void SerializationRoundtrip_Works(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory
+        > value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade
+        {
+            Grade =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular,
+        };
+
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+        > expectedGrade =
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular;
+
+        Assert.Equal(expectedGrade, model.Grade);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade
+        {
+            Grade =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade
+        {
+            Grade =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+        > expectedGrade =
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular;
+
+        Assert.Equal(expectedGrade, deserialized.Grade);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade
+        {
+            Grade =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade
+        {
+            Grade =
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular,
+        };
+
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGradeTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.MidOrPlus)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.PremiumOrSuper
+    )]
+    public void Validation_Works(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+        > value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+            >
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular)]
+    [InlineData(Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.MidOrPlus)]
+    [InlineData(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.PremiumOrSuper
+    )]
+    public void SerializationRoundtrip_Works(
+        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+        > value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+            >
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+            >
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+            >
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class CardCardProgramProgramTypeTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::CardCardProgramProgramType.CorporateCredit)]
+    [InlineData(Cards::CardCardProgramProgramType.CorporatePrepaid)]
+    [InlineData(Cards::CardCardProgramProgramType.BusinessCredit)]
+    [InlineData(Cards::CardCardProgramProgramType.BusinessDebit)]
+    [InlineData(Cards::CardCardProgramProgramType.ConsumerCredit)]
+    [InlineData(Cards::CardCardProgramProgramType.ConsumerDebit)]
+    [InlineData(Cards::CardCardProgramProgramType.WorkplaceBenefitsPrepaid)]
+    [InlineData(Cards::CardCardProgramProgramType.Fleet)]
+    [InlineData(Cards::CardCardProgramProgramType.CommercialChoiceOmni)]
+    [InlineData(Cards::CardCardProgramProgramType.EmployeeBenefitsPrepaid)]
+    public void Validation_Works(Cards::CardCardProgramProgramType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::CardCardProgramProgramType> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::CardCardProgramProgramType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::CardCardProgramProgramType.CorporateCredit)]
+    [InlineData(Cards::CardCardProgramProgramType.CorporatePrepaid)]
+    [InlineData(Cards::CardCardProgramProgramType.BusinessCredit)]
+    [InlineData(Cards::CardCardProgramProgramType.BusinessDebit)]
+    [InlineData(Cards::CardCardProgramProgramType.ConsumerCredit)]
+    [InlineData(Cards::CardCardProgramProgramType.ConsumerDebit)]
+    [InlineData(Cards::CardCardProgramProgramType.WorkplaceBenefitsPrepaid)]
+    [InlineData(Cards::CardCardProgramProgramType.Fleet)]
+    [InlineData(Cards::CardCardProgramProgramType.CommercialChoiceOmni)]
+    [InlineData(Cards::CardCardProgramProgramType.EmployeeBenefitsPrepaid)]
+    public void SerializationRoundtrip_Works(Cards::CardCardProgramProgramType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::CardCardProgramProgramType> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramProgramType>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::CardCardProgramProgramType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::CardCardProgramProgramType>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 

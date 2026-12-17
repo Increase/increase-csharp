@@ -83,19 +83,6 @@ public sealed record class AccountStatement : JsonModel
     }
 
     /// <summary>
-    /// The loan balances.
-    /// </summary>
-    public required Loan? Loan
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<Loan>("loan");
-        }
-        init { this._rawData.Set("loan", value); }
-    }
-
-    /// <summary>
     /// The Account's balance at the start of its statement period.
     /// </summary>
     public required long StartingBalance
@@ -166,7 +153,6 @@ public sealed record class AccountStatement : JsonModel
         _ = this.CreatedAt;
         _ = this.EndingBalance;
         _ = this.FileID;
-        this.Loan?.Validate();
         _ = this.StartingBalance;
         _ = this.StatementPeriodEnd;
         _ = this.StatementPeriodStart;
@@ -208,95 +194,6 @@ class AccountStatementFromRaw : IFromRawJson<AccountStatement>
     /// <inheritdoc/>
     public AccountStatement FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         AccountStatement.FromRawUnchecked(rawData);
-}
-
-/// <summary>
-/// The loan balances.
-/// </summary>
-[JsonConverter(typeof(JsonModelConverter<Loan, LoanFromRaw>))]
-public sealed record class Loan : JsonModel
-{
-    /// <summary>
-    /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) time at which the loan
-    /// payment is due.
-    /// </summary>
-    public required System::DateTimeOffset? DueAt
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<System::DateTimeOffset>("due_at");
-        }
-        init { this._rawData.Set("due_at", value); }
-    }
-
-    /// <summary>
-    /// The total amount due on the loan.
-    /// </summary>
-    public required long DueBalance
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<long>("due_balance");
-        }
-        init { this._rawData.Set("due_balance", value); }
-    }
-
-    /// <summary>
-    /// The amount past due on the loan.
-    /// </summary>
-    public required long PastDueBalance
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<long>("past_due_balance");
-        }
-        init { this._rawData.Set("past_due_balance", value); }
-    }
-
-    /// <inheritdoc/>
-    public override void Validate()
-    {
-        _ = this.DueAt;
-        _ = this.DueBalance;
-        _ = this.PastDueBalance;
-    }
-
-    public Loan() { }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    public Loan(Loan loan)
-        : base(loan) { }
-#pragma warning restore CS8618
-
-    public Loan(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    Loan(FrozenDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-#pragma warning restore CS8618
-
-    /// <inheritdoc cref="LoanFromRaw.FromRawUnchecked"/>
-    public static Loan FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-}
-
-class LoanFromRaw : IFromRawJson<Loan>
-{
-    /// <inheritdoc/>
-    public Loan FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
-        Loan.FromRawUnchecked(rawData);
 }
 
 /// <summary>
