@@ -140,6 +140,10 @@ public class TransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            Transactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -283,7 +287,7 @@ public class TransactionListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        Transactions::NonFuelProductCode.MotorOil,
+                                        Transactions::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
@@ -930,6 +934,10 @@ public class TransactionListPageResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1070,7 +1078,10 @@ public class TransactionListPageResponseTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    Transactions::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                 ServiceType = Transactions::ServiceType.FullService,
@@ -1720,6 +1731,10 @@ public class TransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            Transactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -1863,7 +1878,7 @@ public class TransactionListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        Transactions::NonFuelProductCode.MotorOil,
+                                        Transactions::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
@@ -2525,6 +2540,10 @@ public class TransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            Transactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -2668,7 +2687,7 @@ public class TransactionListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        Transactions::NonFuelProductCode.MotorOil,
+                                        Transactions::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
@@ -3322,6 +3341,10 @@ public class TransactionListPageResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        Transactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -3462,7 +3485,10 @@ public class TransactionListPageResponseTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [Transactions::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    Transactions::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType = Transactions::PurchaseType.FuelPurchase,
                                 ServiceType = Transactions::ServiceType.FullService,
@@ -4112,6 +4138,10 @@ public class TransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            Transactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -4255,7 +4285,7 @@ public class TransactionListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        Transactions::NonFuelProductCode.MotorOil,
+                                        Transactions::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,
@@ -4911,6 +4941,10 @@ public class TransactionListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            Transactions::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -5054,7 +5088,7 @@ public class TransactionListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        Transactions::NonFuelProductCode.MotorOil,
+                                        Transactions::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType = Transactions::PurchaseType.FuelPurchase,

@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Text.Json;
 using Increase.Api.Core;
 using Increase.Api.Exceptions;
@@ -130,6 +131,7 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
@@ -226,6 +228,10 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -444,6 +450,7 @@ public class RealTimeDecisionTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
@@ -539,6 +546,10 @@ public class RealTimeDecisionTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -777,6 +788,7 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
@@ -873,6 +885,10 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -1104,6 +1120,7 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
@@ -1200,6 +1217,10 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -1425,6 +1446,7 @@ public class RealTimeDecisionTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
@@ -1520,6 +1542,10 @@ public class RealTimeDecisionTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -1758,6 +1784,7 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
@@ -1854,6 +1881,10 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -2079,6 +2110,7 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Manual,
@@ -2175,6 +2207,10 @@ public class RealTimeDecisionTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -4318,6 +4354,7 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -4423,6 +4460,7 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -4561,6 +4599,7 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -4675,6 +4714,7 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -4788,6 +4828,7 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -4926,6 +4967,7 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -5033,6 +5075,7 @@ public class RealTimeDecisionCardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6492,6 +6535,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6510,6 +6554,7 @@ public class NetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6536,6 +6581,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6567,6 +6613,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6592,6 +6639,7 @@ public class NetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6618,6 +6666,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6643,6 +6692,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6777,6 +6827,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6792,6 +6843,7 @@ public class VisaTest : TestBase
         RealTimeDecisions::Fleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -6824,6 +6876,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6850,6 +6903,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6872,6 +6926,7 @@ public class VisaTest : TestBase
         RealTimeDecisions::Fleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -6904,6 +6959,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -6924,6 +6980,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = RealTimeDecisions::PointOfServiceEntryMode.Unknown,
@@ -7017,13 +7074,24 @@ public class FleetTest : TestBase
         var model = new RealTimeDecisions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<ApiEnum<string, RealTimeDecisions::NonFuelProductCode>> expectedNonFuelProductCodes =
+        [
+            RealTimeDecisions::NonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -7033,6 +7101,7 @@ public class FleetTest : TestBase
         var model = new RealTimeDecisions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -7051,6 +7120,7 @@ public class FleetTest : TestBase
         var model = new RealTimeDecisions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -7062,9 +7132,19 @@ public class FleetTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<ApiEnum<string, RealTimeDecisions::NonFuelProductCode>> expectedNonFuelProductCodes =
+        [
+            RealTimeDecisions::NonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -7074,6 +7154,7 @@ public class FleetTest : TestBase
         var model = new RealTimeDecisions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -7086,12 +7167,509 @@ public class FleetTest : TestBase
         var model = new RealTimeDecisions::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [RealTimeDecisions::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
         RealTimeDecisions::Fleet copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class NonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MotorOil)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OilChange)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.EngineService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TransmissionService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BrakeService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Repairs)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Tires)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Batteries)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleGlass)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CarWash)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DeIcing)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.HangarFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LandingFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RampFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CallOutFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftRental)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.InstructionFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WeatherFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CharterFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CommunicationFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CargoHandling)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Avionics)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Catering)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Soda)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralDairy)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Miscellaneous)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SalesTax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Storage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftLabor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Transportation)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PilotSupplies)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftParts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Oxygen)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DeFuel)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ReService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AirportFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OvertimeFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ItBladder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SecureFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FlowFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OilFilter)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WorkOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AntiFreeze)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WasherFluid)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BrakeFluid)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TireRotation)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Lube)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Inspection)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Labor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Towing)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RoadService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleParts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AirConditioningService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ExhaustService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BodyWork)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SyntheticOil)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Lamps)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Wipers)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Hoses)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ServicePackage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleParking)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherLubricants)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleRental)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AirFilter)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FuelSystem)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SaltySnacks)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralCandy)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherDairy)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BreadPackaged)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FrozenFoods)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Wine)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Liquor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralDeli)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PreparedFoods)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DeliItems)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralLottery)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryInstant)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryOnline)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryOther)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.HomeDelivery)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPublications)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedB99)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedB100)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedPropane)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MarineService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MarineLabor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LaunchFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SlipRental)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Scales)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Shower)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TireRepair)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Lodging)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WashOut)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TrailerWash)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TollPayments)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Cannabidiol)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Discount)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Coupon)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SplitTender)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LocalDiscount)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Tax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CashBack)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CashBackFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Fee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        RealTimeDecisions::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        RealTimeDecisions::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Charity)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Gratuity)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BottleDeposit)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralIce)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Cigarettes)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TobaccoOther)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedJuice)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Unknown)]
+    public void Validation_Works(RealTimeDecisions::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, RealTimeDecisions::NonFuelProductCode> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, RealTimeDecisions::NonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MotorOil)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OilChange)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.EngineService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TransmissionService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BrakeService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Repairs)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Tires)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Batteries)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleGlass)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CarWash)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DeIcing)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.HangarFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LandingFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RampFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CallOutFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftRental)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.InstructionFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WeatherFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CharterFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CommunicationFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CargoHandling)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Avionics)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Catering)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Soda)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralDairy)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Miscellaneous)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SalesTax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Storage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftLabor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Transportation)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PilotSupplies)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AircraftParts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Oxygen)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DeFuel)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ReService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AirportFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OvertimeFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ItBladder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SecureFees)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FlowFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OilFilter)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WorkOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AntiFreeze)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WasherFluid)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BrakeFluid)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TireRotation)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Lube)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Inspection)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Labor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Towing)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RoadService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleParts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AirConditioningService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ExhaustService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BodyWork)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SyntheticOil)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Lamps)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Wipers)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Hoses)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ServicePackage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleParking)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherLubricants)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehicleRental)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AirFilter)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FuelSystem)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SaltySnacks)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralCandy)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherDairy)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BreadPackaged)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FrozenFoods)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Wine)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Liquor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralDeli)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PreparedFoods)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DeliItems)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralLottery)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryInstant)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryOnline)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryOther)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.HomeDelivery)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPublications)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedB99)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedB100)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedPropane)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MarineService)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MarineLabor)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LaunchFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SlipRental)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Scales)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Shower)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TireRepair)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Lodging)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.WashOut)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TrailerWash)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TollPayments)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Cannabidiol)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Discount)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Coupon)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SplitTender)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.LocalDiscount)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Tax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CashBack)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.CashBackFee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Fee)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        RealTimeDecisions::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        RealTimeDecisions::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Charity)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Gratuity)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.BottleDeposit)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralIce)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Cigarettes)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.TobaccoOther)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.PackagedJuice)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(RealTimeDecisions::NonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(RealTimeDecisions::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, RealTimeDecisions::NonFuelProductCode> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, RealTimeDecisions::NonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, RealTimeDecisions::NonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, RealTimeDecisions::NonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -8486,6 +9064,10 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -8572,6 +9154,10 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -8681,6 +9267,10 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -8777,6 +9367,10 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -8871,6 +9465,10 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -8980,6 +9578,10 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -9069,6 +9671,10 @@ public class RealTimeDecisionCardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -10386,6 +10992,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -10411,6 +11021,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -10441,6 +11055,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -10477,6 +11095,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -10510,6 +11132,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -10540,6 +11166,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -10569,6 +11199,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -10737,6 +11371,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -10756,6 +11394,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             };
         ApiEnum<
@@ -10791,6 +11433,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -10821,6 +11467,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -10848,6 +11498,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             };
         ApiEnum<
@@ -10883,6 +11537,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -10906,6 +11564,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -11051,13 +11713,32 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : Tes
         var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<
+                string,
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        > expectedNonFuelProductCodes =
+        [
+            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -11067,6 +11748,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : Tes
         var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -11086,6 +11771,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : Tes
         var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -11098,9 +11787,24 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : Tes
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<
+                string,
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        > expectedNonFuelProductCodes =
+        [
+            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -11110,6 +11814,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : Tes
         var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -11122,6 +11830,10 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : Tes
         var model = new RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -11130,6 +11842,1393 @@ public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetTest : Tes
         );
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCodeTest
+    : TestBase
+{
+    [Theory]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilChange
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EngineService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Repairs
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tires
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Batteries
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarWash
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeIcing
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HangarFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LandingFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RampFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CharterFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Avionics
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Catering
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Soda
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SalesTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Storage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Oxygen
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeFuel
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ReService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirportFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ItBladder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SecureFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlowFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilFilter
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRotation
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lube
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Inspection
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Labor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Towing
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RoadService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BodyWork
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lamps
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wipers
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Hoses
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirFilter
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wine
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Liquor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeliItems
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SlipRental
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Scales
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Shower
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRepair
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lodging
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WashOut
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TollPayments
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Discount
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Coupon
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SplitTender
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBack
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Fee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Charity
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Gratuity
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Unknown
+    )]
+    public void Validation_Works(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilChange
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EngineService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Repairs
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tires
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Batteries
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarWash
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeIcing
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HangarFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LandingFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RampFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CharterFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Avionics
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Catering
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Soda
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SalesTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Storage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Oxygen
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeFuel
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ReService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirportFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ItBladder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SecureFees
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlowFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilFilter
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRotation
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lube
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Inspection
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Labor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Towing
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RoadService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BodyWork
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lamps
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wipers
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Hoses
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirFilter
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wine
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Liquor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeliItems
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineService
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SlipRental
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Scales
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Shower
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRepair
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lodging
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WashOut
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TollPayments
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Discount
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Coupon
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SplitTender
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBack
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Fee
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Charity
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Gratuity
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Unknown
+    )]
+    public void SerializationRoundtrip_Works(
+        RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                RealTimeDecisions::RealTimeDecisionCardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 

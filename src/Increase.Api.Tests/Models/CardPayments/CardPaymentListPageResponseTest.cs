@@ -165,6 +165,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -273,6 +277,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -373,6 +381,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -476,6 +488,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -730,7 +746,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -1111,6 +1127,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -1311,6 +1331,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -1419,6 +1443,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -1519,6 +1547,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -1622,6 +1654,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -1876,7 +1912,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -2257,6 +2293,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -2457,6 +2497,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -2565,6 +2609,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -2665,6 +2713,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -2768,6 +2820,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -3022,7 +3078,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -3403,6 +3459,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -3603,6 +3663,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -3711,6 +3775,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -3811,6 +3879,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -3914,6 +3986,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -4168,7 +4244,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -4549,6 +4625,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -4774,6 +4854,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -4881,6 +4965,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -4980,6 +5068,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -5081,6 +5173,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -5331,7 +5427,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -5704,6 +5800,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -5899,6 +5999,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -6006,6 +6110,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -6105,6 +6213,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -6206,6 +6318,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -6456,7 +6572,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -6829,6 +6945,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -7024,6 +7144,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -7131,6 +7255,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -7230,6 +7358,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -7331,6 +7463,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -7581,7 +7717,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -7954,6 +8090,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -8149,6 +8289,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -8256,6 +8400,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -8355,6 +8503,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -8456,6 +8608,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -8706,7 +8862,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -9079,6 +9235,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -9319,6 +9479,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -9427,6 +9591,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -9527,6 +9695,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -9630,6 +9802,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -9884,7 +10060,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -10265,6 +10441,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -10465,6 +10645,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -10573,6 +10757,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -10673,6 +10861,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -10776,6 +10968,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -11030,7 +11226,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -11411,6 +11607,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -11611,6 +11811,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -11719,6 +11923,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -11819,6 +12027,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -11922,6 +12134,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -12176,7 +12392,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -12557,6 +12773,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -12757,6 +12977,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -12865,6 +13089,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -12965,6 +13193,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -13068,6 +13300,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -13322,7 +13558,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -13703,6 +13939,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -13946,6 +14186,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -14054,6 +14298,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -14154,6 +14402,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -14257,6 +14509,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -14511,7 +14767,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -14892,6 +15148,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -15092,6 +15352,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -15200,6 +15464,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -15300,6 +15568,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -15403,6 +15675,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -15657,7 +15933,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -16038,6 +16314,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -16238,6 +16518,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -16346,6 +16630,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -16446,6 +16734,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -16549,6 +16841,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -16803,7 +17099,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -17184,6 +17480,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -17384,6 +17684,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -17492,6 +17796,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -17592,6 +17900,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -17695,6 +18007,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -17949,7 +18265,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -18330,6 +18646,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -18562,6 +18882,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -18669,6 +18993,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -18768,6 +19096,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -18869,6 +19201,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -19119,7 +19455,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -19492,6 +19828,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -19687,6 +20027,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -19794,6 +20138,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -19893,6 +20241,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -19994,6 +20346,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -20244,7 +20600,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -20617,6 +20973,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -20812,6 +21172,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -20919,6 +21283,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -21018,6 +21386,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -21119,6 +21491,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -21369,7 +21745,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -21742,6 +22118,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -21937,6 +22317,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::NonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -22044,6 +22428,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -22143,6 +22531,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -22244,6 +22636,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -22494,7 +22890,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                     NonFuelProductCodes =
                                     [
-                                        CardPayments::NonFuelProductCode.MotorOil,
+                                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                     ],
                                     OdometerReading = 0,
                                     PurchaseType =
@@ -22867,6 +23263,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                     Fleet = new()
                                     {
                                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                        NonFuelProductCodes =
+                                        [
+                                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                        ],
                                         OdometerReading = 0,
                                     },
                                     PointOfServiceEntryMode =
@@ -23107,6 +23507,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -23215,6 +23619,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -23315,6 +23723,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -23418,6 +23830,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -23672,7 +24088,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -24053,6 +24469,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -24253,6 +24673,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -24361,6 +24785,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -24461,6 +24889,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -24564,6 +24996,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -24818,7 +25254,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -25199,6 +25635,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -25399,6 +25839,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -25507,6 +25951,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -25607,6 +26055,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -25710,6 +26162,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -25964,7 +26420,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -26345,6 +26801,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -26545,6 +27005,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -26653,6 +27117,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -26753,6 +27221,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -26856,6 +27328,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -27110,7 +27586,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -27491,6 +27967,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -27728,6 +28208,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -27836,6 +28320,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -27936,6 +28424,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -28039,6 +28531,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -28293,7 +28789,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -28674,6 +29170,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -28874,6 +29374,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -28982,6 +29486,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -29082,6 +29590,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -29185,6 +29697,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -29439,7 +29955,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -29820,6 +30336,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -30020,6 +30540,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -30128,6 +30652,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -30228,6 +30756,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -30331,6 +30863,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -30585,7 +31121,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -30966,6 +31502,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -31166,6 +31706,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::NonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -31274,6 +31818,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -31374,6 +31922,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -31477,6 +32029,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
@@ -31731,7 +32287,7 @@ public class CardPaymentListPageResponseTest : TestBase
                                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
                                         NonFuelProductCodes =
                                         [
-                                            CardPayments::NonFuelProductCode.MotorOil,
+                                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
                                         ],
                                         OdometerReading = 0,
                                         PurchaseType =
@@ -32112,6 +32668,10 @@ public class CardPaymentListPageResponseTest : TestBase
                                         {
                                             DriverOrVehicleIdentifier =
                                                 "driver_or_vehicle_identifier",
+                                            NonFuelProductCodes =
+                                            [
+                                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                            ],
                                             OdometerReading = 0,
                                         },
                                         PointOfServiceEntryMode =
