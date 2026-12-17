@@ -52,6 +52,20 @@ public class CardCreateParamsTest : TestBase
                 State = "x",
                 Line2 = "x",
             },
+            CardProgram = new()
+            {
+                ProgramType = Cards::ProgramType.CorporateCredit,
+                CommercialChoiceOmni = new() { Rate = "-16699" },
+                Fleet = new()
+                {
+                    Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                    PurchaseRestrictions = new()
+                    {
+                        AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                        AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                    },
+                },
+            },
             CardholderName = new()
             {
                 First = "x",
@@ -107,6 +121,20 @@ public class CardCreateParamsTest : TestBase
             State = "x",
             Line2 = "x",
         };
+        Cards::CardProgram expectedCardProgram = new()
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+            CommercialChoiceOmni = new() { Rate = "-16699" },
+            Fleet = new()
+            {
+                Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                    AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                },
+            },
+        };
         Cards::CardholderName expectedCardholderName = new()
         {
             First = "x",
@@ -130,6 +158,7 @@ public class CardCreateParamsTest : TestBase
         Assert.Equal(expectedAccountID, parameters.AccountID);
         Assert.Equal(expectedAuthorizationControls, parameters.AuthorizationControls);
         Assert.Equal(expectedBillingAddress, parameters.BillingAddress);
+        Assert.Equal(expectedCardProgram, parameters.CardProgram);
         Assert.Equal(expectedCardholderName, parameters.CardholderName);
         Assert.Equal(expectedDescription, parameters.Description);
         Assert.Equal(expectedDigitalWallet, parameters.DigitalWallet);
@@ -146,6 +175,8 @@ public class CardCreateParamsTest : TestBase
         Assert.False(parameters.RawBodyData.ContainsKey("authorization_controls"));
         Assert.Null(parameters.BillingAddress);
         Assert.False(parameters.RawBodyData.ContainsKey("billing_address"));
+        Assert.Null(parameters.CardProgram);
+        Assert.False(parameters.RawBodyData.ContainsKey("card_program"));
         Assert.Null(parameters.CardholderName);
         Assert.False(parameters.RawBodyData.ContainsKey("cardholder_name"));
         Assert.Null(parameters.Description);
@@ -168,6 +199,7 @@ public class CardCreateParamsTest : TestBase
             // Null should be interpreted as omitted for these properties
             AuthorizationControls = null,
             BillingAddress = null,
+            CardProgram = null,
             CardholderName = null,
             Description = null,
             DigitalWallet = null,
@@ -179,6 +211,8 @@ public class CardCreateParamsTest : TestBase
         Assert.False(parameters.RawBodyData.ContainsKey("authorization_controls"));
         Assert.Null(parameters.BillingAddress);
         Assert.False(parameters.RawBodyData.ContainsKey("billing_address"));
+        Assert.Null(parameters.CardProgram);
+        Assert.False(parameters.RawBodyData.ContainsKey("card_program"));
         Assert.Null(parameters.CardholderName);
         Assert.False(parameters.RawBodyData.ContainsKey("cardholder_name"));
         Assert.Null(parameters.Description);
@@ -243,6 +277,20 @@ public class CardCreateParamsTest : TestBase
                 PostalCode = "x",
                 State = "x",
                 Line2 = "x",
+            },
+            CardProgram = new()
+            {
+                ProgramType = Cards::ProgramType.CorporateCredit,
+                CommercialChoiceOmni = new() { Rate = "-16699" },
+                Fleet = new()
+                {
+                    Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                    PurchaseRestrictions = new()
+                    {
+                        AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                        AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                    },
+                },
             },
             CardholderName = new()
             {
@@ -2592,6 +2640,1160 @@ public class BillingAddressTest : TestBase
         Cards::BillingAddress copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class CardProgramTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CardProgram
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+            CommercialChoiceOmni = new() { Rate = "-16699" },
+            Fleet = new()
+            {
+                Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                    AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                },
+            },
+        };
+
+        ApiEnum<string, Cards::ProgramType> expectedProgramType =
+            Cards::ProgramType.CorporateCredit;
+        Cards::CommercialChoiceOmni expectedCommercialChoiceOmni = new() { Rate = "-16699" };
+        Cards::Fleet expectedFleet = new()
+        {
+            Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+            },
+        };
+
+        Assert.Equal(expectedProgramType, model.ProgramType);
+        Assert.Equal(expectedCommercialChoiceOmni, model.CommercialChoiceOmni);
+        Assert.Equal(expectedFleet, model.Fleet);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CardProgram
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+            CommercialChoiceOmni = new() { Rate = "-16699" },
+            Fleet = new()
+            {
+                Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                    AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                },
+            },
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardProgram>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CardProgram
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+            CommercialChoiceOmni = new() { Rate = "-16699" },
+            Fleet = new()
+            {
+                Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                    AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                },
+            },
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CardProgram>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Cards::ProgramType> expectedProgramType =
+            Cards::ProgramType.CorporateCredit;
+        Cards::CommercialChoiceOmni expectedCommercialChoiceOmni = new() { Rate = "-16699" };
+        Cards::Fleet expectedFleet = new()
+        {
+            Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+            },
+        };
+
+        Assert.Equal(expectedProgramType, deserialized.ProgramType);
+        Assert.Equal(expectedCommercialChoiceOmni, deserialized.CommercialChoiceOmni);
+        Assert.Equal(expectedFleet, deserialized.Fleet);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CardProgram
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+            CommercialChoiceOmni = new() { Rate = "-16699" },
+            Fleet = new()
+            {
+                Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                    AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                },
+            },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Cards::CardProgram { ProgramType = Cards::ProgramType.CorporateCredit };
+
+        Assert.Null(model.CommercialChoiceOmni);
+        Assert.False(model.RawData.ContainsKey("commercial_choice_omni"));
+        Assert.Null(model.Fleet);
+        Assert.False(model.RawData.ContainsKey("fleet"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Cards::CardProgram { ProgramType = Cards::ProgramType.CorporateCredit };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new Cards::CardProgram
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+
+            // Null should be interpreted as omitted for these properties
+            CommercialChoiceOmni = null,
+            Fleet = null,
+        };
+
+        Assert.Null(model.CommercialChoiceOmni);
+        Assert.False(model.RawData.ContainsKey("commercial_choice_omni"));
+        Assert.Null(model.Fleet);
+        Assert.False(model.RawData.ContainsKey("fleet"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Cards::CardProgram
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+
+            // Null should be interpreted as omitted for these properties
+            CommercialChoiceOmni = null,
+            Fleet = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CardProgram
+        {
+            ProgramType = Cards::ProgramType.CorporateCredit,
+            CommercialChoiceOmni = new() { Rate = "-16699" },
+            Fleet = new()
+            {
+                Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+                PurchaseRestrictions = new()
+                {
+                    AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                    AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+                },
+            },
+        };
+
+        Cards::CardProgram copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class ProgramTypeTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::ProgramType.CorporateCredit)]
+    [InlineData(Cards::ProgramType.CorporatePrepaid)]
+    [InlineData(Cards::ProgramType.BusinessCredit)]
+    [InlineData(Cards::ProgramType.BusinessDebit)]
+    [InlineData(Cards::ProgramType.ConsumerCredit)]
+    [InlineData(Cards::ProgramType.ConsumerDebit)]
+    [InlineData(Cards::ProgramType.WorkplaceBenefitsPrepaid)]
+    [InlineData(Cards::ProgramType.Fleet)]
+    [InlineData(Cards::ProgramType.CommercialChoiceOmni)]
+    [InlineData(Cards::ProgramType.EmployeeBenefitsPrepaid)]
+    public void Validation_Works(Cards::ProgramType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::ProgramType> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::ProgramType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::ProgramType.CorporateCredit)]
+    [InlineData(Cards::ProgramType.CorporatePrepaid)]
+    [InlineData(Cards::ProgramType.BusinessCredit)]
+    [InlineData(Cards::ProgramType.BusinessDebit)]
+    [InlineData(Cards::ProgramType.ConsumerCredit)]
+    [InlineData(Cards::ProgramType.ConsumerDebit)]
+    [InlineData(Cards::ProgramType.WorkplaceBenefitsPrepaid)]
+    [InlineData(Cards::ProgramType.Fleet)]
+    [InlineData(Cards::ProgramType.CommercialChoiceOmni)]
+    [InlineData(Cards::ProgramType.EmployeeBenefitsPrepaid)]
+    public void SerializationRoundtrip_Works(Cards::ProgramType rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::ProgramType> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Cards::ProgramType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::ProgramType>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Cards::ProgramType>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class CommercialChoiceOmniTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni { Rate = "-16699" };
+
+        string expectedRate = "-16699";
+
+        Assert.Equal(expectedRate, model.Rate);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni { Rate = "-16699" };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CommercialChoiceOmni>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni { Rate = "-16699" };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::CommercialChoiceOmni>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedRate = "-16699";
+
+        Assert.Equal(expectedRate, deserialized.Rate);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni { Rate = "-16699" };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni { };
+
+        Assert.Null(model.Rate);
+        Assert.False(model.RawData.ContainsKey("rate"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni
+        {
+            // Null should be interpreted as omitted for these properties
+            Rate = null,
+        };
+
+        Assert.Null(model.Rate);
+        Assert.False(model.RawData.ContainsKey("rate"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni
+        {
+            // Null should be interpreted as omitted for these properties
+            Rate = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::CommercialChoiceOmni { Rate = "-16699" };
+
+        Cards::CommercialChoiceOmni copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class FleetTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::Fleet
+        {
+            Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+            },
+        };
+
+        List<Cards::Prompt> expectedPrompts = [new(Cards::PromptCategory.GenericIdentifier)];
+        Cards::PurchaseRestrictions expectedPurchaseRestrictions = new()
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+            AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+        };
+
+        Assert.NotNull(model.Prompts);
+        Assert.Equal(expectedPrompts.Count, model.Prompts.Count);
+        for (int i = 0; i < expectedPrompts.Count; i++)
+        {
+            Assert.Equal(expectedPrompts[i], model.Prompts[i]);
+        }
+        Assert.Equal(expectedPurchaseRestrictions, model.PurchaseRestrictions);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::Fleet
+        {
+            Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+            },
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::Fleet>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::Fleet
+        {
+            Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+            },
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::Fleet>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        List<Cards::Prompt> expectedPrompts = [new(Cards::PromptCategory.GenericIdentifier)];
+        Cards::PurchaseRestrictions expectedPurchaseRestrictions = new()
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+            AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+        };
+
+        Assert.NotNull(deserialized.Prompts);
+        Assert.Equal(expectedPrompts.Count, deserialized.Prompts.Count);
+        for (int i = 0; i < expectedPrompts.Count; i++)
+        {
+            Assert.Equal(expectedPrompts[i], deserialized.Prompts[i]);
+        }
+        Assert.Equal(expectedPurchaseRestrictions, deserialized.PurchaseRestrictions);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::Fleet
+        {
+            Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+            },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Cards::Fleet { };
+
+        Assert.Null(model.Prompts);
+        Assert.False(model.RawData.ContainsKey("prompts"));
+        Assert.Null(model.PurchaseRestrictions);
+        Assert.False(model.RawData.ContainsKey("purchase_restrictions"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Cards::Fleet { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new Cards::Fleet
+        {
+            // Null should be interpreted as omitted for these properties
+            Prompts = null,
+            PurchaseRestrictions = null,
+        };
+
+        Assert.Null(model.Prompts);
+        Assert.False(model.RawData.ContainsKey("prompts"));
+        Assert.Null(model.PurchaseRestrictions);
+        Assert.False(model.RawData.ContainsKey("purchase_restrictions"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Cards::Fleet
+        {
+            // Null should be interpreted as omitted for these properties
+            Prompts = null,
+            PurchaseRestrictions = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::Fleet
+        {
+            Prompts = [new(Cards::PromptCategory.GenericIdentifier)],
+            PurchaseRestrictions = new()
+            {
+                AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+                AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+            },
+        };
+
+        Cards::Fleet copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class PromptTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::Prompt { Category = Cards::PromptCategory.GenericIdentifier };
+
+        ApiEnum<string, Cards::PromptCategory> expectedCategory =
+            Cards::PromptCategory.GenericIdentifier;
+
+        Assert.Equal(expectedCategory, model.Category);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::Prompt { Category = Cards::PromptCategory.GenericIdentifier };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::Prompt>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::Prompt { Category = Cards::PromptCategory.GenericIdentifier };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::Prompt>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Cards::PromptCategory> expectedCategory =
+            Cards::PromptCategory.GenericIdentifier;
+
+        Assert.Equal(expectedCategory, deserialized.Category);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::Prompt { Category = Cards::PromptCategory.GenericIdentifier };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::Prompt { Category = Cards::PromptCategory.GenericIdentifier };
+
+        Cards::Prompt copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class PromptCategoryTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::PromptCategory.GenericIdentifier)]
+    [InlineData(Cards::PromptCategory.VehicleIdentifier)]
+    [InlineData(Cards::PromptCategory.DriverIdentifier)]
+    [InlineData(Cards::PromptCategory.OdometerReading)]
+    [InlineData(Cards::PromptCategory.TrailerNumber)]
+    [InlineData(Cards::PromptCategory.EmployeeNumber)]
+    [InlineData(Cards::PromptCategory.WorkOrderOrPurchaseOrderNumber)]
+    public void Validation_Works(Cards::PromptCategory rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::PromptCategory> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::PromptCategory>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::PromptCategory.GenericIdentifier)]
+    [InlineData(Cards::PromptCategory.VehicleIdentifier)]
+    [InlineData(Cards::PromptCategory.DriverIdentifier)]
+    [InlineData(Cards::PromptCategory.OdometerReading)]
+    [InlineData(Cards::PromptCategory.TrailerNumber)]
+    [InlineData(Cards::PromptCategory.EmployeeNumber)]
+    [InlineData(Cards::PromptCategory.WorkOrderOrPurchaseOrderNumber)]
+    public void SerializationRoundtrip_Works(Cards::PromptCategory rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::PromptCategory> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Cards::PromptCategory>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::PromptCategory>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Cards::PromptCategory>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class PurchaseRestrictionsTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+            AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+        };
+
+        List<Cards::AllowedCategory> expectedAllowedCategories =
+        [
+            new(Cards::AllowedCategoryCategory.Gasoline),
+        ];
+        List<Cards::AllowedGasolineGrade> expectedAllowedGasolineGrades =
+        [
+            new(Cards::Grade.Regular),
+        ];
+
+        Assert.Equal(expectedAllowedCategories.Count, model.AllowedCategories.Count);
+        for (int i = 0; i < expectedAllowedCategories.Count; i++)
+        {
+            Assert.Equal(expectedAllowedCategories[i], model.AllowedCategories[i]);
+        }
+        Assert.NotNull(model.AllowedGasolineGrades);
+        Assert.Equal(expectedAllowedGasolineGrades.Count, model.AllowedGasolineGrades.Count);
+        for (int i = 0; i < expectedAllowedGasolineGrades.Count; i++)
+        {
+            Assert.Equal(expectedAllowedGasolineGrades[i], model.AllowedGasolineGrades[i]);
+        }
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+            AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::PurchaseRestrictions>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+            AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::PurchaseRestrictions>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        List<Cards::AllowedCategory> expectedAllowedCategories =
+        [
+            new(Cards::AllowedCategoryCategory.Gasoline),
+        ];
+        List<Cards::AllowedGasolineGrade> expectedAllowedGasolineGrades =
+        [
+            new(Cards::Grade.Regular),
+        ];
+
+        Assert.Equal(expectedAllowedCategories.Count, deserialized.AllowedCategories.Count);
+        for (int i = 0; i < expectedAllowedCategories.Count; i++)
+        {
+            Assert.Equal(expectedAllowedCategories[i], deserialized.AllowedCategories[i]);
+        }
+        Assert.NotNull(deserialized.AllowedGasolineGrades);
+        Assert.Equal(expectedAllowedGasolineGrades.Count, deserialized.AllowedGasolineGrades.Count);
+        for (int i = 0; i < expectedAllowedGasolineGrades.Count; i++)
+        {
+            Assert.Equal(expectedAllowedGasolineGrades[i], deserialized.AllowedGasolineGrades[i]);
+        }
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+            AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+        };
+
+        Assert.Null(model.AllowedGasolineGrades);
+        Assert.False(model.RawData.ContainsKey("allowed_gasoline_grades"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+
+            // Null should be interpreted as omitted for these properties
+            AllowedGasolineGrades = null,
+        };
+
+        Assert.Null(model.AllowedGasolineGrades);
+        Assert.False(model.RawData.ContainsKey("allowed_gasoline_grades"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+
+            // Null should be interpreted as omitted for these properties
+            AllowedGasolineGrades = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::PurchaseRestrictions
+        {
+            AllowedCategories = [new(Cards::AllowedCategoryCategory.Gasoline)],
+            AllowedGasolineGrades = [new(Cards::Grade.Regular)],
+        };
+
+        Cards::PurchaseRestrictions copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class AllowedCategoryTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::AllowedCategory
+        {
+            Category = Cards::AllowedCategoryCategory.Gasoline,
+        };
+
+        ApiEnum<string, Cards::AllowedCategoryCategory> expectedCategory =
+            Cards::AllowedCategoryCategory.Gasoline;
+
+        Assert.Equal(expectedCategory, model.Category);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::AllowedCategory
+        {
+            Category = Cards::AllowedCategoryCategory.Gasoline,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::AllowedCategory>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::AllowedCategory
+        {
+            Category = Cards::AllowedCategoryCategory.Gasoline,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::AllowedCategory>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Cards::AllowedCategoryCategory> expectedCategory =
+            Cards::AllowedCategoryCategory.Gasoline;
+
+        Assert.Equal(expectedCategory, deserialized.Category);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::AllowedCategory
+        {
+            Category = Cards::AllowedCategoryCategory.Gasoline,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::AllowedCategory
+        {
+            Category = Cards::AllowedCategoryCategory.Gasoline,
+        };
+
+        Cards::AllowedCategory copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class AllowedCategoryCategoryTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::AllowedCategoryCategory.Gasoline)]
+    [InlineData(Cards::AllowedCategoryCategory.Diesel)]
+    [InlineData(Cards::AllowedCategoryCategory.OffRoadFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.ElectricVehicleCharging)]
+    [InlineData(Cards::AllowedCategoryCategory.NaturalGas)]
+    [InlineData(Cards::AllowedCategoryCategory.Kerosene)]
+    [InlineData(Cards::AllowedCategoryCategory.AviationFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.MarineFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.PackagedFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.VehicleProductsAndServices)]
+    [InlineData(Cards::AllowedCategoryCategory.AviationProductsAndServices)]
+    [InlineData(Cards::AllowedCategoryCategory.MarineProductsAndServices)]
+    [InlineData(Cards::AllowedCategoryCategory.Merchandise)]
+    [InlineData(Cards::AllowedCategoryCategory.StoreServices)]
+    [InlineData(Cards::AllowedCategoryCategory.Tobacco)]
+    [InlineData(Cards::AllowedCategoryCategory.Alcohol)]
+    [InlineData(Cards::AllowedCategoryCategory.Food)]
+    [InlineData(Cards::AllowedCategoryCategory.Lottery)]
+    [InlineData(Cards::AllowedCategoryCategory.MoneyOrders)]
+    [InlineData(Cards::AllowedCategoryCategory.HealthAndBeauty)]
+    [InlineData(Cards::AllowedCategoryCategory.GeneralPublications)]
+    [InlineData(Cards::AllowedCategoryCategory.PrepaidAndBillPay)]
+    [InlineData(Cards::AllowedCategoryCategory.Cannabinoids)]
+    public void Validation_Works(Cards::AllowedCategoryCategory rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::AllowedCategoryCategory> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::AllowedCategoryCategory>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::AllowedCategoryCategory.Gasoline)]
+    [InlineData(Cards::AllowedCategoryCategory.Diesel)]
+    [InlineData(Cards::AllowedCategoryCategory.OffRoadFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.ElectricVehicleCharging)]
+    [InlineData(Cards::AllowedCategoryCategory.NaturalGas)]
+    [InlineData(Cards::AllowedCategoryCategory.Kerosene)]
+    [InlineData(Cards::AllowedCategoryCategory.AviationFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.MarineFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.PackagedFuel)]
+    [InlineData(Cards::AllowedCategoryCategory.VehicleProductsAndServices)]
+    [InlineData(Cards::AllowedCategoryCategory.AviationProductsAndServices)]
+    [InlineData(Cards::AllowedCategoryCategory.MarineProductsAndServices)]
+    [InlineData(Cards::AllowedCategoryCategory.Merchandise)]
+    [InlineData(Cards::AllowedCategoryCategory.StoreServices)]
+    [InlineData(Cards::AllowedCategoryCategory.Tobacco)]
+    [InlineData(Cards::AllowedCategoryCategory.Alcohol)]
+    [InlineData(Cards::AllowedCategoryCategory.Food)]
+    [InlineData(Cards::AllowedCategoryCategory.Lottery)]
+    [InlineData(Cards::AllowedCategoryCategory.MoneyOrders)]
+    [InlineData(Cards::AllowedCategoryCategory.HealthAndBeauty)]
+    [InlineData(Cards::AllowedCategoryCategory.GeneralPublications)]
+    [InlineData(Cards::AllowedCategoryCategory.PrepaidAndBillPay)]
+    [InlineData(Cards::AllowedCategoryCategory.Cannabinoids)]
+    public void SerializationRoundtrip_Works(Cards::AllowedCategoryCategory rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::AllowedCategoryCategory> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::AllowedCategoryCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::AllowedCategoryCategory>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Cards::AllowedCategoryCategory>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class AllowedGasolineGradeTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Cards::AllowedGasolineGrade { Grade = Cards::Grade.Regular };
+
+        ApiEnum<string, Cards::Grade> expectedGrade = Cards::Grade.Regular;
+
+        Assert.Equal(expectedGrade, model.Grade);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Cards::AllowedGasolineGrade { Grade = Cards::Grade.Regular };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::AllowedGasolineGrade>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Cards::AllowedGasolineGrade { Grade = Cards::Grade.Regular };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Cards::AllowedGasolineGrade>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Cards::Grade> expectedGrade = Cards::Grade.Regular;
+
+        Assert.Equal(expectedGrade, deserialized.Grade);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Cards::AllowedGasolineGrade { Grade = Cards::Grade.Regular };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Cards::AllowedGasolineGrade { Grade = Cards::Grade.Regular };
+
+        Cards::AllowedGasolineGrade copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class GradeTest : TestBase
+{
+    [Theory]
+    [InlineData(Cards::Grade.Regular)]
+    [InlineData(Cards::Grade.MidOrPlus)]
+    [InlineData(Cards::Grade.PremiumOrSuper)]
+    public void Validation_Works(Cards::Grade rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::Grade> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::Grade>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Cards::Grade.Regular)]
+    [InlineData(Cards::Grade.MidOrPlus)]
+    [InlineData(Cards::Grade.PremiumOrSuper)]
+    public void SerializationRoundtrip_Works(Cards::Grade rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Cards::Grade> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Cards::Grade>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Cards::Grade>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Cards::Grade>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
     }
 }
 

@@ -385,6 +385,12 @@ public sealed class IncreaseClient : IIncreaseClient
         get { return _realTimeDecisions.Value; }
     }
 
+    readonly Lazy<ISecurityAuditLogService> _securityAuditLogs;
+    public ISecurityAuditLogService SecurityAuditLogs
+    {
+        get { return _securityAuditLogs.Value; }
+    }
+
     readonly Lazy<IIntrafiAccountEnrollmentService> _intrafiAccountEnrollments;
     public IIntrafiAccountEnrollmentService IntrafiAccountEnrollments
     {
@@ -497,6 +503,7 @@ public sealed class IncreaseClient : IIncreaseClient
         _events = new(() => new EventService(this));
         _eventSubscriptions = new(() => new EventSubscriptionService(this));
         _realTimeDecisions = new(() => new RealTimeDecisionService(this));
+        _securityAuditLogs = new(() => new SecurityAuditLogService(this));
         _intrafiAccountEnrollments = new(() => new IntrafiAccountEnrollmentService(this));
         _intrafiBalances = new(() => new IntrafiBalanceService(this));
         _intrafiExclusions = new(() => new IntrafiExclusionService(this));
@@ -893,6 +900,12 @@ public sealed class IncreaseClientWithRawResponse : IIncreaseClientWithRawRespon
         get { return _realTimeDecisions.Value; }
     }
 
+    readonly Lazy<ISecurityAuditLogServiceWithRawResponse> _securityAuditLogs;
+    public ISecurityAuditLogServiceWithRawResponse SecurityAuditLogs
+    {
+        get { return _securityAuditLogs.Value; }
+    }
+
     readonly Lazy<IIntrafiAccountEnrollmentServiceWithRawResponse> _intrafiAccountEnrollments;
     public IIntrafiAccountEnrollmentServiceWithRawResponse IntrafiAccountEnrollments
     {
@@ -1210,6 +1223,7 @@ public sealed class IncreaseClientWithRawResponse : IIncreaseClientWithRawRespon
         _events = new(() => new EventServiceWithRawResponse(this));
         _eventSubscriptions = new(() => new EventSubscriptionServiceWithRawResponse(this));
         _realTimeDecisions = new(() => new RealTimeDecisionServiceWithRawResponse(this));
+        _securityAuditLogs = new(() => new SecurityAuditLogServiceWithRawResponse(this));
         _intrafiAccountEnrollments = new(() =>
             new IntrafiAccountEnrollmentServiceWithRawResponse(this)
         );

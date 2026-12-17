@@ -104,14 +104,16 @@ public record class AccountCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The loan details for the account.
+    /// The Loan that will fund the Account. Required if `funding` is `loan`.
     /// </summary>
-    public Loan? Loan
+    public IReadOnlyDictionary<string, JsonElement>? Loan
     {
         get
         {
             this._rawBodyData.Freeze();
-            return this._rawBodyData.GetNullableClass<Loan>("loan");
+            return this._rawBodyData.GetNullableClass<FrozenDictionary<string, JsonElement>>(
+                "loan"
+            );
         }
         init
         {
@@ -120,7 +122,10 @@ public record class AccountCreateParams : ParamsBase
                 return;
             }
 
-            this._rawBodyData.Set("loan", value);
+            this._rawBodyData.Set<FrozenDictionary<string, JsonElement>?>(
+                "loan",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
         }
     }
 
@@ -299,211 +304,6 @@ sealed class FundingConverter : JsonConverter<Funding>
             {
                 Funding.Loan => "loan",
                 Funding.Deposits => "deposits",
-                _ => throw new IncreaseInvalidDataException(
-                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
-                ),
-            },
-            options
-        );
-    }
-}
-
-/// <summary>
-/// The loan details for the account.
-/// </summary>
-[JsonConverter(typeof(JsonModelConverter<Loan, LoanFromRaw>))]
-public sealed record class Loan : JsonModel
-{
-    /// <summary>
-    /// The maximum amount of money that can be drawn from the Account.
-    /// </summary>
-    public required long CreditLimit
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<long>("credit_limit");
-        }
-        init { this._rawData.Set("credit_limit", value); }
-    }
-
-    /// <summary>
-    /// The number of days after the statement date that the Account can be past
-    /// due before being considered delinquent.
-    /// </summary>
-    public long? GracePeriodDays
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("grace_period_days");
-        }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("grace_period_days", value);
-        }
-    }
-
-    /// <summary>
-    /// The date on which the loan matures.
-    /// </summary>
-    public string? MaturityDate
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("maturity_date");
-        }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("maturity_date", value);
-        }
-    }
-
-    /// <summary>
-    /// The day of the month on which the loan statement is generated.
-    /// </summary>
-    public long? StatementDayOfMonth
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("statement_day_of_month");
-        }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("statement_day_of_month", value);
-        }
-    }
-
-    /// <summary>
-    /// The type of statement payment for the account.
-    /// </summary>
-    public ApiEnum<string, StatementPaymentType>? StatementPaymentType
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, StatementPaymentType>>(
-                "statement_payment_type"
-            );
-        }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("statement_payment_type", value);
-        }
-    }
-
-    /// <inheritdoc/>
-    public override void Validate()
-    {
-        _ = this.CreditLimit;
-        _ = this.GracePeriodDays;
-        _ = this.MaturityDate;
-        _ = this.StatementDayOfMonth;
-        this.StatementPaymentType?.Validate();
-    }
-
-    public Loan() { }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    public Loan(Loan loan)
-        : base(loan) { }
-#pragma warning restore CS8618
-
-    public Loan(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    Loan(FrozenDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-#pragma warning restore CS8618
-
-    /// <inheritdoc cref="LoanFromRaw.FromRawUnchecked"/>
-    public static Loan FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-
-    [SetsRequiredMembers]
-    public Loan(long creditLimit)
-        : this()
-    {
-        this.CreditLimit = creditLimit;
-    }
-}
-
-class LoanFromRaw : IFromRawJson<Loan>
-{
-    /// <inheritdoc/>
-    public Loan FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
-        Loan.FromRawUnchecked(rawData);
-}
-
-/// <summary>
-/// The type of statement payment for the account.
-/// </summary>
-[JsonConverter(typeof(StatementPaymentTypeConverter))]
-public enum StatementPaymentType
-{
-    /// <summary>
-    /// The borrower must pay the full balance of the loan at the end of the statement period.
-    /// </summary>
-    Balance,
-}
-
-sealed class StatementPaymentTypeConverter : JsonConverter<StatementPaymentType>
-{
-    public override StatementPaymentType Read(
-        ref Utf8JsonReader reader,
-        System::Type typeToConvert,
-        JsonSerializerOptions options
-    )
-    {
-        return JsonSerializer.Deserialize<string>(ref reader, options) switch
-        {
-            "balance" => StatementPaymentType.Balance,
-            _ => (StatementPaymentType)(-1),
-        };
-    }
-
-    public override void Write(
-        Utf8JsonWriter writer,
-        StatementPaymentType value,
-        JsonSerializerOptions options
-    )
-    {
-        JsonSerializer.Serialize(
-            writer,
-            value switch
-            {
-                StatementPaymentType.Balance => "balance",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

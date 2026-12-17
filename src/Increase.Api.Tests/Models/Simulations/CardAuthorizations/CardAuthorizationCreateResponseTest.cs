@@ -86,6 +86,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        DeclinedTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -283,6 +287,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        PendingTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -486,6 +494,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    DeclinedTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -683,6 +695,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    PendingTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -896,6 +912,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        DeclinedTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1093,6 +1113,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        PendingTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1311,6 +1335,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        DeclinedTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1508,6 +1536,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        PendingTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1719,6 +1751,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    DeclinedTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -1916,6 +1952,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    PendingTransactions::NonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -2129,6 +2169,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        DeclinedTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2326,6 +2370,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        PendingTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2537,6 +2585,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        DeclinedTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2734,6 +2786,10 @@ public class CardAuthorizationCreateResponseTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        PendingTransactions::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
