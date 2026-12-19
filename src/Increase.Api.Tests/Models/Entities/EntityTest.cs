@@ -68,6 +68,7 @@ public class EntityTest : TestBase
                 {
                     Category =
                         Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                    IssuedOn = null,
                     Value = "602214076",
                 },
                 Name = "National Phonograph Company",
@@ -348,6 +349,7 @@ public class EntityTest : TestBase
             {
                 Category =
                     Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                IssuedOn = null,
                 Value = "602214076",
             },
             Name = "National Phonograph Company",
@@ -657,6 +659,7 @@ public class EntityTest : TestBase
                 {
                     Category =
                         Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                    IssuedOn = null,
                     Value = "602214076",
                 },
                 Name = "National Phonograph Company",
@@ -951,6 +954,7 @@ public class EntityTest : TestBase
                 {
                     Category =
                         Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                    IssuedOn = null,
                     Value = "602214076",
                 },
                 Name = "National Phonograph Company",
@@ -1238,6 +1242,7 @@ public class EntityTest : TestBase
             {
                 Category =
                     Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                IssuedOn = null,
                 Value = "602214076",
             },
             Name = "National Phonograph Company",
@@ -1547,6 +1552,7 @@ public class EntityTest : TestBase
                 {
                     Category =
                         Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                    IssuedOn = null,
                     Value = "602214076",
                 },
                 Name = "National Phonograph Company",
@@ -1835,6 +1841,7 @@ public class EntityTest : TestBase
                 {
                     Category =
                         Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                    IssuedOn = null,
                     Value = "602214076",
                 },
                 Name = "National Phonograph Company",
@@ -2126,6 +2133,7 @@ public class EntityCorporationTest : TestBase
             {
                 Category =
                     Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                IssuedOn = "2019-12-27",
                 Value = "value",
             },
             Name = "name",
@@ -2186,6 +2194,7 @@ public class EntityCorporationTest : TestBase
         {
             Category =
                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+            IssuedOn = "2019-12-27",
             Value = "value",
         };
         string expectedName = "name";
@@ -2265,6 +2274,7 @@ public class EntityCorporationTest : TestBase
             {
                 Category =
                     Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                IssuedOn = "2019-12-27",
                 Value = "value",
             },
             Name = "name",
@@ -2336,6 +2346,7 @@ public class EntityCorporationTest : TestBase
             {
                 Category =
                     Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                IssuedOn = "2019-12-27",
                 Value = "value",
             },
             Name = "name",
@@ -2403,6 +2414,7 @@ public class EntityCorporationTest : TestBase
         {
             Category =
                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+            IssuedOn = "2019-12-27",
             Value = "value",
         };
         string expectedName = "name";
@@ -2482,6 +2494,7 @@ public class EntityCorporationTest : TestBase
             {
                 Category =
                     Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                IssuedOn = "2019-12-27",
                 Value = "value",
             },
             Name = "name",
@@ -2547,6 +2560,7 @@ public class EntityCorporationTest : TestBase
             {
                 Category =
                     Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                IssuedOn = "2019-12-27",
                 Value = "value",
             },
             Name = "name",
@@ -3611,14 +3625,17 @@ public class EntityCorporationLegalIdentifierTest : TestBase
         {
             Category =
                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+            IssuedOn = "2019-12-27",
             Value = "value",
         };
 
         ApiEnum<string, Entities::EntityCorporationLegalIdentifierCategory> expectedCategory =
             Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber;
+        string expectedIssuedOn = "2019-12-27";
         string expectedValue = "value";
 
         Assert.Equal(expectedCategory, model.Category);
+        Assert.Equal(expectedIssuedOn, model.IssuedOn);
         Assert.Equal(expectedValue, model.Value);
     }
 
@@ -3629,6 +3646,7 @@ public class EntityCorporationLegalIdentifierTest : TestBase
         {
             Category =
                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+            IssuedOn = "2019-12-27",
             Value = "value",
         };
 
@@ -3648,6 +3666,7 @@ public class EntityCorporationLegalIdentifierTest : TestBase
         {
             Category =
                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+            IssuedOn = "2019-12-27",
             Value = "value",
         };
 
@@ -3660,9 +3679,11 @@ public class EntityCorporationLegalIdentifierTest : TestBase
 
         ApiEnum<string, Entities::EntityCorporationLegalIdentifierCategory> expectedCategory =
             Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber;
+        string expectedIssuedOn = "2019-12-27";
         string expectedValue = "value";
 
         Assert.Equal(expectedCategory, deserialized.Category);
+        Assert.Equal(expectedIssuedOn, deserialized.IssuedOn);
         Assert.Equal(expectedValue, deserialized.Value);
     }
 
@@ -3673,6 +3694,7 @@ public class EntityCorporationLegalIdentifierTest : TestBase
         {
             Category =
                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+            IssuedOn = "2019-12-27",
             Value = "value",
         };
 
@@ -3686,6 +3708,7 @@ public class EntityCorporationLegalIdentifierTest : TestBase
         {
             Category =
                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+            IssuedOn = "2019-12-27",
             Value = "value",
         };
 

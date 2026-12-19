@@ -372,46 +372,6 @@ var parameters = AccountCreateParams.FromRawUnchecked
 );
 ```
 
-### Nested Parameters
-
-Undocumented properties, or undocumented values of documented properties, on nested parameters can be set similarly, using a dictionary in the constructor of the nested parameter.
-
-```csharp
-using System.Collections.Generic;
-using System.Text.Json;
-using Increase.Api.Models.Accounts;
-
-AccountCreateParams parameters = new()
-{
-    Loan = new
-    (
-        new Dictionary<string, JsonElement>
-        {
-            { "custom_nested_param", JsonSerializer.SerializeToElement(42) }
-        }
-    )
-};
-```
-
-Required properties on the nested parameter can also be changed or omitted using the `FromRawUnchecked` method:
-
-```csharp
-using System.Collections.Generic;
-using System.Text.Json;
-using Increase.Api.Models.Accounts;
-
-AccountCreateParams parameters = new()
-{
-    Loan = Loan.FromRawUnchecked
-    (
-        new Dictionary<string, JsonElement>
-        {
-            { "required_property", JsonSerializer.SerializeToElement("custom value") }
-        }
-    )
-};
-```
-
 ### Response properties
 
 To access undocumented response properties, the `RawData` property can be used:

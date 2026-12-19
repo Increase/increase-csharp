@@ -28,14 +28,6 @@ public class AccountListPageResponseTest : TestBase
                     IdempotencyKey = null,
                     InformationalEntityID = null,
                     InterestRate = "0.055",
-                    Loan = new()
-                    {
-                        CreditLimit = 0,
-                        GracePeriodDays = 0,
-                        MaturityDate = "2019-12-27",
-                        StatementDayOfMonth = 0,
-                        StatementPaymentType = Accounts::AccountLoanStatementPaymentType.Balance,
-                    },
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
                     Status = Accounts::AccountStatus.Open,
@@ -60,14 +52,6 @@ public class AccountListPageResponseTest : TestBase
                 IdempotencyKey = null,
                 InformationalEntityID = null,
                 InterestRate = "0.055",
-                Loan = new()
-                {
-                    CreditLimit = 0,
-                    GracePeriodDays = 0,
-                    MaturityDate = "2019-12-27",
-                    StatementDayOfMonth = 0,
-                    StatementPaymentType = Accounts::AccountLoanStatementPaymentType.Balance,
-                },
                 Name = "My first account!",
                 ProgramID = "program_i2v2os4mwza1oetokh9i",
                 Status = Accounts::AccountStatus.Open,
@@ -104,14 +88,6 @@ public class AccountListPageResponseTest : TestBase
                     IdempotencyKey = null,
                     InformationalEntityID = null,
                     InterestRate = "0.055",
-                    Loan = new()
-                    {
-                        CreditLimit = 0,
-                        GracePeriodDays = 0,
-                        MaturityDate = "2019-12-27",
-                        StatementDayOfMonth = 0,
-                        StatementPaymentType = Accounts::AccountLoanStatementPaymentType.Balance,
-                    },
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
                     Status = Accounts::AccountStatus.Open,
@@ -150,14 +126,6 @@ public class AccountListPageResponseTest : TestBase
                     IdempotencyKey = null,
                     InformationalEntityID = null,
                     InterestRate = "0.055",
-                    Loan = new()
-                    {
-                        CreditLimit = 0,
-                        GracePeriodDays = 0,
-                        MaturityDate = "2019-12-27",
-                        StatementDayOfMonth = 0,
-                        StatementPaymentType = Accounts::AccountLoanStatementPaymentType.Balance,
-                    },
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
                     Status = Accounts::AccountStatus.Open,
@@ -189,14 +157,6 @@ public class AccountListPageResponseTest : TestBase
                 IdempotencyKey = null,
                 InformationalEntityID = null,
                 InterestRate = "0.055",
-                Loan = new()
-                {
-                    CreditLimit = 0,
-                    GracePeriodDays = 0,
-                    MaturityDate = "2019-12-27",
-                    StatementDayOfMonth = 0,
-                    StatementPaymentType = Accounts::AccountLoanStatementPaymentType.Balance,
-                },
                 Name = "My first account!",
                 ProgramID = "program_i2v2os4mwza1oetokh9i",
                 Status = Accounts::AccountStatus.Open,
@@ -233,14 +193,6 @@ public class AccountListPageResponseTest : TestBase
                     IdempotencyKey = null,
                     InformationalEntityID = null,
                     InterestRate = "0.055",
-                    Loan = new()
-                    {
-                        CreditLimit = 0,
-                        GracePeriodDays = 0,
-                        MaturityDate = "2019-12-27",
-                        StatementDayOfMonth = 0,
-                        StatementPaymentType = Accounts::AccountLoanStatementPaymentType.Balance,
-                    },
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
                     Status = Accounts::AccountStatus.Open,
@@ -273,14 +225,6 @@ public class AccountListPageResponseTest : TestBase
                     IdempotencyKey = null,
                     InformationalEntityID = null,
                     InterestRate = "0.055",
-                    Loan = new()
-                    {
-                        CreditLimit = 0,
-                        GracePeriodDays = 0,
-                        MaturityDate = "2019-12-27",
-                        StatementDayOfMonth = 0,
-                        StatementPaymentType = Accounts::AccountLoanStatementPaymentType.Balance,
-                    },
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
                     Status = Accounts::AccountStatus.Open,

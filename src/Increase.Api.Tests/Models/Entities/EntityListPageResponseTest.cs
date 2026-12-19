@@ -71,6 +71,7 @@ public class EntityListPageResponseTest : TestBase
                         {
                             Category =
                                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                            IssuedOn = null,
                             Value = "602214076",
                         },
                         Name = "National Phonograph Company",
@@ -359,6 +360,7 @@ public class EntityListPageResponseTest : TestBase
                     {
                         Category =
                             Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                        IssuedOn = null,
                         Value = "602214076",
                     },
                     Name = "National Phonograph Company",
@@ -659,6 +661,7 @@ public class EntityListPageResponseTest : TestBase
                         {
                             Category =
                                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                            IssuedOn = null,
                             Value = "602214076",
                         },
                         Name = "National Phonograph Company",
@@ -961,6 +964,7 @@ public class EntityListPageResponseTest : TestBase
                         {
                             Category =
                                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                            IssuedOn = null,
                             Value = "602214076",
                         },
                         Name = "National Phonograph Company",
@@ -1256,6 +1260,7 @@ public class EntityListPageResponseTest : TestBase
                     {
                         Category =
                             Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                        IssuedOn = null,
                         Value = "602214076",
                     },
                     Name = "National Phonograph Company",
@@ -1556,6 +1561,7 @@ public class EntityListPageResponseTest : TestBase
                         {
                             Category =
                                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                            IssuedOn = null,
                             Value = "602214076",
                         },
                         Name = "National Phonograph Company",
@@ -1852,6 +1858,7 @@ public class EntityListPageResponseTest : TestBase
                         {
                             Category =
                                 Entities::EntityCorporationLegalIdentifierCategory.UsEmployerIdentificationNumber,
+                            IssuedOn = null,
                             Value = "602214076",
                         },
                         Name = "National Phonograph Company",
