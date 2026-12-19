@@ -1412,6 +1412,19 @@ public sealed record class EntityCorporationLegalIdentifier : JsonModel
     }
 
     /// <summary>
+    /// The date the legal identifier was issued.
+    /// </summary>
+    public required string? IssuedOn
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("issued_on");
+        }
+        init { this._rawData.Set("issued_on", value); }
+    }
+
+    /// <summary>
     /// The legal identifier itself.
     /// </summary>
     public required string Value
@@ -1428,6 +1441,7 @@ public sealed record class EntityCorporationLegalIdentifier : JsonModel
     public override void Validate()
     {
         this.Category.Validate();
+        _ = this.IssuedOn;
         _ = this.Value;
     }
 

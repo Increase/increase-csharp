@@ -69,6 +69,33 @@ public class CardListPageResponseTest : TestBase
                         State = "NY",
                     },
                     Bin = "42424242",
+                    CardProgram = new()
+                    {
+                        CommercialChoiceOmni = new("-16699"),
+                        Fleet = new()
+                        {
+                            Prompts =
+                            [
+                                new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+                            ],
+                            PurchaseRestrictions = new()
+                            {
+                                AllowedCategories =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                                    ),
+                                ],
+                                AllowedGasolineGrades =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                                    ),
+                                ],
+                            },
+                        },
+                        ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+                    },
                     CardholderName = new()
                     {
                         First = "Ian",
@@ -165,6 +192,33 @@ public class CardListPageResponseTest : TestBase
                     State = "NY",
                 },
                 Bin = "42424242",
+                CardProgram = new()
+                {
+                    CommercialChoiceOmni = new("-16699"),
+                    Fleet = new()
+                    {
+                        Prompts =
+                        [
+                            new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+                        ],
+                        PurchaseRestrictions = new()
+                        {
+                            AllowedCategories =
+                            [
+                                new(
+                                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                                ),
+                            ],
+                            AllowedGasolineGrades =
+                            [
+                                new(
+                                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                                ),
+                            ],
+                        },
+                    },
+                    ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+                },
                 CardholderName = new()
                 {
                     First = "Ian",
@@ -273,6 +327,33 @@ public class CardListPageResponseTest : TestBase
                         State = "NY",
                     },
                     Bin = "42424242",
+                    CardProgram = new()
+                    {
+                        CommercialChoiceOmni = new("-16699"),
+                        Fleet = new()
+                        {
+                            Prompts =
+                            [
+                                new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+                            ],
+                            PurchaseRestrictions = new()
+                            {
+                                AllowedCategories =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                                    ),
+                                ],
+                                AllowedGasolineGrades =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                                    ),
+                                ],
+                            },
+                        },
+                        ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+                    },
                     CardholderName = new()
                     {
                         First = "Ian",
@@ -383,6 +464,33 @@ public class CardListPageResponseTest : TestBase
                         State = "NY",
                     },
                     Bin = "42424242",
+                    CardProgram = new()
+                    {
+                        CommercialChoiceOmni = new("-16699"),
+                        Fleet = new()
+                        {
+                            Prompts =
+                            [
+                                new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+                            ],
+                            PurchaseRestrictions = new()
+                            {
+                                AllowedCategories =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                                    ),
+                                ],
+                                AllowedGasolineGrades =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                                    ),
+                                ],
+                            },
+                        },
+                        ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+                    },
                     CardholderName = new()
                     {
                         First = "Ian",
@@ -486,6 +594,33 @@ public class CardListPageResponseTest : TestBase
                     State = "NY",
                 },
                 Bin = "42424242",
+                CardProgram = new()
+                {
+                    CommercialChoiceOmni = new("-16699"),
+                    Fleet = new()
+                    {
+                        Prompts =
+                        [
+                            new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+                        ],
+                        PurchaseRestrictions = new()
+                        {
+                            AllowedCategories =
+                            [
+                                new(
+                                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                                ),
+                            ],
+                            AllowedGasolineGrades =
+                            [
+                                new(
+                                    Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                                ),
+                            ],
+                        },
+                    },
+                    ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+                },
                 CardholderName = new()
                 {
                     First = "Ian",
@@ -594,6 +729,33 @@ public class CardListPageResponseTest : TestBase
                         State = "NY",
                     },
                     Bin = "42424242",
+                    CardProgram = new()
+                    {
+                        CommercialChoiceOmni = new("-16699"),
+                        Fleet = new()
+                        {
+                            Prompts =
+                            [
+                                new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+                            ],
+                            PurchaseRestrictions = new()
+                            {
+                                AllowedCategories =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                                    ),
+                                ],
+                                AllowedGasolineGrades =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                                    ),
+                                ],
+                            },
+                        },
+                        ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+                    },
                     CardholderName = new()
                     {
                         First = "Ian",
@@ -698,6 +860,33 @@ public class CardListPageResponseTest : TestBase
                         State = "NY",
                     },
                     Bin = "42424242",
+                    CardProgram = new()
+                    {
+                        CommercialChoiceOmni = new("-16699"),
+                        Fleet = new()
+                        {
+                            Prompts =
+                            [
+                                new(Cards::CardCardProgramFleetPromptCategory.GenericIdentifier),
+                            ],
+                            PurchaseRestrictions = new()
+                            {
+                                AllowedCategories =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline
+                                    ),
+                                ],
+                                AllowedGasolineGrades =
+                                [
+                                    new(
+                                        Cards::CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular
+                                    ),
+                                ],
+                            },
+                        },
+                        ProgramType = Cards::CardCardProgramProgramType.CorporateCredit,
+                    },
                     CardholderName = new()
                     {
                         First = "Ian",

@@ -88,6 +88,19 @@ public sealed record class Card : JsonModel
     }
 
     /// <summary>
+    /// Details about the specific type of card program the Card was created with.
+    /// </summary>
+    public required CardCardProgram CardProgram
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<CardCardProgram>("card_program");
+        }
+        init { this._rawData.Set("card_program", value); }
+    }
+
+    /// <summary>
     /// The name of the cardholder. Used to respond to Account Name Inquiry requests
     /// from acquirers in Card Validations.
     /// </summary>
@@ -279,6 +292,7 @@ public sealed record class Card : JsonModel
         this.AuthorizationControls?.Validate();
         this.BillingAddress.Validate();
         _ = this.Bin;
+        this.CardProgram.Validate();
         this.CardholderName?.Validate();
         _ = this.CreatedAt;
         _ = this.Description;
@@ -2129,6 +2143,1133 @@ class CardBillingAddressFromRaw : IFromRawJson<CardBillingAddress>
     /// <inheritdoc/>
     public CardBillingAddress FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         CardBillingAddress.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Details about the specific type of card program the Card was created with.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<CardCardProgram, CardCardProgramFromRaw>))]
+public sealed record class CardCardProgram : JsonModel
+{
+    /// <summary>
+    /// Details for a Commercial Choice Omni card. Present if and only if `program_type`
+    /// is equal to `commercial_choice_omni`.
+    /// </summary>
+    public required CardCardProgramCommercialChoiceOmni? CommercialChoiceOmni
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardCardProgramCommercialChoiceOmni>(
+                "commercial_choice_omni"
+            );
+        }
+        init { this._rawData.Set("commercial_choice_omni", value); }
+    }
+
+    /// <summary>
+    /// Details for a fleet card. Present if and only if `program_type` is equal to `fleet`.
+    /// </summary>
+    public required CardCardProgramFleet? Fleet
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardCardProgramFleet>("fleet");
+        }
+        init { this._rawData.Set("fleet", value); }
+    }
+
+    /// <summary>
+    /// The type of card.
+    /// </summary>
+    public required ApiEnum<string, CardCardProgramProgramType> ProgramType
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, CardCardProgramProgramType>>(
+                "program_type"
+            );
+        }
+        init { this._rawData.Set("program_type", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.CommercialChoiceOmni?.Validate();
+        this.Fleet?.Validate();
+        this.ProgramType.Validate();
+    }
+
+    public CardCardProgram() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardCardProgram(CardCardProgram cardCardProgram)
+        : base(cardCardProgram) { }
+#pragma warning restore CS8618
+
+    public CardCardProgram(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardCardProgram(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardCardProgramFromRaw.FromRawUnchecked"/>
+    public static CardCardProgram FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardCardProgramFromRaw : IFromRawJson<CardCardProgram>
+{
+    /// <inheritdoc/>
+    public CardCardProgram FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        CardCardProgram.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Details for a Commercial Choice Omni card. Present if and only if `program_type`
+/// is equal to `commercial_choice_omni`.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardCardProgramCommercialChoiceOmni,
+        CardCardProgramCommercialChoiceOmniFromRaw
+    >)
+)]
+public sealed record class CardCardProgramCommercialChoiceOmni : JsonModel
+{
+    /// <summary>
+    /// The interchange rate for the card as a string containing a decimal number.
+    /// For example, 2.5% would be represented as "0.025".
+    /// </summary>
+    public required string? Rate
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("rate");
+        }
+        init { this._rawData.Set("rate", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.Rate;
+    }
+
+    public CardCardProgramCommercialChoiceOmni() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardCardProgramCommercialChoiceOmni(
+        CardCardProgramCommercialChoiceOmni cardCardProgramCommercialChoiceOmni
+    )
+        : base(cardCardProgramCommercialChoiceOmni) { }
+#pragma warning restore CS8618
+
+    public CardCardProgramCommercialChoiceOmni(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardCardProgramCommercialChoiceOmni(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardCardProgramCommercialChoiceOmniFromRaw.FromRawUnchecked"/>
+    public static CardCardProgramCommercialChoiceOmni FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public CardCardProgramCommercialChoiceOmni(string? rate)
+        : this()
+    {
+        this.Rate = rate;
+    }
+}
+
+class CardCardProgramCommercialChoiceOmniFromRaw : IFromRawJson<CardCardProgramCommercialChoiceOmni>
+{
+    /// <inheritdoc/>
+    public CardCardProgramCommercialChoiceOmni FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardCardProgramCommercialChoiceOmni.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Details for a fleet card. Present if and only if `program_type` is equal to `fleet`.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<CardCardProgramFleet, CardCardProgramFleetFromRaw>))]
+public sealed record class CardCardProgramFleet : JsonModel
+{
+    /// <summary>
+    /// The data the terminal prompts the cardholder for when the card is used, in
+    /// order. If not present, the cardholder is not prompted.
+    /// </summary>
+    public required IReadOnlyList<CardCardProgramFleetPrompt>? Prompts
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<CardCardProgramFleetPrompt>>(
+                "prompts"
+            );
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<CardCardProgramFleetPrompt>?>(
+                "prompts",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// Restricts what the card can be used to purchase at fuel merchants. If not
+    /// present, the card is not restricted.
+    /// </summary>
+    public required CardCardProgramFleetPurchaseRestrictions? PurchaseRestrictions
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<CardCardProgramFleetPurchaseRestrictions>(
+                "purchase_restrictions"
+            );
+        }
+        init { this._rawData.Set("purchase_restrictions", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        foreach (var item in this.Prompts ?? [])
+        {
+            item.Validate();
+        }
+        this.PurchaseRestrictions?.Validate();
+    }
+
+    public CardCardProgramFleet() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardCardProgramFleet(CardCardProgramFleet cardCardProgramFleet)
+        : base(cardCardProgramFleet) { }
+#pragma warning restore CS8618
+
+    public CardCardProgramFleet(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardCardProgramFleet(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardCardProgramFleetFromRaw.FromRawUnchecked"/>
+    public static CardCardProgramFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardCardProgramFleetFromRaw : IFromRawJson<CardCardProgramFleet>
+{
+    /// <inheritdoc/>
+    public CardCardProgramFleet FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardCardProgramFleet.FromRawUnchecked(rawData);
+}
+
+[JsonConverter(
+    typeof(JsonModelConverter<CardCardProgramFleetPrompt, CardCardProgramFleetPromptFromRaw>)
+)]
+public sealed record class CardCardProgramFleetPrompt : JsonModel
+{
+    /// <summary>
+    /// The data to prompt for.
+    /// </summary>
+    public required ApiEnum<string, CardCardProgramFleetPromptCategory> Category
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, CardCardProgramFleetPromptCategory>
+            >("category");
+        }
+        init { this._rawData.Set("category", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Category.Validate();
+    }
+
+    public CardCardProgramFleetPrompt() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardCardProgramFleetPrompt(CardCardProgramFleetPrompt cardCardProgramFleetPrompt)
+        : base(cardCardProgramFleetPrompt) { }
+#pragma warning restore CS8618
+
+    public CardCardProgramFleetPrompt(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardCardProgramFleetPrompt(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardCardProgramFleetPromptFromRaw.FromRawUnchecked"/>
+    public static CardCardProgramFleetPrompt FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public CardCardProgramFleetPrompt(ApiEnum<string, CardCardProgramFleetPromptCategory> category)
+        : this()
+    {
+        this.Category = category;
+    }
+}
+
+class CardCardProgramFleetPromptFromRaw : IFromRawJson<CardCardProgramFleetPrompt>
+{
+    /// <inheritdoc/>
+    public CardCardProgramFleetPrompt FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardCardProgramFleetPrompt.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// The data to prompt for.
+/// </summary>
+[JsonConverter(typeof(CardCardProgramFleetPromptCategoryConverter))]
+public enum CardCardProgramFleetPromptCategory
+{
+    /// <summary>
+    /// A generic identifier. The terminal prompts for "User ID".
+    /// </summary>
+    GenericIdentifier,
+
+    /// <summary>
+    /// The identifier of the vehicle.
+    /// </summary>
+    VehicleIdentifier,
+
+    /// <summary>
+    /// The identifier of the driver.
+    /// </summary>
+    DriverIdentifier,
+
+    /// <summary>
+    /// The odometer reading of the vehicle.
+    /// </summary>
+    OdometerReading,
+
+    /// <summary>
+    /// The trailer number.
+    /// </summary>
+    TrailerNumber,
+
+    /// <summary>
+    /// The employee number.
+    /// </summary>
+    EmployeeNumber,
+
+    /// <summary>
+    /// The work order or purchase order number. Do not use this for cards that are
+    /// also stored on file with merchants.
+    /// </summary>
+    WorkOrderOrPurchaseOrderNumber,
+}
+
+sealed class CardCardProgramFleetPromptCategoryConverter
+    : JsonConverter<CardCardProgramFleetPromptCategory>
+{
+    public override CardCardProgramFleetPromptCategory Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "generic_identifier" => CardCardProgramFleetPromptCategory.GenericIdentifier,
+            "vehicle_identifier" => CardCardProgramFleetPromptCategory.VehicleIdentifier,
+            "driver_identifier" => CardCardProgramFleetPromptCategory.DriverIdentifier,
+            "odometer_reading" => CardCardProgramFleetPromptCategory.OdometerReading,
+            "trailer_number" => CardCardProgramFleetPromptCategory.TrailerNumber,
+            "employee_number" => CardCardProgramFleetPromptCategory.EmployeeNumber,
+            "work_order_or_purchase_order_number" =>
+                CardCardProgramFleetPromptCategory.WorkOrderOrPurchaseOrderNumber,
+            _ => (CardCardProgramFleetPromptCategory)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        CardCardProgramFleetPromptCategory value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                CardCardProgramFleetPromptCategory.GenericIdentifier => "generic_identifier",
+                CardCardProgramFleetPromptCategory.VehicleIdentifier => "vehicle_identifier",
+                CardCardProgramFleetPromptCategory.DriverIdentifier => "driver_identifier",
+                CardCardProgramFleetPromptCategory.OdometerReading => "odometer_reading",
+                CardCardProgramFleetPromptCategory.TrailerNumber => "trailer_number",
+                CardCardProgramFleetPromptCategory.EmployeeNumber => "employee_number",
+                CardCardProgramFleetPromptCategory.WorkOrderOrPurchaseOrderNumber =>
+                    "work_order_or_purchase_order_number",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Restricts what the card can be used to purchase at fuel merchants. If not present,
+/// the card is not restricted.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardCardProgramFleetPurchaseRestrictions,
+        CardCardProgramFleetPurchaseRestrictionsFromRaw
+    >)
+)]
+public sealed record class CardCardProgramFleetPurchaseRestrictions : JsonModel
+{
+    /// <summary>
+    /// The categories of products and services the card can be used to purchase.
+    /// Purchases in every other category are restricted.
+    /// </summary>
+    public required IReadOnlyList<CardCardProgramFleetPurchaseRestrictionsAllowedCategory> AllowedCategories
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<
+                ImmutableArray<CardCardProgramFleetPurchaseRestrictionsAllowedCategory>
+            >("allowed_categories");
+        }
+        init
+        {
+            this._rawData.Set<
+                ImmutableArray<CardCardProgramFleetPurchaseRestrictionsAllowedCategory>
+            >("allowed_categories", ImmutableArray.ToImmutableArray(value));
+        }
+    }
+
+    /// <summary>
+    /// The grades of gasoline the card can be used to purchase. If not present,
+    /// every grade is allowed.
+    /// </summary>
+    public required IReadOnlyList<CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade>? AllowedGasolineGrades
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<
+                ImmutableArray<CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade>
+            >("allowed_gasoline_grades");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade>?>(
+                "allowed_gasoline_grades",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        foreach (var item in this.AllowedCategories)
+        {
+            item.Validate();
+        }
+        foreach (var item in this.AllowedGasolineGrades ?? [])
+        {
+            item.Validate();
+        }
+    }
+
+    public CardCardProgramFleetPurchaseRestrictions() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardCardProgramFleetPurchaseRestrictions(
+        CardCardProgramFleetPurchaseRestrictions cardCardProgramFleetPurchaseRestrictions
+    )
+        : base(cardCardProgramFleetPurchaseRestrictions) { }
+#pragma warning restore CS8618
+
+    public CardCardProgramFleetPurchaseRestrictions(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardCardProgramFleetPurchaseRestrictions(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardCardProgramFleetPurchaseRestrictionsFromRaw.FromRawUnchecked"/>
+    public static CardCardProgramFleetPurchaseRestrictions FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class CardCardProgramFleetPurchaseRestrictionsFromRaw
+    : IFromRawJson<CardCardProgramFleetPurchaseRestrictions>
+{
+    /// <inheritdoc/>
+    public CardCardProgramFleetPurchaseRestrictions FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardCardProgramFleetPurchaseRestrictions.FromRawUnchecked(rawData);
+}
+
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardCardProgramFleetPurchaseRestrictionsAllowedCategory,
+        CardCardProgramFleetPurchaseRestrictionsAllowedCategoryFromRaw
+    >)
+)]
+public sealed record class CardCardProgramFleetPurchaseRestrictionsAllowedCategory : JsonModel
+{
+    /// <summary>
+    /// The category that is allowed.
+    /// </summary>
+    public required ApiEnum<
+        string,
+        CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory
+    > Category
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory>
+            >("category");
+        }
+        init { this._rawData.Set("category", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Category.Validate();
+    }
+
+    public CardCardProgramFleetPurchaseRestrictionsAllowedCategory() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardCardProgramFleetPurchaseRestrictionsAllowedCategory(
+        CardCardProgramFleetPurchaseRestrictionsAllowedCategory cardCardProgramFleetPurchaseRestrictionsAllowedCategory
+    )
+        : base(cardCardProgramFleetPurchaseRestrictionsAllowedCategory) { }
+#pragma warning restore CS8618
+
+    public CardCardProgramFleetPurchaseRestrictionsAllowedCategory(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardCardProgramFleetPurchaseRestrictionsAllowedCategory(
+        FrozenDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardCardProgramFleetPurchaseRestrictionsAllowedCategoryFromRaw.FromRawUnchecked"/>
+    public static CardCardProgramFleetPurchaseRestrictionsAllowedCategory FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public CardCardProgramFleetPurchaseRestrictionsAllowedCategory(
+        ApiEnum<string, CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory> category
+    )
+        : this()
+    {
+        this.Category = category;
+    }
+}
+
+class CardCardProgramFleetPurchaseRestrictionsAllowedCategoryFromRaw
+    : IFromRawJson<CardCardProgramFleetPurchaseRestrictionsAllowedCategory>
+{
+    /// <inheritdoc/>
+    public CardCardProgramFleetPurchaseRestrictionsAllowedCategory FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardCardProgramFleetPurchaseRestrictionsAllowedCategory.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// The category that is allowed.
+/// </summary>
+[JsonConverter(typeof(CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategoryConverter))]
+public enum CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory
+{
+    /// <summary>
+    /// Dispensed gasoline, including ethanol blends.
+    /// </summary>
+    Gasoline,
+
+    /// <summary>
+    /// Dispensed diesel, including biodiesel, diesel exhaust fluid, and heating oil.
+    /// </summary>
+    Diesel,
+
+    /// <summary>
+    /// Dispensed off-road fuels, such as non-taxable gasoline and diesel and reefer fuel.
+    /// </summary>
+    OffRoadFuel,
+
+    /// <summary>
+    /// Electric vehicle charging.
+    /// </summary>
+    ElectricVehicleCharging,
+
+    /// <summary>
+    /// Dispensed compressed or liquefied natural gas, including hydrogen blends.
+    /// </summary>
+    NaturalGas,
+
+    /// <summary>
+    /// Dispensed kerosene.
+    /// </summary>
+    Kerosene,
+
+    /// <summary>
+    /// Aviation fuels.
+    /// </summary>
+    AviationFuel,
+
+    /// <summary>
+    /// Marine fuels.
+    /// </summary>
+    MarineFuel,
+
+    /// <summary>
+    /// Packaged fuels sold in bulk, including containers of diesel exhaust fluid.
+    /// </summary>
+    PackagedFuel,
+
+    /// <summary>
+    /// Vehicle products and services, such as motor oil, car washes, and repairs.
+    /// </summary>
+    VehicleProductsAndServices,
+
+    /// <summary>
+    /// Aviation products and services.
+    /// </summary>
+    AviationProductsAndServices,
+
+    /// <summary>
+    /// Marine products and services.
+    /// </summary>
+    MarineProductsAndServices,
+
+    /// <summary>
+    /// General merchandise.
+    /// </summary>
+    Merchandise,
+
+    /// <summary>
+    /// Store services.
+    /// </summary>
+    StoreServices,
+
+    /// <summary>
+    /// Tobacco products.
+    /// </summary>
+    Tobacco,
+
+    /// <summary>
+    /// Alcohol.
+    /// </summary>
+    Alcohol,
+
+    /// <summary>
+    /// Food and non-alcoholic beverages.
+    /// </summary>
+    Food,
+
+    /// <summary>
+    /// Lottery tickets.
+    /// </summary>
+    Lottery,
+
+    /// <summary>
+    /// Money orders.
+    /// </summary>
+    MoneyOrders,
+
+    /// <summary>
+    /// Health and beauty care products.
+    /// </summary>
+    HealthAndBeauty,
+
+    /// <summary>
+    /// General publications, such as newspapers and magazines.
+    /// </summary>
+    GeneralPublications,
+
+    /// <summary>
+    /// Prepaid cards and bill payments.
+    /// </summary>
+    PrepaidAndBillPay,
+
+    /// <summary>
+    /// Cannabinoid products.
+    /// </summary>
+    Cannabinoids,
+}
+
+sealed class CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategoryConverter
+    : JsonConverter<CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory>
+{
+    public override CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "gasoline" => CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline,
+            "diesel" => CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Diesel,
+            "off_road_fuel" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.OffRoadFuel,
+            "electric_vehicle_charging" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.ElectricVehicleCharging,
+            "natural_gas" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.NaturalGas,
+            "kerosene" => CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Kerosene,
+            "aviation_fuel" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationFuel,
+            "marine_fuel" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineFuel,
+            "packaged_fuel" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PackagedFuel,
+            "vehicle_products_and_services" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.VehicleProductsAndServices,
+            "aviation_products_and_services" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationProductsAndServices,
+            "marine_products_and_services" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineProductsAndServices,
+            "merchandise" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Merchandise,
+            "store_services" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.StoreServices,
+            "tobacco" => CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Tobacco,
+            "alcohol" => CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Alcohol,
+            "food" => CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Food,
+            "lottery" => CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Lottery,
+            "money_orders" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MoneyOrders,
+            "health_and_beauty" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.HealthAndBeauty,
+            "general_publications" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.GeneralPublications,
+            "prepaid_and_bill_pay" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PrepaidAndBillPay,
+            "cannabinoids" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Cannabinoids,
+            _ => (CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Gasoline =>
+                    "gasoline",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Diesel => "diesel",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.OffRoadFuel =>
+                    "off_road_fuel",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.ElectricVehicleCharging =>
+                    "electric_vehicle_charging",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.NaturalGas =>
+                    "natural_gas",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Kerosene =>
+                    "kerosene",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationFuel =>
+                    "aviation_fuel",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineFuel =>
+                    "marine_fuel",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PackagedFuel =>
+                    "packaged_fuel",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.VehicleProductsAndServices =>
+                    "vehicle_products_and_services",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.AviationProductsAndServices =>
+                    "aviation_products_and_services",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MarineProductsAndServices =>
+                    "marine_products_and_services",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Merchandise =>
+                    "merchandise",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.StoreServices =>
+                    "store_services",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Tobacco =>
+                    "tobacco",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Alcohol =>
+                    "alcohol",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Food => "food",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Lottery =>
+                    "lottery",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.MoneyOrders =>
+                    "money_orders",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.HealthAndBeauty =>
+                    "health_and_beauty",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.GeneralPublications =>
+                    "general_publications",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.PrepaidAndBillPay =>
+                    "prepaid_and_bill_pay",
+                CardCardProgramFleetPurchaseRestrictionsAllowedCategoryCategory.Cannabinoids =>
+                    "cannabinoids",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+[JsonConverter(
+    typeof(JsonModelConverter<
+        CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade,
+        CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeFromRaw
+    >)
+)]
+public sealed record class CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade : JsonModel
+{
+    /// <summary>
+    /// The grade of gasoline that is allowed.
+    /// </summary>
+    public required ApiEnum<
+        string,
+        CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+    > Grade
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade>
+            >("grade");
+        }
+        init { this._rawData.Set("grade", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Grade.Validate();
+    }
+
+    public CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade(
+        CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade cardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade
+    )
+        : base(cardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade) { }
+#pragma warning restore CS8618
+
+    public CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade(
+        FrozenDictionary<string, JsonElement> rawData
+    )
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeFromRaw.FromRawUnchecked"/>
+    public static CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade(
+        ApiEnum<string, CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade> grade
+    )
+        : this()
+    {
+        this.Grade = grade;
+    }
+}
+
+class CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeFromRaw
+    : IFromRawJson<CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade>
+{
+    /// <inheritdoc/>
+    public CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGrade.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// The grade of gasoline that is allowed.
+/// </summary>
+[JsonConverter(typeof(CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGradeConverter))]
+public enum CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade
+{
+    /// <summary>
+    /// Regular gasoline, including blends.
+    /// </summary>
+    Regular,
+
+    /// <summary>
+    /// Mid-grade or plus gasoline, including blends.
+    /// </summary>
+    MidOrPlus,
+
+    /// <summary>
+    /// Premium or super gasoline, including blends.
+    /// </summary>
+    PremiumOrSuper,
+}
+
+sealed class CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGradeConverter
+    : JsonConverter<CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade>
+{
+    public override CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "regular" => CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular,
+            "mid_or_plus" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.MidOrPlus,
+            "premium_or_super" =>
+                CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.PremiumOrSuper,
+            _ => (CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.Regular =>
+                    "regular",
+                CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.MidOrPlus =>
+                    "mid_or_plus",
+                CardCardProgramFleetPurchaseRestrictionsAllowedGasolineGradeGrade.PremiumOrSuper =>
+                    "premium_or_super",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// The type of card.
+/// </summary>
+[JsonConverter(typeof(CardCardProgramProgramTypeConverter))]
+public enum CardCardProgramProgramType
+{
+    /// <summary>
+    /// A corporate credit card.
+    /// </summary>
+    CorporateCredit,
+
+    /// <summary>
+    /// A corporate prepaid card.
+    /// </summary>
+    CorporatePrepaid,
+
+    /// <summary>
+    /// A business credit card.
+    /// </summary>
+    BusinessCredit,
+
+    /// <summary>
+    /// A business debit card.
+    /// </summary>
+    BusinessDebit,
+
+    /// <summary>
+    /// A consumer credit card.
+    /// </summary>
+    ConsumerCredit,
+
+    /// <summary>
+    /// A consumer debit card.
+    /// </summary>
+    ConsumerDebit,
+
+    /// <summary>
+    /// A prepaid card for workplace benefits (FSA/HRA).
+    /// </summary>
+    WorkplaceBenefitsPrepaid,
+
+    /// <summary>
+    /// A fleet card for managing fuel and vehicle expenses.
+    /// </summary>
+    Fleet,
+
+    /// <summary>
+    /// A virtual-only commercial card product for custom interchange agreements.
+    /// </summary>
+    CommercialChoiceOmni,
+
+    /// <summary>
+    /// A prepaid card for employee benefits, such as a health savings account (HSA).
+    /// </summary>
+    EmployeeBenefitsPrepaid,
+}
+
+sealed class CardCardProgramProgramTypeConverter : JsonConverter<CardCardProgramProgramType>
+{
+    public override CardCardProgramProgramType Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "corporate_credit" => CardCardProgramProgramType.CorporateCredit,
+            "corporate_prepaid" => CardCardProgramProgramType.CorporatePrepaid,
+            "business_credit" => CardCardProgramProgramType.BusinessCredit,
+            "business_debit" => CardCardProgramProgramType.BusinessDebit,
+            "consumer_credit" => CardCardProgramProgramType.ConsumerCredit,
+            "consumer_debit" => CardCardProgramProgramType.ConsumerDebit,
+            "workplace_benefits_prepaid" => CardCardProgramProgramType.WorkplaceBenefitsPrepaid,
+            "fleet" => CardCardProgramProgramType.Fleet,
+            "commercial_choice_omni" => CardCardProgramProgramType.CommercialChoiceOmni,
+            "employee_benefits_prepaid" => CardCardProgramProgramType.EmployeeBenefitsPrepaid,
+            _ => (CardCardProgramProgramType)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        CardCardProgramProgramType value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                CardCardProgramProgramType.CorporateCredit => "corporate_credit",
+                CardCardProgramProgramType.CorporatePrepaid => "corporate_prepaid",
+                CardCardProgramProgramType.BusinessCredit => "business_credit",
+                CardCardProgramProgramType.BusinessDebit => "business_debit",
+                CardCardProgramProgramType.ConsumerCredit => "consumer_credit",
+                CardCardProgramProgramType.ConsumerDebit => "consumer_debit",
+                CardCardProgramProgramType.WorkplaceBenefitsPrepaid => "workplace_benefits_prepaid",
+                CardCardProgramProgramType.Fleet => "fleet",
+                CardCardProgramProgramType.CommercialChoiceOmni => "commercial_choice_omni",
+                CardCardProgramProgramType.EmployeeBenefitsPrepaid => "employee_benefits_prepaid",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
 
 /// <summary>

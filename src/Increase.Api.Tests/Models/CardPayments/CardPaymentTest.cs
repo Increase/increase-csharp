@@ -153,6 +153,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -259,6 +263,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -357,6 +365,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -457,6 +469,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -701,7 +717,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -1067,6 +1086,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1257,6 +1280,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1363,6 +1390,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1461,6 +1492,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1561,6 +1596,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -1805,7 +1844,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -2171,6 +2213,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2361,6 +2407,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2467,6 +2517,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2565,6 +2619,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2665,6 +2723,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -2909,7 +2971,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -3275,6 +3340,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -3465,6 +3534,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -3571,6 +3644,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -3669,6 +3746,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -3769,6 +3850,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -4013,7 +4098,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -4379,6 +4467,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -4588,6 +4680,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -4693,6 +4786,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -4791,6 +4888,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -4891,6 +4992,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -5134,7 +5239,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -5495,6 +5603,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -5683,6 +5795,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -5788,6 +5901,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -5886,6 +6003,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -5986,6 +6107,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -6229,7 +6354,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -6590,6 +6718,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -6778,6 +6910,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -6883,6 +7016,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -6981,6 +7118,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -7081,6 +7222,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -7324,7 +7469,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -7685,6 +7833,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -7873,6 +8025,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -7978,6 +8131,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -8076,6 +8233,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -8176,6 +8337,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -8419,7 +8584,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -8780,6 +8948,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -9011,6 +9183,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -9117,6 +9293,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -9215,6 +9395,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -9315,6 +9499,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -9559,7 +9747,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -9925,6 +10116,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -10115,6 +10310,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -10221,6 +10420,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -10319,6 +10522,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -10419,6 +10626,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -10663,7 +10874,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -11029,6 +11243,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -11219,6 +11437,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -11325,6 +11547,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -11423,6 +11649,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -11523,6 +11753,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -11767,7 +12001,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -12133,6 +12370,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -12323,6 +12564,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -12429,6 +12674,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -12527,6 +12776,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -12627,6 +12880,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -12871,7 +13128,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -13237,6 +13497,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -13463,6 +13727,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -13569,6 +13837,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -13667,6 +13939,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -13767,6 +14043,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -14011,7 +14291,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -14377,6 +14660,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -14567,6 +14854,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -14673,6 +14964,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -14771,6 +15066,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -14871,6 +15170,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -15115,7 +15418,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -15481,6 +15787,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -15671,6 +15981,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -15777,6 +16091,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -15875,6 +16193,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -15975,6 +16297,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -16219,7 +16545,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -16585,6 +16914,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -16775,6 +17108,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -16881,6 +17218,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -16979,6 +17320,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -17079,6 +17424,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -17323,7 +17672,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -17689,6 +18041,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -17905,6 +18261,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -18010,6 +18367,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -18108,6 +18469,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -18208,6 +18573,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -18451,7 +18820,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -18812,6 +19184,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -19000,6 +19376,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -19105,6 +19482,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -19203,6 +19584,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -19303,6 +19688,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -19546,7 +19935,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -19907,6 +20299,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -20095,6 +20491,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -20200,6 +20597,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -20298,6 +20699,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -20398,6 +20803,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -20641,7 +21050,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -21002,6 +21414,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -21190,6 +21606,7 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -21295,6 +21712,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -21393,6 +21814,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -21493,6 +21918,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -21736,7 +22165,10 @@ public class CardPaymentTest : TestBase
                             NetFuelPriceCurrency = "net_fuel_price_currency",
                             NetNonFuelPriceAmount = 0,
                             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                             PurchaseType =
                                 CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -22097,6 +22529,10 @@ public class CardPaymentTest : TestBase
                             Fleet = new()
                             {
                                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                             },
                             PointOfServiceEntryMode =
@@ -22328,6 +22764,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -22434,6 +22874,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -22532,6 +22976,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -22632,6 +23080,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -22876,7 +23328,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -23242,6 +23697,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -23432,6 +23891,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -23538,6 +24001,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -23636,6 +24103,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -23736,6 +24207,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -23980,7 +24455,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -24346,6 +24824,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -24536,6 +25018,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -24642,6 +25128,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -24740,6 +25230,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -24840,6 +25334,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -25084,7 +25582,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -25450,6 +25951,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -25640,6 +26145,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -25746,6 +26255,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -25844,6 +26357,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -25944,6 +26461,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -26188,7 +26709,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -26554,6 +27078,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -26774,6 +27302,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -26880,6 +27412,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -26978,6 +27514,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -27078,6 +27618,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -27322,7 +27866,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -27688,6 +28235,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -27878,6 +28429,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -27984,6 +28539,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -28082,6 +28641,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -28182,6 +28745,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -28426,7 +28993,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -28792,6 +29362,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -28982,6 +29556,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -29088,6 +29666,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -29186,6 +29768,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -29286,6 +29872,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -29530,7 +30120,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -29896,6 +30489,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -30086,6 +30683,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::NonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -30192,6 +30793,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -30290,6 +30895,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -30390,6 +30999,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -30634,7 +31247,10 @@ public class CardPaymentTest : TestBase
                                 NetFuelPriceCurrency = "net_fuel_price_currency",
                                 NetNonFuelPriceAmount = 0,
                                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                                NonFuelProductCodes =
+                                [
+                                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                                ],
                                 OdometerReading = 0,
                                 PurchaseType =
                                     CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
@@ -31000,6 +31616,10 @@ public class CardPaymentTest : TestBase
                                 Fleet = new()
                                 {
                                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                                    NonFuelProductCodes =
+                                    [
+                                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                                    ],
                                     OdometerReading = 0,
                                 },
                                 PointOfServiceEntryMode =
@@ -31212,6 +31832,7 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -31316,6 +31937,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -31414,6 +32039,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -31514,6 +32143,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -31757,7 +32390,10 @@ public class ElementTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                         ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -32113,6 +32749,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -32298,6 +32938,7 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -32400,6 +33041,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -32498,6 +33143,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -32597,6 +33246,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -32835,7 +33488,10 @@ public class ElementTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                     ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -33189,6 +33845,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -33395,6 +34055,7 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -33499,6 +34160,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -33597,6 +34262,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -33697,6 +34366,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -33940,7 +34613,10 @@ public class ElementTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                         ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -34296,6 +34972,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -34495,6 +35175,7 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -34599,6 +35280,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -34697,6 +35382,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -34797,6 +35486,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -35040,7 +35733,10 @@ public class ElementTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                         ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -35396,6 +36092,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -35588,6 +36288,7 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -35690,6 +36391,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -35788,6 +36493,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -35887,6 +36596,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -36125,7 +36838,10 @@ public class ElementTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                     ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -36479,6 +37195,10 @@ public class ElementTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -36685,6 +37405,7 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -36789,6 +37510,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -36887,6 +37612,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -36987,6 +37716,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -37230,7 +37963,10 @@ public class ElementTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                         ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -37586,6 +38322,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -37905,6 +38645,7 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -38009,6 +38750,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -38107,6 +38852,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -38207,6 +38956,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -38450,7 +39203,10 @@ public class ElementTest : TestBase
                         NetFuelPriceCurrency = "net_fuel_price_currency",
                         NetNonFuelPriceAmount = 0,
                         NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                         PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                         ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -38806,6 +39562,10 @@ public class ElementTest : TestBase
                         Fleet = new()
                         {
                             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                            NonFuelProductCodes =
+                            [
+                                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                            ],
                             OdometerReading = 0,
                         },
                         PointOfServiceEntryMode =
@@ -41418,6 +42178,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -41516,6 +42277,7 @@ public class CardAuthorizationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -41651,6 +42413,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -41761,6 +42524,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -41866,6 +42630,7 @@ public class CardAuthorizationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -42001,6 +42766,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -42105,6 +42871,7 @@ public class CardAuthorizationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Manual,
@@ -43351,6 +44118,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43368,6 +44136,7 @@ public class NetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43394,6 +44163,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43425,6 +44195,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43449,6 +44220,7 @@ public class NetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43475,6 +44247,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43500,6 +44273,7 @@ public class NetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43633,6 +44407,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43648,6 +44423,7 @@ public class VisaTest : TestBase
         CardPayments::Fleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
         ApiEnum<string, CardPayments::PointOfServiceEntryMode> expectedPointOfServiceEntryMode =
@@ -43673,6 +44449,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43698,6 +44475,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43720,6 +44498,7 @@ public class VisaTest : TestBase
         CardPayments::Fleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
         ApiEnum<string, CardPayments::PointOfServiceEntryMode> expectedPointOfServiceEntryMode =
@@ -43745,6 +44524,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43764,6 +44544,7 @@ public class VisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode = CardPayments::PointOfServiceEntryMode.Unknown,
@@ -43855,13 +44636,24 @@ public class FleetTest : TestBase
         var model = new CardPayments::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<ApiEnum<string, CardPayments::NonFuelProductCode>> expectedNonFuelProductCodes =
+        [
+            CardPayments::NonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -43871,6 +44663,7 @@ public class FleetTest : TestBase
         var model = new CardPayments::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -43889,6 +44682,7 @@ public class FleetTest : TestBase
         var model = new CardPayments::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -43900,9 +44694,19 @@ public class FleetTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<ApiEnum<string, CardPayments::NonFuelProductCode>> expectedNonFuelProductCodes =
+        [
+            CardPayments::NonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -43912,6 +44716,7 @@ public class FleetTest : TestBase
         var model = new CardPayments::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
@@ -43924,12 +44729,511 @@ public class FleetTest : TestBase
         var model = new CardPayments::Fleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
             OdometerReading = 0,
         };
 
         CardPayments::Fleet copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class NonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::NonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::NonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::NonFuelProductCode.EngineService)]
+    [InlineData(CardPayments::NonFuelProductCode.TransmissionService)]
+    [InlineData(CardPayments::NonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::NonFuelProductCode.Repairs)]
+    [InlineData(CardPayments::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(CardPayments::NonFuelProductCode.Tires)]
+    [InlineData(CardPayments::NonFuelProductCode.Batteries)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::NonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::NonFuelProductCode.DeIcing)]
+    [InlineData(CardPayments::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(CardPayments::NonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::NonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::NonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::NonFuelProductCode.CallOutFee)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftRental)]
+    [InlineData(CardPayments::NonFuelProductCode.InstructionFee)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(CardPayments::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(CardPayments::NonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::NonFuelProductCode.CharterFee)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(CardPayments::NonFuelProductCode.CommunicationFee)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(CardPayments::NonFuelProductCode.CargoHandling)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(CardPayments::NonFuelProductCode.Avionics)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(CardPayments::NonFuelProductCode.Catering)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(CardPayments::NonFuelProductCode.Soda)]
+    [InlineData(CardPayments::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::NonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::NonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::NonFuelProductCode.Storage)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftLabor)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftService)]
+    [InlineData(CardPayments::NonFuelProductCode.Transportation)]
+    [InlineData(CardPayments::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(CardPayments::NonFuelProductCode.PilotSupplies)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::NonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::NonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::NonFuelProductCode.ReService)]
+    [InlineData(CardPayments::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(CardPayments::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(CardPayments::NonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::NonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::NonFuelProductCode.ItBladder)]
+    [InlineData(CardPayments::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(CardPayments::NonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::NonFuelProductCode.FlowFee)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(CardPayments::NonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::NonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::NonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::NonFuelProductCode.BrakeFluid)]
+    [InlineData(CardPayments::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(CardPayments::NonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::NonFuelProductCode.Lube)]
+    [InlineData(CardPayments::NonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::NonFuelProductCode.Labor)]
+    [InlineData(CardPayments::NonFuelProductCode.Towing)]
+    [InlineData(CardPayments::NonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleParts)]
+    [InlineData(CardPayments::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(CardPayments::NonFuelProductCode.AirConditioningService)]
+    [InlineData(CardPayments::NonFuelProductCode.ExhaustService)]
+    [InlineData(CardPayments::NonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::NonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::NonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::NonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::NonFuelProductCode.Hoses)]
+    [InlineData(CardPayments::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(CardPayments::NonFuelProductCode.ServicePackage)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleParking)]
+    [InlineData(CardPayments::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherLubricants)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::NonFuelProductCode.AirFilter)]
+    [InlineData(CardPayments::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(CardPayments::NonFuelProductCode.FuelSystem)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(CardPayments::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::NonFuelProductCode.SaltySnacks)]
+    [InlineData(CardPayments::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(CardPayments::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralCandy)]
+    [InlineData(CardPayments::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherDairy)]
+    [InlineData(CardPayments::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(CardPayments::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(CardPayments::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(CardPayments::NonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::NonFuelProductCode.FrozenFoods)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(CardPayments::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(CardPayments::NonFuelProductCode.Wine)]
+    [InlineData(CardPayments::NonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralDeli)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(CardPayments::NonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::NonFuelProductCode.DeliItems)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralLottery)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryInstant)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryOther)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(CardPayments::NonFuelProductCode.HomeDelivery)]
+    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(CardPayments::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPublications)]
+    [InlineData(CardPayments::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(CardPayments::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(CardPayments::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(CardPayments::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(CardPayments::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(CardPayments::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(CardPayments::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(CardPayments::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedB100)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedPropane)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(CardPayments::NonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::NonFuelProductCode.MarineLabor)]
+    [InlineData(CardPayments::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::NonFuelProductCode.SlipRental)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(CardPayments::NonFuelProductCode.Scales)]
+    [InlineData(CardPayments::NonFuelProductCode.Shower)]
+    [InlineData(CardPayments::NonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::NonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::NonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::NonFuelProductCode.TrailerWash)]
+    [InlineData(CardPayments::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(CardPayments::NonFuelProductCode.TollPayments)]
+    [InlineData(CardPayments::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(CardPayments::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(CardPayments::NonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::NonFuelProductCode.Discount)]
+    [InlineData(CardPayments::NonFuelProductCode.Coupon)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(CardPayments::NonFuelProductCode.SplitTender)]
+    [InlineData(CardPayments::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(CardPayments::NonFuelProductCode.LocalDiscount)]
+    [InlineData(CardPayments::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(CardPayments::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(CardPayments::NonFuelProductCode.Tax)]
+    [InlineData(CardPayments::NonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::NonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::NonFuelProductCode.Fee)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        CardPayments::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(CardPayments::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(CardPayments::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(CardPayments::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(CardPayments::NonFuelProductCode.Charity)]
+    [InlineData(CardPayments::NonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::NonFuelProductCode.BottleDeposit)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralIce)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(CardPayments::NonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::NonFuelProductCode.TobaccoOther)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedJuice)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.Unknown)]
+    public void Validation_Works(CardPayments::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::NonFuelProductCode> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::NonFuelProductCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::NonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::NonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::NonFuelProductCode.EngineService)]
+    [InlineData(CardPayments::NonFuelProductCode.TransmissionService)]
+    [InlineData(CardPayments::NonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::NonFuelProductCode.Repairs)]
+    [InlineData(CardPayments::NonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(CardPayments::NonFuelProductCode.Tires)]
+    [InlineData(CardPayments::NonFuelProductCode.Batteries)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleAccessories)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::NonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::NonFuelProductCode.DeIcing)]
+    [InlineData(CardPayments::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
+    [InlineData(CardPayments::NonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::NonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::NonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::NonFuelProductCode.CallOutFee)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftRental)]
+    [InlineData(CardPayments::NonFuelProductCode.InstructionFee)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationProductsServices)]
+    [InlineData(CardPayments::NonFuelProductCode.FlightPlanningFees)]
+    [InlineData(CardPayments::NonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::NonFuelProductCode.CharterFee)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(CardPayments::NonFuelProductCode.CommunicationFee)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftCleaning)]
+    [InlineData(CardPayments::NonFuelProductCode.CargoHandling)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftAccessories)]
+    [InlineData(CardPayments::NonFuelProductCode.Avionics)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftMaintenance)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(CardPayments::NonFuelProductCode.Catering)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralGrocery)]
+    [InlineData(CardPayments::NonFuelProductCode.Soda)]
+    [InlineData(CardPayments::NonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::NonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::NonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::NonFuelProductCode.Storage)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftLabor)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftService)]
+    [InlineData(CardPayments::NonFuelProductCode.Transportation)]
+    [InlineData(CardPayments::NonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(CardPayments::NonFuelProductCode.PilotSupplies)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftParkingFees)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(CardPayments::NonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::NonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::NonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::NonFuelProductCode.ReService)]
+    [InlineData(CardPayments::NonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(CardPayments::NonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(CardPayments::NonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::NonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::NonFuelProductCode.ItBladder)]
+    [InlineData(CardPayments::NonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(CardPayments::NonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::NonFuelProductCode.FlowFee)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(CardPayments::NonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::NonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::NonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::NonFuelProductCode.BrakeFluid)]
+    [InlineData(CardPayments::NonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(CardPayments::NonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::NonFuelProductCode.Lube)]
+    [InlineData(CardPayments::NonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::NonFuelProductCode.Labor)]
+    [InlineData(CardPayments::NonFuelProductCode.Towing)]
+    [InlineData(CardPayments::NonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleParts)]
+    [InlineData(CardPayments::NonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(CardPayments::NonFuelProductCode.AirConditioningService)]
+    [InlineData(CardPayments::NonFuelProductCode.ExhaustService)]
+    [InlineData(CardPayments::NonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::NonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::NonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::NonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::NonFuelProductCode.Hoses)]
+    [InlineData(CardPayments::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
+    [InlineData(CardPayments::NonFuelProductCode.ServicePackage)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleParking)]
+    [InlineData(CardPayments::NonFuelProductCode.TruckTankCleaning)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherLubricants)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
+    [InlineData(CardPayments::NonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::NonFuelProductCode.AirFilter)]
+    [InlineData(CardPayments::NonFuelProductCode.VehiclePreparation)]
+    [InlineData(CardPayments::NonFuelProductCode.FuelSystem)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(CardPayments::NonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::NonFuelProductCode.SaltySnacks)]
+    [InlineData(CardPayments::NonFuelProductCode.AlternativeSnacks)]
+    [InlineData(CardPayments::NonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralCandy)]
+    [InlineData(CardPayments::NonFuelProductCode.FluidMilkProducts)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherDairy)]
+    [InlineData(CardPayments::NonFuelProductCode.GroceriesEdible)]
+    [InlineData(CardPayments::NonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(CardPayments::NonFuelProductCode.GroceriesPerishable)]
+    [InlineData(CardPayments::NonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::NonFuelProductCode.FrozenFoods)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralAlcohol)]
+    [InlineData(CardPayments::NonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(CardPayments::NonFuelProductCode.Wine)]
+    [InlineData(CardPayments::NonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralDeli)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedSandwichesDeliProducts)]
+    [InlineData(CardPayments::NonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::NonFuelProductCode.DeliItems)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralFoodservice)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralLottery)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryInstant)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryOther)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralStoreService)]
+    [InlineData(CardPayments::NonFuelProductCode.HomeDelivery)]
+    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsActivationRecharge)]
+    [InlineData(CardPayments::NonFuelProductCode.MembershipLoyalty)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPublications)]
+    [InlineData(CardPayments::NonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(CardPayments::NonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(CardPayments::NonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(CardPayments::NonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(CardPayments::NonFuelProductCode.RealTimeRecharge)]
+    [InlineData(CardPayments::NonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(CardPayments::NonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(CardPayments::NonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedB100)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedAdditive)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedKerosene)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedPropane)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(CardPayments::NonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::NonFuelProductCode.MarineLabor)]
+    [InlineData(CardPayments::NonFuelProductCode.MarineWorkOrder)]
+    [InlineData(CardPayments::NonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::NonFuelProductCode.SlipRental)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousMarineProductsServices)]
+    [InlineData(CardPayments::NonFuelProductCode.Scales)]
+    [InlineData(CardPayments::NonFuelProductCode.Shower)]
+    [InlineData(CardPayments::NonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::NonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::NonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::NonFuelProductCode.TrailerWash)]
+    [InlineData(CardPayments::NonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
+    [InlineData(CardPayments::NonFuelProductCode.TollPayments)]
+    [InlineData(CardPayments::NonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(CardPayments::NonFuelProductCode.CarCareDetailing)]
+    [InlineData(CardPayments::NonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::NonFuelProductCode.Discount)]
+    [InlineData(CardPayments::NonFuelProductCode.Coupon)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(CardPayments::NonFuelProductCode.SplitTender)]
+    [InlineData(CardPayments::NonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(CardPayments::NonFuelProductCode.LocalDiscount)]
+    [InlineData(CardPayments::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
+    [InlineData(CardPayments::NonFuelProductCode.BottleDepositRefund)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
+    [InlineData(CardPayments::NonFuelProductCode.Tax)]
+    [InlineData(CardPayments::NonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::NonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::NonFuelProductCode.Fee)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        CardPayments::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(CardPayments::NonFuelProductCode.SwtRateCanadian)]
+    [InlineData(CardPayments::NonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(CardPayments::NonFuelProductCode.AviationGasolineFederalExciseTax)]
+    [InlineData(CardPayments::NonFuelProductCode.Charity)]
+    [InlineData(CardPayments::NonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::NonFuelProductCode.BottleDeposit)]
+    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralMerchandise)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralIce)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralTobacco)]
+    [InlineData(CardPayments::NonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::NonFuelProductCode.TobaccoOther)]
+    [InlineData(CardPayments::NonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(CardPayments::NonFuelProductCode.PackagedJuice)]
+    [InlineData(CardPayments::NonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(CardPayments::NonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(CardPayments::NonFuelProductCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::NonFuelProductCode> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::NonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::NonFuelProductCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::NonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -45598,6 +46902,10 @@ public class CardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -45691,6 +46999,10 @@ public class CardBalanceInquiryTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -45815,6 +47127,10 @@ public class CardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -45922,6 +47238,10 @@ public class CardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -46022,6 +47342,10 @@ public class CardBalanceInquiryTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -46146,6 +47470,10 @@ public class CardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -46247,6 +47575,10 @@ public class CardBalanceInquiryTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -47486,6 +48818,10 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -47507,6 +48843,10 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -47536,6 +48876,10 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -47571,6 +48915,10 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -47600,6 +48948,10 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -47629,6 +48981,10 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -47657,6 +49013,10 @@ public class CardBalanceInquiryNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -47798,6 +49158,10 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -47816,6 +49180,10 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
         CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -47851,6 +49219,10 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -47881,6 +49253,10 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -47907,6 +49283,10 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
         CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -47942,6 +49322,10 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -47965,6 +49349,10 @@ public class CardBalanceInquiryNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -48109,13 +49497,32 @@ public class CardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<
+                string,
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -48125,6 +49532,10 @@ public class CardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -48144,6 +49555,10 @@ public class CardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -48156,9 +49571,24 @@ public class CardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<
+                string,
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -48168,6 +49598,10 @@ public class CardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -48180,12 +49614,1262 @@ public class CardBalanceInquiryNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         CardPayments::CardBalanceInquiryNetworkDetailsVisaFleet copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilChange
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EngineService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeService
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Batteries
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HangarFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LandingFee
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CharterFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ReService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirportFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ItBladder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SecureFees
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilFilter
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRotation
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Inspection
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RoadService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirFilter
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeliItems
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SlipRental
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRepair
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TollPayments
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SplitTender
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void Validation_Works(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilChange
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EngineService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeService
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Batteries
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HangarFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LandingFee
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CharterFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ReService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirportFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ItBladder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SecureFees
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OilFilter
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRotation
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Inspection
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RoadService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AirFilter
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DeliItems
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineService
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SlipRental
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TireRepair
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TollPayments
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SplitTender
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice
+    )]
+    [InlineData(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<
+                string,
+                CardPayments::CardBalanceInquiryNetworkDetailsVisaFleetNonFuelProductCode
+            >
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -49754,6 +52438,10 @@ public class CardDeclineTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -49854,6 +52542,10 @@ public class CardDeclineTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -49993,6 +52685,10 @@ public class CardDeclineTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -50107,6 +52803,10 @@ public class CardDeclineTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -50214,6 +52914,10 @@ public class CardDeclineTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -50353,6 +53057,10 @@ public class CardDeclineTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -50461,6 +53169,10 @@ public class CardDeclineTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -51829,6 +54541,10 @@ public class CardDeclineNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -51850,6 +54566,10 @@ public class CardDeclineNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -51879,6 +54599,10 @@ public class CardDeclineNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -51913,6 +54637,10 @@ public class CardDeclineNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -51941,6 +54669,10 @@ public class CardDeclineNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -51970,6 +54702,10 @@ public class CardDeclineNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -51998,6 +54734,10 @@ public class CardDeclineNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -52137,6 +54877,10 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -52155,6 +54899,10 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
         CardPayments::CardDeclineNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -52190,6 +54938,10 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -52219,6 +54971,10 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -52244,6 +55000,10 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
         CardPayments::CardDeclineNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -52279,6 +55039,10 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -52302,6 +55066,10 @@ public class CardDeclineNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -52426,13 +55194,29 @@ public class CardDeclineNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -52442,6 +55226,10 @@ public class CardDeclineNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -52461,6 +55249,10 @@ public class CardDeclineNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -52473,9 +55265,21 @@ public class CardDeclineNetworkDetailsVisaFleetTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -52485,6 +55289,10 @@ public class CardDeclineNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -52497,12 +55305,918 @@ public class CardDeclineNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardDeclineNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         CardPayments::CardDeclineNetworkDetailsVisaFleet copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class CardDeclineNetworkDetailsVisaFleetNonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.EngineService)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Transportation)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void Validation_Works(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode> value =
+            rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.EngineService)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Transportation)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode> value =
+            rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardDeclineNetworkDetailsVisaFleetNonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -54111,6 +57825,10 @@ public class CardFinancialTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -54212,6 +57930,10 @@ public class CardFinancialTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -54348,6 +58070,10 @@ public class CardFinancialTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -54461,6 +58187,10 @@ public class CardFinancialTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -54569,6 +58299,10 @@ public class CardFinancialTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -54705,6 +58439,10 @@ public class CardFinancialTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -54812,6 +58550,10 @@ public class CardFinancialTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -56175,6 +59917,10 @@ public class CardFinancialNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -56196,6 +59942,10 @@ public class CardFinancialNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -56225,6 +59975,10 @@ public class CardFinancialNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -56259,6 +60013,10 @@ public class CardFinancialNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -56287,6 +60045,10 @@ public class CardFinancialNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -56316,6 +60078,10 @@ public class CardFinancialNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -56344,6 +60110,10 @@ public class CardFinancialNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -56485,6 +60255,10 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -56503,6 +60277,10 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
         CardPayments::CardFinancialNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -56538,6 +60316,10 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -56568,6 +60350,10 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -56594,6 +60380,10 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
         CardPayments::CardFinancialNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -56629,6 +60419,10 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -56652,6 +60446,10 @@ public class CardFinancialNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -56792,13 +60590,29 @@ public class CardFinancialNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -56808,6 +60622,10 @@ public class CardFinancialNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -56827,6 +60645,10 @@ public class CardFinancialNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -56839,9 +60661,21 @@ public class CardFinancialNetworkDetailsVisaFleetTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -56851,6 +60685,10 @@ public class CardFinancialNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -56863,12 +60701,990 @@ public class CardFinancialNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardFinancialNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         CardPayments::CardFinancialNetworkDetailsVisaFleet copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class CardFinancialNetworkDetailsVisaFleetNonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.EngineService)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void Validation_Works(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.EngineService)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardFinancialNetworkDetailsVisaFleetNonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -62960,7 +67776,10 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                     ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -63127,7 +67946,10 @@ public class CardRefundTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                NonFuelProductCodes =
+                [
+                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                 ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -63319,7 +68141,10 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                     ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -63494,7 +68319,10 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                     ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -63668,7 +68496,10 @@ public class CardRefundTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                NonFuelProductCodes =
+                [
+                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                 ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -63860,7 +68691,10 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                     ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -64029,7 +68863,10 @@ public class CardRefundTest : TestBase
                     NetFuelPriceCurrency = "net_fuel_price_currency",
                     NetNonFuelPriceAmount = 0,
                     NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                    NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                     PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                     ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -64821,7 +69658,10 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                NonFuelProductCodes =
+                [
+                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                 ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -64930,7 +69770,7 @@ public class PurchaseDetailsTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+            NonFuelProductCodes = [CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
             ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -65055,7 +69895,10 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                NonFuelProductCodes =
+                [
+                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                 ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -65178,7 +70021,10 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                NonFuelProductCodes =
+                [
+                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                 ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -65294,7 +70140,7 @@ public class PurchaseDetailsTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+            NonFuelProductCodes = [CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
             ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -65419,7 +70265,10 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                NonFuelProductCodes =
+                [
+                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                 ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -65536,7 +70385,10 @@ public class PurchaseDetailsTest : TestBase
                 NetFuelPriceCurrency = "net_fuel_price_currency",
                 NetNonFuelPriceAmount = 0,
                 NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-                NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+                NonFuelProductCodes =
+                [
+                    CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
                 PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
                 ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -65977,7 +70829,7 @@ public class PurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+            NonFuelProductCodes = [CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
             ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -66002,9 +70854,11 @@ public class PurchaseDetailsFleetTest : TestBase
         string expectedNetFuelPriceCurrency = "net_fuel_price_currency";
         long expectedNetNonFuelPriceAmount = 0;
         string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
-        List<ApiEnum<string, CardPayments::NonFuelProductCode>> expectedNonFuelProductCodes =
+        List<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
         [
-            CardPayments::NonFuelProductCode.MotorOil,
+            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
         ];
         long expectedOdometerReading = 0;
         ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType> expectedPurchaseType =
@@ -66058,7 +70912,7 @@ public class PurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+            NonFuelProductCodes = [CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
             ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -66093,7 +70947,7 @@ public class PurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+            NonFuelProductCodes = [CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
             ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -66125,9 +70979,11 @@ public class PurchaseDetailsFleetTest : TestBase
         string expectedNetFuelPriceCurrency = "net_fuel_price_currency";
         long expectedNetNonFuelPriceAmount = 0;
         string expectedNetNonFuelPriceCurrency = "net_non_fuel_price_currency";
-        List<ApiEnum<string, CardPayments::NonFuelProductCode>> expectedNonFuelProductCodes =
+        List<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
         [
-            CardPayments::NonFuelProductCode.MotorOil,
+            CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil,
         ];
         long expectedOdometerReading = 0;
         ApiEnum<string, CardPayments::PurchaseDetailsFleetPurchaseType> expectedPurchaseType =
@@ -66181,7 +71037,7 @@ public class PurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+            NonFuelProductCodes = [CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
             ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -66210,7 +71066,7 @@ public class PurchaseDetailsFleetTest : TestBase
             NetFuelPriceCurrency = "net_fuel_price_currency",
             NetNonFuelPriceAmount = 0,
             NetNonFuelPriceCurrency = "net_non_fuel_price_currency",
-            NonFuelProductCodes = [CardPayments::NonFuelProductCode.MotorOil],
+            NonFuelProductCodes = [CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil],
             OdometerReading = 0,
             PurchaseType = CardPayments::PurchaseDetailsFleetPurchaseType.FuelPurchase,
             ServiceType = CardPayments::PurchaseDetailsFleetServiceType.FullService,
@@ -66605,483 +71461,536 @@ public class PurchaseDetailsFleetFuelUnitOfMeasureTest : TestBase
     }
 }
 
-public class NonFuelProductCodeTest : TestBase
+public class PurchaseDetailsFleetNonFuelProductCodeTest : TestBase
 {
     [Theory]
-    [InlineData(CardPayments::NonFuelProductCode.MotorOil)]
-    [InlineData(CardPayments::NonFuelProductCode.OilChange)]
-    [InlineData(CardPayments::NonFuelProductCode.EngineService)]
-    [InlineData(CardPayments::NonFuelProductCode.TransmissionService)]
-    [InlineData(CardPayments::NonFuelProductCode.BrakeService)]
-    [InlineData(CardPayments::NonFuelProductCode.Repairs)]
-    [InlineData(CardPayments::NonFuelProductCode.TiresBatteriesAndAccessories)]
-    [InlineData(CardPayments::NonFuelProductCode.Tires)]
-    [InlineData(CardPayments::NonFuelProductCode.Batteries)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleAccessories)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleGlass)]
-    [InlineData(CardPayments::NonFuelProductCode.CarWash)]
-    [InlineData(CardPayments::NonFuelProductCode.DeIcing)]
-    [InlineData(CardPayments::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
-    [InlineData(CardPayments::NonFuelProductCode.HangarFee)]
-    [InlineData(CardPayments::NonFuelProductCode.LandingFee)]
-    [InlineData(CardPayments::NonFuelProductCode.RampFees)]
-    [InlineData(CardPayments::NonFuelProductCode.CallOutFee)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftRental)]
-    [InlineData(CardPayments::NonFuelProductCode.InstructionFee)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationProductsServices)]
-    [InlineData(CardPayments::NonFuelProductCode.FlightPlanningFees)]
-    [InlineData(CardPayments::NonFuelProductCode.WeatherFees)]
-    [InlineData(CardPayments::NonFuelProductCode.CharterFee)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundHauling)]
-    [InlineData(CardPayments::NonFuelProductCode.CommunicationFee)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftCleaning)]
-    [InlineData(CardPayments::NonFuelProductCode.CargoHandling)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftAccessories)]
-    [InlineData(CardPayments::NonFuelProductCode.Avionics)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftMaintenance)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftFuelAdditive)]
-    [InlineData(CardPayments::NonFuelProductCode.Catering)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralHealthBeautyCare)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralGrocery)]
-    [InlineData(CardPayments::NonFuelProductCode.Soda)]
-    [InlineData(CardPayments::NonFuelProductCode.BeerAlcoholic)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralDairy)]
-    [InlineData(CardPayments::NonFuelProductCode.Miscellaneous)]
-    [InlineData(CardPayments::NonFuelProductCode.SalesTax)]
-    [InlineData(CardPayments::NonFuelProductCode.Storage)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundPowerUnit)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftLabor)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftWorkOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftService)]
-    [InlineData(CardPayments::NonFuelProductCode.Transportation)]
-    [InlineData(CardPayments::NonFuelProductCode.FlightPlansWeatherBrief)]
-    [InlineData(CardPayments::NonFuelProductCode.PilotSupplies)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftParkingFees)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftTieDownFees)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftSanitationFees)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftParts)]
-    [InlineData(CardPayments::NonFuelProductCode.Oxygen)]
-    [InlineData(CardPayments::NonFuelProductCode.DeFuel)]
-    [InlineData(CardPayments::NonFuelProductCode.ReService)]
-    [InlineData(CardPayments::NonFuelProductCode.StaticDissipaterAdditive)]
-    [InlineData(CardPayments::NonFuelProductCode.CorrosionInhibitor)]
-    [InlineData(CardPayments::NonFuelProductCode.AirportFees)]
-    [InlineData(CardPayments::NonFuelProductCode.OvertimeFees)]
-    [InlineData(CardPayments::NonFuelProductCode.ItBladder)]
-    [InlineData(CardPayments::NonFuelProductCode.GroundEquipmentServiceFees)]
-    [InlineData(CardPayments::NonFuelProductCode.SecureFees)]
-    [InlineData(CardPayments::NonFuelProductCode.FlowFee)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralAutomotiveMerchandise)]
-    [InlineData(CardPayments::NonFuelProductCode.OilFilter)]
-    [InlineData(CardPayments::NonFuelProductCode.WorkOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.AntiFreeze)]
-    [InlineData(CardPayments::NonFuelProductCode.WasherFluid)]
-    [InlineData(CardPayments::NonFuelProductCode.BrakeFluid)]
-    [InlineData(CardPayments::NonFuelProductCode.FederalExciseTaxTires)]
-    [InlineData(CardPayments::NonFuelProductCode.TireRotation)]
-    [InlineData(CardPayments::NonFuelProductCode.Lube)]
-    [InlineData(CardPayments::NonFuelProductCode.Inspection)]
-    [InlineData(CardPayments::NonFuelProductCode.Labor)]
-    [InlineData(CardPayments::NonFuelProductCode.Towing)]
-    [InlineData(CardPayments::NonFuelProductCode.RoadService)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleParts)]
-    [InlineData(CardPayments::NonFuelProductCode.PreventativeMaintenance)]
-    [InlineData(CardPayments::NonFuelProductCode.AirConditioningService)]
-    [InlineData(CardPayments::NonFuelProductCode.ExhaustService)]
-    [InlineData(CardPayments::NonFuelProductCode.BodyWork)]
-    [InlineData(CardPayments::NonFuelProductCode.SyntheticOil)]
-    [InlineData(CardPayments::NonFuelProductCode.Lamps)]
-    [InlineData(CardPayments::NonFuelProductCode.Wipers)]
-    [InlineData(CardPayments::NonFuelProductCode.Hoses)]
-    [InlineData(CardPayments::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
-    [InlineData(CardPayments::NonFuelProductCode.ServicePackage)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleParking)]
-    [InlineData(CardPayments::NonFuelProductCode.TruckTankCleaning)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherLubricants)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleRental)]
-    [InlineData(CardPayments::NonFuelProductCode.AirFilter)]
-    [InlineData(CardPayments::NonFuelProductCode.VehiclePreparation)]
-    [InlineData(CardPayments::NonFuelProductCode.FuelSystem)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralDispensedBeverage)]
-    [InlineData(CardPayments::NonFuelProductCode.HotDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.ColdDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.FrozenDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralSnacks)]
-    [InlineData(CardPayments::NonFuelProductCode.SaltySnacks)]
-    [InlineData(CardPayments::NonFuelProductCode.AlternativeSnacks)]
-    [InlineData(CardPayments::NonFuelProductCode.SweetSnacksPackaged)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralCandy)]
-    [InlineData(CardPayments::NonFuelProductCode.FluidMilkProducts)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedIceCreamNovelties)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherDairy)]
-    [InlineData(CardPayments::NonFuelProductCode.GroceriesEdible)]
-    [InlineData(CardPayments::NonFuelProductCode.GroceriesNonEdible)]
-    [InlineData(CardPayments::NonFuelProductCode.GroceriesPerishable)]
-    [InlineData(CardPayments::NonFuelProductCode.BreadPackaged)]
-    [InlineData(CardPayments::NonFuelProductCode.FrozenFoods)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralAlcohol)]
-    [InlineData(CardPayments::NonFuelProductCode.BeerNonAlcoholic)]
-    [InlineData(CardPayments::NonFuelProductCode.Wine)]
-    [InlineData(CardPayments::NonFuelProductCode.Liquor)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralDeli)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedSandwichesDeliProducts)]
-    [InlineData(CardPayments::NonFuelProductCode.PreparedFoods)]
-    [InlineData(CardPayments::NonFuelProductCode.DeliItems)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralFoodservice)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralLottery)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryInstant)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryOnline)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryOther)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralMoneyOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderVendorPayment)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderPayrollCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderGiftCertificate)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRefundCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderOfficialCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRebateCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderDividendCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderUtilityCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralStoreService)]
-    [InlineData(CardPayments::NonFuelProductCode.HomeDelivery)]
-    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsPurchase)]
-    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsActivationRecharge)]
-    [InlineData(CardPayments::NonFuelProductCode.MembershipLoyalty)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPublications)]
-    [InlineData(CardPayments::NonFuelProductCode.PinActivatePrepaidCard)]
-    [InlineData(CardPayments::NonFuelProductCode.PinReturnPrepaidCard)]
-    [InlineData(CardPayments::NonFuelProductCode.EnableDeviceHandsetUnlock)]
-    [InlineData(CardPayments::NonFuelProductCode.DisableDeviceHandsetLock)]
-    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
-    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardReload)]
-    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardReload)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeReload)]
-    [InlineData(CardPayments::NonFuelProductCode.RealTimeRecharge)]
-    [InlineData(CardPayments::NonFuelProductCode.WirelessRealTimeRecharge)]
-    [InlineData(CardPayments::NonFuelProductCode.SinglePayeeBillPay)]
-    [InlineData(CardPayments::NonFuelProductCode.MultiplePayeeBillPay)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedDieselExhaustFluid)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedB99)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedB100)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedAdditive)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedKerosene)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedPropane)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousPackagedFuels)]
-    [InlineData(CardPayments::NonFuelProductCode.MarineService)]
-    [InlineData(CardPayments::NonFuelProductCode.MarineLabor)]
-    [InlineData(CardPayments::NonFuelProductCode.MarineWorkOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.LaunchFee)]
-    [InlineData(CardPayments::NonFuelProductCode.SlipRental)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousMarineProductsServices)]
-    [InlineData(CardPayments::NonFuelProductCode.Scales)]
-    [InlineData(CardPayments::NonFuelProductCode.Shower)]
-    [InlineData(CardPayments::NonFuelProductCode.TireRepair)]
-    [InlineData(CardPayments::NonFuelProductCode.Lodging)]
-    [InlineData(CardPayments::NonFuelProductCode.WashOut)]
-    [InlineData(CardPayments::NonFuelProductCode.TrailerWash)]
-    [InlineData(CardPayments::NonFuelProductCode.RecreationalVehicleDumpFee)]
-    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleChargingFee)]
-    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
-    [InlineData(CardPayments::NonFuelProductCode.TollPayments)]
-    [InlineData(CardPayments::NonFuelProductCode.SelfServiceCarWash)]
-    [InlineData(CardPayments::NonFuelProductCode.CarCareDetailing)]
-    [InlineData(CardPayments::NonFuelProductCode.Cannabidiol)]
-    [InlineData(CardPayments::NonFuelProductCode.Discount)]
-    [InlineData(CardPayments::NonFuelProductCode.Coupon)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutInstant)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOnline)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOther)]
-    [InlineData(CardPayments::NonFuelProductCode.SplitTender)]
-    [InlineData(CardPayments::NonFuelProductCode.TaxDiscountForgiven)]
-    [InlineData(CardPayments::NonFuelProductCode.LocalDiscount)]
-    [InlineData(CardPayments::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
-    [InlineData(CardPayments::NonFuelProductCode.BottleDepositRefund)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
-    [InlineData(CardPayments::NonFuelProductCode.Tax)]
-    [InlineData(CardPayments::NonFuelProductCode.CashBack)]
-    [InlineData(CardPayments::NonFuelProductCode.CashBackFee)]
-    [InlineData(CardPayments::NonFuelProductCode.Fee)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.EngineService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TransmissionService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Repairs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Batteries)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleAccessories)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DeIcing)]
     [InlineData(
-        CardPayments::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftRental)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.InstructionFee)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FlightPlanningFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CharterFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CommunicationFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftCleaning)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftAccessories)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Avionics)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftMaintenance)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Catering)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralGrocery)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Soda)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Storage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Transportation)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftParkingFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ReService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ItBladder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FlowFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AirConditioningService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ExhaustService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ServicePackage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleParking)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TruckTankCleaning)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherLubricants)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AirFilter)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehiclePreparation)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AlternativeSnacks)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FluidMilkProducts)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroceriesEdible)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroceriesPerishable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralAlcohol)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DeliItems)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralFoodservice)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralLottery)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryInstant)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralStoreService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MembershipLoyalty)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPublications)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RealTimeRecharge)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedAdditive)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedKerosene)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedPropane)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MarineWorkOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TollPayments)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CarCareDetailing)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Coupon)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SplitTender)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BottleDepositRefund)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Fee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
     )]
     [InlineData(
-        CardPayments::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
     )]
-    [InlineData(CardPayments::NonFuelProductCode.SwtRateCanadian)]
-    [InlineData(CardPayments::NonFuelProductCode.JetFederalExciseTax)]
-    [InlineData(CardPayments::NonFuelProductCode.AviationGasolineFederalExciseTax)]
-    [InlineData(CardPayments::NonFuelProductCode.Charity)]
-    [InlineData(CardPayments::NonFuelProductCode.Gratuity)]
-    [InlineData(CardPayments::NonFuelProductCode.BottleDeposit)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAdministrative)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralMerchandise)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralIce)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralTobacco)]
-    [InlineData(CardPayments::NonFuelProductCode.Cigarettes)]
-    [InlineData(CardPayments::NonFuelProductCode.TobaccoOther)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPackagedBeverage)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedJuice)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherPackagedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.Unknown)]
-    public void Validation_Works(CardPayments::NonFuelProductCode rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SwtRateCanadian)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralMerchandise)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralTobacco)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Unknown)]
+    public void Validation_Works(CardPayments::PurchaseDetailsFleetNonFuelProductCode rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::NonFuelProductCode> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode> value = rawValue;
         value.Validate();
     }
 
     [Fact]
     public void InvalidEnumValidationThrows_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::NonFuelProductCode>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
 
         Assert.NotNull(value);
         Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
     }
 
     [Theory]
-    [InlineData(CardPayments::NonFuelProductCode.MotorOil)]
-    [InlineData(CardPayments::NonFuelProductCode.OilChange)]
-    [InlineData(CardPayments::NonFuelProductCode.EngineService)]
-    [InlineData(CardPayments::NonFuelProductCode.TransmissionService)]
-    [InlineData(CardPayments::NonFuelProductCode.BrakeService)]
-    [InlineData(CardPayments::NonFuelProductCode.Repairs)]
-    [InlineData(CardPayments::NonFuelProductCode.TiresBatteriesAndAccessories)]
-    [InlineData(CardPayments::NonFuelProductCode.Tires)]
-    [InlineData(CardPayments::NonFuelProductCode.Batteries)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleAccessories)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleGlass)]
-    [InlineData(CardPayments::NonFuelProductCode.CarWash)]
-    [InlineData(CardPayments::NonFuelProductCode.DeIcing)]
-    [InlineData(CardPayments::NonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat)]
-    [InlineData(CardPayments::NonFuelProductCode.HangarFee)]
-    [InlineData(CardPayments::NonFuelProductCode.LandingFee)]
-    [InlineData(CardPayments::NonFuelProductCode.RampFees)]
-    [InlineData(CardPayments::NonFuelProductCode.CallOutFee)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftRental)]
-    [InlineData(CardPayments::NonFuelProductCode.InstructionFee)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationProductsServices)]
-    [InlineData(CardPayments::NonFuelProductCode.FlightPlanningFees)]
-    [InlineData(CardPayments::NonFuelProductCode.WeatherFees)]
-    [InlineData(CardPayments::NonFuelProductCode.CharterFee)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundHauling)]
-    [InlineData(CardPayments::NonFuelProductCode.CommunicationFee)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftCleaning)]
-    [InlineData(CardPayments::NonFuelProductCode.CargoHandling)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftAccessories)]
-    [InlineData(CardPayments::NonFuelProductCode.Avionics)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftMaintenance)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftFuelAdditive)]
-    [InlineData(CardPayments::NonFuelProductCode.Catering)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralHealthBeautyCare)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralGrocery)]
-    [InlineData(CardPayments::NonFuelProductCode.Soda)]
-    [InlineData(CardPayments::NonFuelProductCode.BeerAlcoholic)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralDairy)]
-    [InlineData(CardPayments::NonFuelProductCode.Miscellaneous)]
-    [InlineData(CardPayments::NonFuelProductCode.SalesTax)]
-    [InlineData(CardPayments::NonFuelProductCode.Storage)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftGroundPowerUnit)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftLabor)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftWorkOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftService)]
-    [InlineData(CardPayments::NonFuelProductCode.Transportation)]
-    [InlineData(CardPayments::NonFuelProductCode.FlightPlansWeatherBrief)]
-    [InlineData(CardPayments::NonFuelProductCode.PilotSupplies)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftParkingFees)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftTieDownFees)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftSanitationFees)]
-    [InlineData(CardPayments::NonFuelProductCode.AircraftParts)]
-    [InlineData(CardPayments::NonFuelProductCode.Oxygen)]
-    [InlineData(CardPayments::NonFuelProductCode.DeFuel)]
-    [InlineData(CardPayments::NonFuelProductCode.ReService)]
-    [InlineData(CardPayments::NonFuelProductCode.StaticDissipaterAdditive)]
-    [InlineData(CardPayments::NonFuelProductCode.CorrosionInhibitor)]
-    [InlineData(CardPayments::NonFuelProductCode.AirportFees)]
-    [InlineData(CardPayments::NonFuelProductCode.OvertimeFees)]
-    [InlineData(CardPayments::NonFuelProductCode.ItBladder)]
-    [InlineData(CardPayments::NonFuelProductCode.GroundEquipmentServiceFees)]
-    [InlineData(CardPayments::NonFuelProductCode.SecureFees)]
-    [InlineData(CardPayments::NonFuelProductCode.FlowFee)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralAutomotiveMerchandise)]
-    [InlineData(CardPayments::NonFuelProductCode.OilFilter)]
-    [InlineData(CardPayments::NonFuelProductCode.WorkOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.AntiFreeze)]
-    [InlineData(CardPayments::NonFuelProductCode.WasherFluid)]
-    [InlineData(CardPayments::NonFuelProductCode.BrakeFluid)]
-    [InlineData(CardPayments::NonFuelProductCode.FederalExciseTaxTires)]
-    [InlineData(CardPayments::NonFuelProductCode.TireRotation)]
-    [InlineData(CardPayments::NonFuelProductCode.Lube)]
-    [InlineData(CardPayments::NonFuelProductCode.Inspection)]
-    [InlineData(CardPayments::NonFuelProductCode.Labor)]
-    [InlineData(CardPayments::NonFuelProductCode.Towing)]
-    [InlineData(CardPayments::NonFuelProductCode.RoadService)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleParts)]
-    [InlineData(CardPayments::NonFuelProductCode.PreventativeMaintenance)]
-    [InlineData(CardPayments::NonFuelProductCode.AirConditioningService)]
-    [InlineData(CardPayments::NonFuelProductCode.ExhaustService)]
-    [InlineData(CardPayments::NonFuelProductCode.BodyWork)]
-    [InlineData(CardPayments::NonFuelProductCode.SyntheticOil)]
-    [InlineData(CardPayments::NonFuelProductCode.Lamps)]
-    [InlineData(CardPayments::NonFuelProductCode.Wipers)]
-    [InlineData(CardPayments::NonFuelProductCode.Hoses)]
-    [InlineData(CardPayments::NonFuelProductCode.TireRelatedWheelBalanceValveStem)]
-    [InlineData(CardPayments::NonFuelProductCode.ServicePackage)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleParking)]
-    [InlineData(CardPayments::NonFuelProductCode.TruckTankCleaning)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherLubricants)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleFuelAdditivesTreatmentInjected)]
-    [InlineData(CardPayments::NonFuelProductCode.VehicleRental)]
-    [InlineData(CardPayments::NonFuelProductCode.AirFilter)]
-    [InlineData(CardPayments::NonFuelProductCode.VehiclePreparation)]
-    [InlineData(CardPayments::NonFuelProductCode.FuelSystem)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousVehicleProductsServices)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralDispensedBeverage)]
-    [InlineData(CardPayments::NonFuelProductCode.HotDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.ColdDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.FrozenDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherDispensedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralSnacks)]
-    [InlineData(CardPayments::NonFuelProductCode.SaltySnacks)]
-    [InlineData(CardPayments::NonFuelProductCode.AlternativeSnacks)]
-    [InlineData(CardPayments::NonFuelProductCode.SweetSnacksPackaged)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralCandy)]
-    [InlineData(CardPayments::NonFuelProductCode.FluidMilkProducts)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedIceCreamNovelties)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherDairy)]
-    [InlineData(CardPayments::NonFuelProductCode.GroceriesEdible)]
-    [InlineData(CardPayments::NonFuelProductCode.GroceriesNonEdible)]
-    [InlineData(CardPayments::NonFuelProductCode.GroceriesPerishable)]
-    [InlineData(CardPayments::NonFuelProductCode.BreadPackaged)]
-    [InlineData(CardPayments::NonFuelProductCode.FrozenFoods)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralAlcohol)]
-    [InlineData(CardPayments::NonFuelProductCode.BeerNonAlcoholic)]
-    [InlineData(CardPayments::NonFuelProductCode.Wine)]
-    [InlineData(CardPayments::NonFuelProductCode.Liquor)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralDeli)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedSandwichesDeliProducts)]
-    [InlineData(CardPayments::NonFuelProductCode.PreparedFoods)]
-    [InlineData(CardPayments::NonFuelProductCode.DeliItems)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralFoodservice)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralLottery)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryInstant)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryOnline)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryOther)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralMoneyOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderVendorPayment)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderPayrollCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderGiftCertificate)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRefundCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderOfficialCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderRebateCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderDividendCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.MoneyOrderUtilityCheck)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralStoreService)]
-    [InlineData(CardPayments::NonFuelProductCode.HomeDelivery)]
-    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsPurchase)]
-    [InlineData(CardPayments::NonFuelProductCode.PrepaidCardsActivationRecharge)]
-    [InlineData(CardPayments::NonFuelProductCode.MembershipLoyalty)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPublications)]
-    [InlineData(CardPayments::NonFuelProductCode.PinActivatePrepaidCard)]
-    [InlineData(CardPayments::NonFuelProductCode.PinReturnPrepaidCard)]
-    [InlineData(CardPayments::NonFuelProductCode.EnableDeviceHandsetUnlock)]
-    [InlineData(CardPayments::NonFuelProductCode.DisableDeviceHandsetLock)]
-    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.ThirdPartyPrepaidCardReload)]
-    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.FinancialPrepaidCardReload)]
-    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.ProprietaryPrepaidCardReload)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeActivate)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPurposeReload)]
-    [InlineData(CardPayments::NonFuelProductCode.RealTimeRecharge)]
-    [InlineData(CardPayments::NonFuelProductCode.WirelessRealTimeRecharge)]
-    [InlineData(CardPayments::NonFuelProductCode.SinglePayeeBillPay)]
-    [InlineData(CardPayments::NonFuelProductCode.MultiplePayeeBillPay)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedDieselExhaustFluid)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedB99)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedB100)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedAdditive)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedKerosene)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedPropane)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousPackagedFuels)]
-    [InlineData(CardPayments::NonFuelProductCode.MarineService)]
-    [InlineData(CardPayments::NonFuelProductCode.MarineLabor)]
-    [InlineData(CardPayments::NonFuelProductCode.MarineWorkOrder)]
-    [InlineData(CardPayments::NonFuelProductCode.LaunchFee)]
-    [InlineData(CardPayments::NonFuelProductCode.SlipRental)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousMarineProductsServices)]
-    [InlineData(CardPayments::NonFuelProductCode.Scales)]
-    [InlineData(CardPayments::NonFuelProductCode.Shower)]
-    [InlineData(CardPayments::NonFuelProductCode.TireRepair)]
-    [InlineData(CardPayments::NonFuelProductCode.Lodging)]
-    [InlineData(CardPayments::NonFuelProductCode.WashOut)]
-    [InlineData(CardPayments::NonFuelProductCode.TrailerWash)]
-    [InlineData(CardPayments::NonFuelProductCode.RecreationalVehicleDumpFee)]
-    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleChargingFee)]
-    [InlineData(CardPayments::NonFuelProductCode.ElectricVehicleBatteryExchanges)]
-    [InlineData(CardPayments::NonFuelProductCode.TollPayments)]
-    [InlineData(CardPayments::NonFuelProductCode.SelfServiceCarWash)]
-    [InlineData(CardPayments::NonFuelProductCode.CarCareDetailing)]
-    [InlineData(CardPayments::NonFuelProductCode.Cannabidiol)]
-    [InlineData(CardPayments::NonFuelProductCode.Discount)]
-    [InlineData(CardPayments::NonFuelProductCode.Coupon)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutInstant)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOnline)]
-    [InlineData(CardPayments::NonFuelProductCode.LotteryPayOutOther)]
-    [InlineData(CardPayments::NonFuelProductCode.SplitTender)]
-    [InlineData(CardPayments::NonFuelProductCode.TaxDiscountForgiven)]
-    [InlineData(CardPayments::NonFuelProductCode.LocalDiscount)]
-    [InlineData(CardPayments::NonFuelProductCode.PointOfSaleLoyaltyReservedDiscount)]
-    [InlineData(CardPayments::NonFuelProductCode.BottleDepositRefund)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousNegativeAdministrative)]
-    [InlineData(CardPayments::NonFuelProductCode.Tax)]
-    [InlineData(CardPayments::NonFuelProductCode.CashBack)]
-    [InlineData(CardPayments::NonFuelProductCode.CashBackFee)]
-    [InlineData(CardPayments::NonFuelProductCode.Fee)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OilChange)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.EngineService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TransmissionService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Repairs)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TiresBatteriesAndAccessories)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Batteries)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleAccessories)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DeIcing)]
     [InlineData(
-        CardPayments::NonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftRental)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.InstructionFee)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FlightPlanningFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CharterFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftGroundHauling)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CommunicationFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftCleaning)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CargoHandling)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftAccessories)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Avionics)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftMaintenance)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftFuelAdditive)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Catering)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralHealthBeautyCare)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralGrocery)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Soda)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BeerAlcoholic)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Miscellaneous)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Storage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftGroundPowerUnit)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftLabor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftWorkOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Transportation)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FlightPlansWeatherBrief)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PilotSupplies)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftParkingFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftTieDownFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftSanitationFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AircraftParts)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ReService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.StaticDissipaterAdditive)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CorrosionInhibitor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ItBladder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroundEquipmentServiceFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FlowFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralAutomotiveMerchandise)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FederalExciseTaxTires)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PreventativeMaintenance)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AirConditioningService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ExhaustService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ServicePackage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleParking)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TruckTankCleaning)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherLubricants)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehicleRental)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AirFilter)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.VehiclePreparation)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralDispensedBeverage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.HotDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ColdDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FrozenDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherDispensedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralSnacks)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.AlternativeSnacks)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SweetSnacksPackaged)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FluidMilkProducts)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedIceCreamNovelties)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroceriesEdible)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroceriesNonEdible)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GroceriesPerishable)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BreadPackaged)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralAlcohol)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BeerNonAlcoholic)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PreparedFoods)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DeliItems)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralFoodservice)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralLottery)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryInstant)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryOnline)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralMoneyOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderVendorPayment)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderPayrollCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderGiftCertificate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderRefundCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderOfficialCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderRebateCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderDividendCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MoneyOrderUtilityCheck)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralStoreService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PrepaidCardsPurchase)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MembershipLoyalty)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPublications)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PinActivatePrepaidCard)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PinReturnPrepaidCard)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.EnableDeviceHandsetUnlock)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.DisableDeviceHandsetLock)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ThirdPartyPrepaidCardReload)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardActivate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.FinancialPrepaidCardReload)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ProprietaryPrepaidCardReload)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPurposeActivate)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPurposeReload)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RealTimeRecharge)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WirelessRealTimeRecharge)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SinglePayeeBillPay)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MultiplePayeeBillPay)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedDieselExhaustFluid)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedAdditive)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedKerosene)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedPropane)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousPackagedFuels)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MarineService)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MarineWorkOrder)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.RecreationalVehicleDumpFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.ElectricVehicleChargingFee)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TollPayments)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SelfServiceCarWash)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CarCareDetailing)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Coupon)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryPayOutInstant)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOnline)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LotteryPayOutOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SplitTender)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TaxDiscountForgiven)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.LocalDiscount)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BottleDepositRefund)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Fee)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousAviationTax)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
     )]
     [InlineData(
-        CardPayments::NonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
     )]
-    [InlineData(CardPayments::NonFuelProductCode.SwtRateCanadian)]
-    [InlineData(CardPayments::NonFuelProductCode.JetFederalExciseTax)]
-    [InlineData(CardPayments::NonFuelProductCode.AviationGasolineFederalExciseTax)]
-    [InlineData(CardPayments::NonFuelProductCode.Charity)]
-    [InlineData(CardPayments::NonFuelProductCode.Gratuity)]
-    [InlineData(CardPayments::NonFuelProductCode.BottleDeposit)]
-    [InlineData(CardPayments::NonFuelProductCode.MiscellaneousAdministrative)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralMerchandise)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralIce)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralTobacco)]
-    [InlineData(CardPayments::NonFuelProductCode.Cigarettes)]
-    [InlineData(CardPayments::NonFuelProductCode.TobaccoOther)]
-    [InlineData(CardPayments::NonFuelProductCode.GeneralPackagedBeverage)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedBeveragesNonAlcoholic)]
-    [InlineData(CardPayments::NonFuelProductCode.PackagedJuice)]
-    [InlineData(CardPayments::NonFuelProductCode.OtherPackagedBeverages)]
-    [InlineData(CardPayments::NonFuelProductCode.Unknown)]
-    public void SerializationRoundtrip_Works(CardPayments::NonFuelProductCode rawValue)
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.SwtRateCanadian)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.JetFederalExciseTax)]
+    [InlineData(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Gratuity)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.BottleDeposit)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.MiscellaneousAdministrative)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralMerchandise)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralTobacco)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.GeneralPackagedBeverage)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.PackagedJuice)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.OtherPackagedBeverages)]
+    [InlineData(CardPayments::PurchaseDetailsFleetNonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::PurchaseDetailsFleetNonFuelProductCode rawValue
+    )
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, CardPayments::NonFuelProductCode> value = rawValue;
+        ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode> value = rawValue;
 
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, CardPayments::NonFuelProductCode>
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -67090,13 +71999,12 @@ public class NonFuelProductCodeTest : TestBase
     [Fact]
     public void InvalidEnumSerializationRoundtrip_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, CardPayments::NonFuelProductCode>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, CardPayments::NonFuelProductCode>
+            ApiEnum<string, CardPayments::PurchaseDetailsFleetNonFuelProductCode>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -77885,6 +82793,10 @@ public class CardValidationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -77979,6 +82891,10 @@ public class CardValidationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -78102,6 +83018,10 @@ public class CardValidationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -78209,6 +83129,10 @@ public class CardValidationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -78310,6 +83234,10 @@ public class CardValidationTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -78433,6 +83361,10 @@ public class CardValidationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -78534,6 +83466,10 @@ public class CardValidationTest : TestBase
                     Fleet = new()
                     {
                         DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                        NonFuelProductCodes =
+                        [
+                            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                        ],
                         OdometerReading = 0,
                     },
                     PointOfServiceEntryMode =
@@ -79841,6 +84777,10 @@ public class CardValidationNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -79862,6 +84802,10 @@ public class CardValidationNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -79891,6 +84835,10 @@ public class CardValidationNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -79925,6 +84873,10 @@ public class CardValidationNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -79953,6 +84905,10 @@ public class CardValidationNetworkDetailsTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -79982,6 +84938,10 @@ public class CardValidationNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -80010,6 +84970,10 @@ public class CardValidationNetworkDetailsTest : TestBase
                 Fleet = new()
                 {
                     DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                    NonFuelProductCodes =
+                    [
+                        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                    ],
                     OdometerReading = 0,
                 },
                 PointOfServiceEntryMode =
@@ -80151,6 +85115,10 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -80169,6 +85137,10 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
         CardPayments::CardValidationNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -80204,6 +85176,10 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -80234,6 +85210,10 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -80260,6 +85240,10 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
         CardPayments::CardValidationNetworkDetailsVisaFleet expectedFleet = new()
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
         ApiEnum<
@@ -80295,6 +85279,10 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -80318,6 +85306,10 @@ public class CardValidationNetworkDetailsVisaTest : TestBase
             Fleet = new()
             {
                 DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+                NonFuelProductCodes =
+                [
+                    CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+                ],
                 OdometerReading = 0,
             },
             PointOfServiceEntryMode =
@@ -80462,13 +85454,29 @@ public class CardValidationNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, model.DriverOrVehicleIdentifier);
+        Assert.NotNull(model.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, model.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], model.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, model.OdometerReading);
     }
 
@@ -80478,6 +85486,10 @@ public class CardValidationNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -80497,6 +85509,10 @@ public class CardValidationNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -80509,9 +85525,21 @@ public class CardValidationNetworkDetailsVisaFleetTest : TestBase
         Assert.NotNull(deserialized);
 
         string expectedDriverOrVehicleIdentifier = "driver_or_vehicle_identifier";
+        List<
+            ApiEnum<string, CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode>
+        > expectedNonFuelProductCodes =
+        [
+            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+        ];
         long expectedOdometerReading = 0;
 
         Assert.Equal(expectedDriverOrVehicleIdentifier, deserialized.DriverOrVehicleIdentifier);
+        Assert.NotNull(deserialized.NonFuelProductCodes);
+        Assert.Equal(expectedNonFuelProductCodes.Count, deserialized.NonFuelProductCodes.Count);
+        for (int i = 0; i < expectedNonFuelProductCodes.Count; i++)
+        {
+            Assert.Equal(expectedNonFuelProductCodes[i], deserialized.NonFuelProductCodes[i]);
+        }
         Assert.Equal(expectedOdometerReading, deserialized.OdometerReading);
     }
 
@@ -80521,6 +85549,10 @@ public class CardValidationNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
@@ -80533,12 +85565,1054 @@ public class CardValidationNetworkDetailsVisaFleetTest : TestBase
         var model = new CardPayments::CardValidationNetworkDetailsVisaFleet
         {
             DriverOrVehicleIdentifier = "driver_or_vehicle_identifier",
+            NonFuelProductCodes =
+            [
+                CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil,
+            ],
             OdometerReading = 0,
         };
 
         CardPayments::CardValidationNetworkDetailsVisaFleet copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class CardValidationNetworkDetailsVisaFleetNonFuelProductCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OilChange)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.EngineService
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MarineService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void Validation_Works(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MotorOil)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OilChange)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.EngineService
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TransmissionService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BrakeService)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Repairs)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TiresBatteriesAndAccessories
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Tires)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Batteries)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleAccessories
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleGlass)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CarWash)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DeIcing)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AuxiliaryPowerUnitOrAircraftJumpSeat
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.HangarFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LandingFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RampFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CallOutFee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftRental
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.InstructionFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FlightPlanningFees
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WeatherFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CharterFee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundHauling
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CommunicationFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftCleaning
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CargoHandling
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftAccessories
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Avionics)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftFuelAdditive
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Catering)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralHealthBeautyCare
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralGrocery
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Soda)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BeerAlcoholic
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralDairy)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Miscellaneous
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SalesTax)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Storage)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftGroundPowerUnit
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftLabor
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftWorkOrder
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftService
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Transportation
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FlightPlansWeatherBrief
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PilotSupplies
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftParkingFees
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftTieDownFees
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftSanitationFees
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AircraftParts
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Oxygen)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DeFuel)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ReService)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.StaticDissipaterAdditive
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CorrosionInhibitor
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AirportFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OvertimeFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ItBladder)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroundEquipmentServiceFees
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SecureFees)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FlowFee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralAutomotiveMerchandise
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OilFilter)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WorkOrder)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AntiFreeze)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WasherFluid)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BrakeFluid)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FederalExciseTaxTires
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TireRotation)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Lube)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Inspection)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Labor)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Towing)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RoadService)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleParts)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PreventativeMaintenance
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AirConditioningService
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ExhaustService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BodyWork)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SyntheticOil)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Lamps)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Wipers)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Hoses)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TireRelatedWheelBalanceValveStem
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ServicePackage
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleParking
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TruckTankCleaning
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherLubricants
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleFuelAdditivesTreatmentInjected
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehicleRental
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AirFilter)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.VehiclePreparation
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FuelSystem)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousVehicleProductsServices
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralDispensedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.HotDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ColdDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FrozenDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherDispensedBeverages
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralSnacks
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SaltySnacks)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AlternativeSnacks
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SweetSnacksPackaged
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralCandy)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FluidMilkProducts
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedIceCreamNovelties
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherDairy)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroceriesEdible
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroceriesNonEdible
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GroceriesPerishable
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BreadPackaged
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FrozenFoods)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralAlcohol
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BeerNonAlcoholic
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Wine)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Liquor)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralDeli)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedSandwichesDeliProducts
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PreparedFoods
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DeliItems)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralFoodservice
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralLottery
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryInstant
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryOnline
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryOther)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralMoneyOrder
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderVendorPayment
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderPayrollCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderGiftCertificate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRefundCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderOfficialCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderRebateCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderDividendCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MoneyOrderUtilityCheck
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralStoreService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.HomeDelivery)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsPurchase
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PrepaidCardsActivationRecharge
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MembershipLoyalty
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPublications
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PinActivatePrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PinReturnPrepaidCard
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.EnableDeviceHandsetUnlock
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.DisableDeviceHandsetLock
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ThirdPartyPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.FinancialPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ProprietaryPrepaidCardReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeActivate
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPurposeReload
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WirelessRealTimeRecharge
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SinglePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MultiplePayeeBillPay
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedDieselExhaustFluid
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedB99)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedB100)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedAdditive
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedKerosene
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedPropane
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousPackagedFuels
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MarineService
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MarineLabor)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MarineWorkOrder
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LaunchFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SlipRental)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousMarineProductsServices
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Scales)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Shower)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TireRepair)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Lodging)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.WashOut)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TrailerWash)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.RecreationalVehicleDumpFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleChargingFee
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.ElectricVehicleBatteryExchanges
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TollPayments)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SelfServiceCarWash
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CarCareDetailing
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Cannabidiol)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Discount)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Coupon)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutInstant
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOnline
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LotteryPayOutOther
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SplitTender)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TaxDiscountForgiven
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.LocalDiscount
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PointOfSaleLoyaltyReservedDiscount
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BottleDepositRefund
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousNegativeAdministrative
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Tax)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CashBack)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CashBackFee)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Fee)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAviationTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CanadianGoodsAndServicesTaxOrHarmonizedSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.CanadianProvincialSalesTaxOrQuebecSalesTaxOrValueAddedTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.SwtRateCanadian
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.JetFederalExciseTax
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.AviationGasolineFederalExciseTax
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Charity)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Gratuity)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.BottleDeposit
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.MiscellaneousAdministrative
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralMerchandise
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralIce)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralTobacco
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Cigarettes)]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.TobaccoOther)]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.GeneralPackagedBeverage
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedBeveragesNonAlcoholic
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.PackagedJuice
+    )]
+    [InlineData(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.OtherPackagedBeverages
+    )]
+    [InlineData(CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode.Unknown)]
+    public void SerializationRoundtrip_Works(
+        CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<
+            string,
+            CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode
+        > value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, CardPayments::CardValidationNetworkDetailsVisaFleetNonFuelProductCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
