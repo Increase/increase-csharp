@@ -69,7 +69,7 @@ public record class CardDisputeSubmitUserSubmissionParams : ParamsBase
     }
 
     /// <summary>
-    /// The files to be attached to the user submission.
+    /// The files to be attached to the user submission. Up to 10 files can be provided.
     /// </summary>
     public IReadOnlyList<CardDisputeSubmitUserSubmissionParamsAttachmentFile>? AttachmentFiles
     {
