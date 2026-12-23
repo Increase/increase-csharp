@@ -793,6 +793,11 @@ public class TransactionListPageResponseTest : TestBase
                             AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                             SettlementAmount = 0,
                         },
+                        UkFasterPaymentSystemTransferReturn = new()
+                        {
+                            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                            SettlementAmount = 0,
+                        },
                         WireTransferIntention = new()
                         {
                             AccountNumber = "987654321",
@@ -1575,6 +1580,11 @@ public class TransactionListPageResponseTest : TestBase
                     UkFasterPaymentSystemTransferAcceptance = new()
                     {
                         AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                        SettlementAmount = 0,
+                    },
+                    UkFasterPaymentSystemTransferReturn = new()
+                    {
+                        ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                         SettlementAmount = 0,
                     },
                     WireTransferIntention = new()
@@ -2382,6 +2392,11 @@ public class TransactionListPageResponseTest : TestBase
                         UkFasterPaymentSystemTransferAcceptance = new()
                         {
                             AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                            SettlementAmount = 0,
+                        },
+                        UkFasterPaymentSystemTransferReturn = new()
+                        {
+                            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                             SettlementAmount = 0,
                         },
                         WireTransferIntention = new()
@@ -3193,6 +3208,11 @@ public class TransactionListPageResponseTest : TestBase
                             AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                             SettlementAmount = 0,
                         },
+                        UkFasterPaymentSystemTransferReturn = new()
+                        {
+                            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                            SettlementAmount = 0,
+                        },
                         WireTransferIntention = new()
                         {
                             AccountNumber = "987654321",
@@ -3982,6 +4002,11 @@ public class TransactionListPageResponseTest : TestBase
                     UkFasterPaymentSystemTransferAcceptance = new()
                     {
                         AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                        SettlementAmount = 0,
+                    },
+                    UkFasterPaymentSystemTransferReturn = new()
+                    {
+                        ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                         SettlementAmount = 0,
                     },
                     WireTransferIntention = new()
@@ -4791,6 +4816,11 @@ public class TransactionListPageResponseTest : TestBase
                             AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                             SettlementAmount = 0,
                         },
+                        UkFasterPaymentSystemTransferReturn = new()
+                        {
+                            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                            SettlementAmount = 0,
+                        },
                         WireTransferIntention = new()
                         {
                             AccountNumber = "987654321",
@@ -5592,6 +5622,11 @@ public class TransactionListPageResponseTest : TestBase
                         UkFasterPaymentSystemTransferAcceptance = new()
                         {
                             AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                            SettlementAmount = 0,
+                        },
+                        UkFasterPaymentSystemTransferReturn = new()
+                        {
+                            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                             SettlementAmount = 0,
                         },
                         WireTransferIntention = new()
