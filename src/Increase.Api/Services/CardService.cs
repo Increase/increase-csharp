@@ -203,6 +203,28 @@ public sealed class CardService : ICardService
     }
 
     /// <inheritdoc/>
+    public async Task<Card> UpdateEncryptedPin(
+        CardUpdateEncryptedPinParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        using var response = await this
+            .WithRawResponse.UpdateEncryptedPin(parameters, cancellationToken)
+            .ConfigureAwait(false);
+        return await response.Deserialize(cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <inheritdoc/>
+    public Task<Card> UpdateEncryptedPin(
+        string cardID,
+        CardUpdateEncryptedPinParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        return this.UpdateEncryptedPin(parameters with { CardID = cardID }, cancellationToken);
+    }
+
+    /// <inheritdoc/>
     public async Task<CardDetails> UpdatePin(
         CardUpdatePinParams parameters,
         CancellationToken cancellationToken = default
@@ -559,6 +581,47 @@ public sealed class CardServiceWithRawResponse : ICardServiceWithRawResponse
         parameters ??= new();
 
         return this.Renew(parameters with { CardID = cardID }, cancellationToken);
+    }
+
+    /// <inheritdoc/>
+    public async Task<HttpResponse<Card>> UpdateEncryptedPin(
+        CardUpdateEncryptedPinParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        if (parameters.CardID == null)
+        {
+            throw new IncreaseInvalidDataException("'parameters.CardID' cannot be null");
+        }
+
+        HttpRequest<CardUpdateEncryptedPinParams> request = new()
+        {
+            Method = HttpMethod.Post,
+            Params = parameters,
+        };
+        var response = await this._client.Execute(request, cancellationToken).ConfigureAwait(false);
+        return new(
+            response,
+            async (token) =>
+            {
+                var card = await response.Deserialize<Card>(token).ConfigureAwait(false);
+                if (this._client.ResponseValidation)
+                {
+                    card.Validate();
+                }
+                return card;
+            }
+        );
+    }
+
+    /// <inheritdoc/>
+    public Task<HttpResponse<Card>> UpdateEncryptedPin(
+        string cardID,
+        CardUpdateEncryptedPinParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        return this.UpdateEncryptedPin(parameters with { CardID = cardID }, cancellationToken);
     }
 
     /// <inheritdoc/>

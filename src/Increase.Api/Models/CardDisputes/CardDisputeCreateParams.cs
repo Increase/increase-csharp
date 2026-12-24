@@ -80,8 +80,8 @@ public record class CardDisputeCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// The files to be attached to the initial dispute submission. Can only be provided
-    /// along with the network-specific details.
+    /// The files to be attached to the initial dispute submission. Up to 10 files
+    /// can be provided. Can only be provided along with the network-specific details.
     /// </summary>
     public IReadOnlyList<AttachmentFile>? AttachmentFiles
     {

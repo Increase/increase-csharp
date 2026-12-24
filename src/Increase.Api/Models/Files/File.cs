@@ -255,7 +255,8 @@ sealed class DirectionConverter : JsonConverter<Direction>
 public enum FilePurpose
 {
     /// <summary>
-    /// A file to be attached to a Card Dispute.
+    /// A file to be attached to a Card Dispute. This must be a PDF, JPEG, TIFF,
+    /// or PNG.
     /// </summary>
     CardDisputeAttachment,
 
