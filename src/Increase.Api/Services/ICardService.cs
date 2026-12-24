@@ -134,7 +134,32 @@ public interface ICardService
     );
 
     /// <summary>
-    /// Update a Card's PIN
+    /// Set a Card's PIN from a PIN that was encrypted in your end user's browser, so
+    /// that the plaintext PIN never passes through your systems. Use the [Card PIN
+    /// encryption library](/documentation/card-pin-encryption) to produce the
+    /// `encrypted_pin`, passing it the identifier of this Card. Each `encrypted_pin`
+    /// can only be submitted once, can only be used with the Card it was encrypted for,
+    /// and expires 15 minutes after it is created. This returns the Card rather than
+    /// its details, so that the PIN is not sent back to you.
+    /// </summary>
+    Task<Card> UpdateEncryptedPin(
+        CardUpdateEncryptedPinParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="UpdateEncryptedPin(CardUpdateEncryptedPinParams, CancellationToken)"/>
+    Task<Card> UpdateEncryptedPin(
+        string cardID,
+        CardUpdateEncryptedPinParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
+    /// This endpoint is deprecated. Use [Update a Card's PIN from an encrypted
+    /// PIN](/documentation/api/cards#update-a-card-s-pin-from-an-encrypted-pin)
+    /// instead, which accepts a PIN encrypted in your end user's browser with the [Card
+    /// PIN encryption library](/documentation/card-pin-encryption), so the plaintext
+    /// PIN never passes through your systems.
     /// </summary>
     Task<CardDetails> UpdatePin(
         CardUpdatePinParams parameters,
@@ -273,6 +298,22 @@ public interface ICardServiceWithRawResponse
     Task<HttpResponse<Card>> Renew(
         string cardID,
         CardRenewParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
+    /// Returns a raw HTTP response for <c>post /cards/{card_id}/update_encrypted_pin</c>, but is otherwise the
+    /// same as <see cref="ICardService.UpdateEncryptedPin(CardUpdateEncryptedPinParams, CancellationToken)"/>.
+    /// </summary>
+    Task<HttpResponse<Card>> UpdateEncryptedPin(
+        CardUpdateEncryptedPinParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="UpdateEncryptedPin(CardUpdateEncryptedPinParams, CancellationToken)"/>
+    Task<HttpResponse<Card>> UpdateEncryptedPin(
+        string cardID,
+        CardUpdateEncryptedPinParams parameters,
         CancellationToken cancellationToken = default
     );
 

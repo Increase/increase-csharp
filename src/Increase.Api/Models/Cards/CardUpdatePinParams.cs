@@ -10,7 +10,10 @@ using Increase.Api.Core;
 namespace Increase.Api.Models.Cards;
 
 /// <summary>
-/// Update a Card's PIN
+/// This endpoint is deprecated. Use [Update a Card's PIN from an encrypted PIN](/documentation/api/cards#update-a-card-s-pin-from-an-encrypted-pin)
+/// instead, which accepts a PIN encrypted in your end user's browser with the [Card
+/// PIN encryption library](/documentation/card-pin-encryption), so the plaintext
+/// PIN never passes through your systems.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
