@@ -88,6 +88,17 @@ public class CardServiceTest : TestBase
     }
 
     [Fact]
+    public async Task UpdateEncryptedPin_Works()
+    {
+        var card = await this.client.Cards.UpdateEncryptedPin(
+            "card_oubs0hwk5rn6knuecxg2",
+            new() { EncryptedPin = "gV6PRtNPz0DTU0PPQrPnPQ==" },
+            TestContext.Current.CancellationToken
+        );
+        card.Validate();
+    }
+
+    [Fact]
     public async Task UpdatePin_Works()
     {
         var cardDetails = await this.client.Cards.UpdatePin(
