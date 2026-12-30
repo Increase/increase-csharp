@@ -910,6 +910,11 @@ public enum EventSubscriptionSelectedEventCategoryEventCategory
     SepaInstantTransferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Security Audit Log is created.
+    /// </summary>
+    SecurityAuditLogCreated,
+
+    /// <summary>
     /// Occurs whenever a Swift Transfer is created.
     /// </summary>
     SwiftTransferCreated,
@@ -1201,6 +1206,8 @@ sealed class EventSubscriptionSelectedEventCategoryEventCategoryConverter
                 EventSubscriptionSelectedEventCategoryEventCategory.SepaInstantTransferCreated,
             "sepa_instant_transfer.updated" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.SepaInstantTransferUpdated,
+            "security_audit_log.created" =>
+                EventSubscriptionSelectedEventCategoryEventCategory.SecurityAuditLogCreated,
             "swift_transfer.created" =>
                 EventSubscriptionSelectedEventCategoryEventCategory.SwiftTransferCreated,
             "swift_transfer.updated" =>
@@ -1479,6 +1486,8 @@ sealed class EventSubscriptionSelectedEventCategoryEventCategoryConverter
                     "sepa_instant_transfer.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.SepaInstantTransferUpdated =>
                     "sepa_instant_transfer.updated",
+                EventSubscriptionSelectedEventCategoryEventCategory.SecurityAuditLogCreated =>
+                    "security_audit_log.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.SwiftTransferCreated =>
                     "swift_transfer.created",
                 EventSubscriptionSelectedEventCategoryEventCategory.SwiftTransferUpdated =>

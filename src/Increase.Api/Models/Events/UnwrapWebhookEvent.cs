@@ -783,6 +783,11 @@ public enum UnwrapWebhookEventCategory
     SepaInstantTransferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Security Audit Log is created.
+    /// </summary>
+    SecurityAuditLogCreated,
+
+    /// <summary>
     /// Occurs whenever a Swift Transfer is created.
     /// </summary>
     SwiftTransferCreated,
@@ -1002,6 +1007,7 @@ sealed class UnwrapWebhookEventCategoryConverter : JsonConverter<UnwrapWebhookEv
                 UnwrapWebhookEventCategory.SepaInstantTransferCreated,
             "sepa_instant_transfer.updated" =>
                 UnwrapWebhookEventCategory.SepaInstantTransferUpdated,
+            "security_audit_log.created" => UnwrapWebhookEventCategory.SecurityAuditLogCreated,
             "swift_transfer.created" => UnwrapWebhookEventCategory.SwiftTransferCreated,
             "swift_transfer.updated" => UnwrapWebhookEventCategory.SwiftTransferUpdated,
             "transaction.created" => UnwrapWebhookEventCategory.TransactionCreated,
@@ -1209,6 +1215,7 @@ sealed class UnwrapWebhookEventCategoryConverter : JsonConverter<UnwrapWebhookEv
                     "sepa_instant_transfer.created",
                 UnwrapWebhookEventCategory.SepaInstantTransferUpdated =>
                     "sepa_instant_transfer.updated",
+                UnwrapWebhookEventCategory.SecurityAuditLogCreated => "security_audit_log.created",
                 UnwrapWebhookEventCategory.SwiftTransferCreated => "swift_transfer.created",
                 UnwrapWebhookEventCategory.SwiftTransferUpdated => "swift_transfer.updated",
                 UnwrapWebhookEventCategory.TransactionCreated => "transaction.created",

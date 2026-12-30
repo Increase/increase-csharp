@@ -1119,6 +1119,25 @@ public sealed record class Source : JsonModel
     }
 
     /// <summary>
+    /// An UK Faster Payment System Transfer Return object. This field will be present
+    /// in the JSON response if and only if `category` is equal to `uk_faster_payment_system_transfer_return`.
+    /// A UK Faster Payment System Transfer Return is created when a UK Faster Payment
+    /// System Transfer sent from Increase is returned by the recipient's bank after
+    /// it was accepted.
+    /// </summary>
+    public UkFasterPaymentSystemTransferReturn? UkFasterPaymentSystemTransferReturn
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<UkFasterPaymentSystemTransferReturn>(
+                "uk_faster_payment_system_transfer_return"
+            );
+        }
+        init { this._rawData.Set("uk_faster_payment_system_transfer_return", value); }
+    }
+
+    /// <summary>
     /// A Wire Transfer Intention object. This field will be present in the JSON response
     /// if and only if `category` is equal to `wire_transfer_intention`. A Wire Transfer
     /// initiated via Increase and sent to a different bank.
@@ -1183,6 +1202,7 @@ public sealed record class Source : JsonModel
         this.SwiftTransferIntention?.Validate();
         this.SwiftTransferReturn?.Validate();
         this.UkFasterPaymentSystemTransferAcceptance?.Validate();
+        this.UkFasterPaymentSystemTransferReturn?.Validate();
         this.WireTransferIntention?.Validate();
     }
 
@@ -1448,6 +1468,11 @@ public enum SourceCategory
     SepaInstantTransferAcceptance,
 
     /// <summary>
+    /// UK Faster Payment System Transfer Return: details will be under the `uk_faster_payment_system_transfer_return` object.
+    /// </summary>
+    UkFasterPaymentSystemTransferReturn,
+
+    /// <summary>
     /// Loan Purchase Offer Purchase: details will be under the `loan_purchase` object.
     /// </summary>
     LoanPurchase,
@@ -1534,6 +1559,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
             "uk_faster_payment_system_transfer_acceptance" =>
                 SourceCategory.UkFasterPaymentSystemTransferAcceptance,
             "sepa_instant_transfer_acceptance" => SourceCategory.SepaInstantTransferAcceptance,
+            "uk_faster_payment_system_transfer_return" =>
+                SourceCategory.UkFasterPaymentSystemTransferReturn,
             "loan_purchase" => SourceCategory.LoanPurchase,
             "loan_distribution" => SourceCategory.LoanDistribution,
             "loan_draw" => SourceCategory.LoanDraw,
@@ -1604,6 +1631,8 @@ sealed class SourceCategoryConverter : JsonConverter<SourceCategory>
                 SourceCategory.UkFasterPaymentSystemTransferAcceptance =>
                     "uk_faster_payment_system_transfer_acceptance",
                 SourceCategory.SepaInstantTransferAcceptance => "sepa_instant_transfer_acceptance",
+                SourceCategory.UkFasterPaymentSystemTransferReturn =>
+                    "uk_faster_payment_system_transfer_return",
                 SourceCategory.LoanPurchase => "loan_purchase",
                 SourceCategory.LoanDistribution => "loan_distribution",
                 SourceCategory.LoanDraw => "loan_draw",
@@ -28949,6 +28978,95 @@ class UkFasterPaymentSystemTransferAcceptanceFromRaw
     public UkFasterPaymentSystemTransferAcceptance FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => UkFasterPaymentSystemTransferAcceptance.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// An UK Faster Payment System Transfer Return object. This field will be present
+/// in the JSON response if and only if `category` is equal to `uk_faster_payment_system_transfer_return`.
+/// A UK Faster Payment System Transfer Return is created when a UK Faster Payment
+/// System Transfer sent from Increase is returned by the recipient's bank after
+/// it was accepted.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        UkFasterPaymentSystemTransferReturn,
+        UkFasterPaymentSystemTransferReturnFromRaw
+    >)
+)]
+public sealed record class UkFasterPaymentSystemTransferReturn : JsonModel
+{
+    /// <summary>
+    /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date and time at which
+    /// the recipient's bank returned the transfer.
+    /// </summary>
+    public required System::DateTimeOffset ReturnedAt
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<System::DateTimeOffset>("returned_at");
+        }
+        init { this._rawData.Set("returned_at", value); }
+    }
+
+    /// <summary>
+    /// The returned amount in USD cents.
+    /// </summary>
+    public required long SettlementAmount
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<long>("settlement_amount");
+        }
+        init { this._rawData.Set("settlement_amount", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.ReturnedAt;
+        _ = this.SettlementAmount;
+    }
+
+    public UkFasterPaymentSystemTransferReturn() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public UkFasterPaymentSystemTransferReturn(
+        UkFasterPaymentSystemTransferReturn ukFasterPaymentSystemTransferReturn
+    )
+        : base(ukFasterPaymentSystemTransferReturn) { }
+#pragma warning restore CS8618
+
+    public UkFasterPaymentSystemTransferReturn(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    UkFasterPaymentSystemTransferReturn(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="UkFasterPaymentSystemTransferReturnFromRaw.FromRawUnchecked"/>
+    public static UkFasterPaymentSystemTransferReturn FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class UkFasterPaymentSystemTransferReturnFromRaw : IFromRawJson<UkFasterPaymentSystemTransferReturn>
+{
+    /// <inheritdoc/>
+    public UkFasterPaymentSystemTransferReturn FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => UkFasterPaymentSystemTransferReturn.FromRawUnchecked(rawData);
 }
 
 /// <summary>

@@ -934,6 +934,11 @@ public enum In
     SepaInstantTransferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Security Audit Log is created.
+    /// </summary>
+    SecurityAuditLogCreated,
+
+    /// <summary>
     /// Occurs whenever a Swift Transfer is created.
     /// </summary>
     SwiftTransferCreated,
@@ -1126,6 +1131,7 @@ sealed class InConverter : JsonConverter<In>
                 In.RealTimePaymentsRequestForPaymentUpdated,
             "sepa_instant_transfer.created" => In.SepaInstantTransferCreated,
             "sepa_instant_transfer.updated" => In.SepaInstantTransferUpdated,
+            "security_audit_log.created" => In.SecurityAuditLogCreated,
             "swift_transfer.created" => In.SwiftTransferCreated,
             "swift_transfer.updated" => In.SwiftTransferUpdated,
             "transaction.created" => In.TransactionCreated,
@@ -1282,6 +1288,7 @@ sealed class InConverter : JsonConverter<In>
                     "real_time_payments_request_for_payment.updated",
                 In.SepaInstantTransferCreated => "sepa_instant_transfer.created",
                 In.SepaInstantTransferUpdated => "sepa_instant_transfer.updated",
+                In.SecurityAuditLogCreated => "security_audit_log.created",
                 In.SwiftTransferCreated => "swift_transfer.created",
                 In.SwiftTransferUpdated => "swift_transfer.updated",
                 In.TransactionCreated => "transaction.created",

@@ -771,6 +771,11 @@ public class TransactionTest : TestBase
                     AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                     SettlementAmount = 0,
                 },
+                UkFasterPaymentSystemTransferReturn = new()
+                {
+                    ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    SettlementAmount = 0,
+                },
                 WireTransferIntention = new()
                 {
                     AccountNumber = "987654321",
@@ -1529,6 +1534,11 @@ public class TransactionTest : TestBase
             UkFasterPaymentSystemTransferAcceptance = new()
             {
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            },
+            UkFasterPaymentSystemTransferReturn = new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             },
             WireTransferIntention = new()
@@ -2317,6 +2327,11 @@ public class TransactionTest : TestBase
                     AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                     SettlementAmount = 0,
                 },
+                UkFasterPaymentSystemTransferReturn = new()
+                {
+                    ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    SettlementAmount = 0,
+                },
                 WireTransferIntention = new()
                 {
                     AccountNumber = "987654321",
@@ -3100,6 +3115,11 @@ public class TransactionTest : TestBase
                     AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                     SettlementAmount = 0,
                 },
+                UkFasterPaymentSystemTransferReturn = new()
+                {
+                    ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    SettlementAmount = 0,
+                },
                 WireTransferIntention = new()
                 {
                     AccountNumber = "987654321",
@@ -3865,6 +3885,11 @@ public class TransactionTest : TestBase
             UkFasterPaymentSystemTransferAcceptance = new()
             {
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            },
+            UkFasterPaymentSystemTransferReturn = new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             },
             WireTransferIntention = new()
@@ -4653,6 +4678,11 @@ public class TransactionTest : TestBase
                     AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                     SettlementAmount = 0,
                 },
+                UkFasterPaymentSystemTransferReturn = new()
+                {
+                    ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    SettlementAmount = 0,
+                },
                 WireTransferIntention = new()
                 {
                     AccountNumber = "987654321",
@@ -5428,6 +5458,11 @@ public class TransactionTest : TestBase
                 UkFasterPaymentSystemTransferAcceptance = new()
                 {
                     AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    SettlementAmount = 0,
+                },
+                UkFasterPaymentSystemTransferReturn = new()
+                {
+                    ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                     SettlementAmount = 0,
                 },
                 WireTransferIntention = new()
@@ -6308,6 +6343,11 @@ public class SourceTest : TestBase
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             },
+            UkFasterPaymentSystemTransferReturn = new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            },
             WireTransferIntention = new()
             {
                 AccountNumber = "987654321",
@@ -7068,6 +7108,12 @@ public class SourceTest : TestBase
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             };
+        Transactions::UkFasterPaymentSystemTransferReturn expectedUkFasterPaymentSystemTransferReturn =
+            new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            };
         Transactions::WireTransferIntention expectedWireTransferIntention = new()
         {
             AccountNumber = "987654321",
@@ -7164,6 +7210,10 @@ public class SourceTest : TestBase
         Assert.Equal(
             expectedUkFasterPaymentSystemTransferAcceptance,
             model.UkFasterPaymentSystemTransferAcceptance
+        );
+        Assert.Equal(
+            expectedUkFasterPaymentSystemTransferReturn,
+            model.UkFasterPaymentSystemTransferReturn
         );
         Assert.Equal(expectedWireTransferIntention, model.WireTransferIntention);
     }
@@ -7908,6 +7958,11 @@ public class SourceTest : TestBase
             UkFasterPaymentSystemTransferAcceptance = new()
             {
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            },
+            UkFasterPaymentSystemTransferReturn = new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             },
             WireTransferIntention = new()
@@ -8669,6 +8724,11 @@ public class SourceTest : TestBase
             UkFasterPaymentSystemTransferAcceptance = new()
             {
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            },
+            UkFasterPaymentSystemTransferReturn = new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             },
             WireTransferIntention = new()
@@ -9438,6 +9498,12 @@ public class SourceTest : TestBase
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             };
+        Transactions::UkFasterPaymentSystemTransferReturn expectedUkFasterPaymentSystemTransferReturn =
+            new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            };
         Transactions::WireTransferIntention expectedWireTransferIntention = new()
         {
             AccountNumber = "987654321",
@@ -9543,6 +9609,10 @@ public class SourceTest : TestBase
         Assert.Equal(
             expectedUkFasterPaymentSystemTransferAcceptance,
             deserialized.UkFasterPaymentSystemTransferAcceptance
+        );
+        Assert.Equal(
+            expectedUkFasterPaymentSystemTransferReturn,
+            deserialized.UkFasterPaymentSystemTransferReturn
         );
         Assert.Equal(expectedWireTransferIntention, deserialized.WireTransferIntention);
     }
@@ -10289,6 +10359,11 @@ public class SourceTest : TestBase
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             },
+            UkFasterPaymentSystemTransferReturn = new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            },
             WireTransferIntention = new()
             {
                 AccountNumber = "987654321",
@@ -10402,6 +10477,8 @@ public class SourceTest : TestBase
         Assert.False(model.RawData.ContainsKey("swift_transfer_return"));
         Assert.Null(model.UkFasterPaymentSystemTransferAcceptance);
         Assert.False(model.RawData.ContainsKey("uk_faster_payment_system_transfer_acceptance"));
+        Assert.Null(model.UkFasterPaymentSystemTransferReturn);
+        Assert.False(model.RawData.ContainsKey("uk_faster_payment_system_transfer_return"));
         Assert.Null(model.WireTransferIntention);
         Assert.False(model.RawData.ContainsKey("wire_transfer_intention"));
     }
@@ -10470,6 +10547,7 @@ public class SourceTest : TestBase
             SwiftTransferIntention = null,
             SwiftTransferReturn = null,
             UkFasterPaymentSystemTransferAcceptance = null,
+            UkFasterPaymentSystemTransferReturn = null,
             WireTransferIntention = null,
         };
 
@@ -10565,6 +10643,8 @@ public class SourceTest : TestBase
         Assert.True(model.RawData.ContainsKey("swift_transfer_return"));
         Assert.Null(model.UkFasterPaymentSystemTransferAcceptance);
         Assert.True(model.RawData.ContainsKey("uk_faster_payment_system_transfer_acceptance"));
+        Assert.Null(model.UkFasterPaymentSystemTransferReturn);
+        Assert.True(model.RawData.ContainsKey("uk_faster_payment_system_transfer_return"));
         Assert.Null(model.WireTransferIntention);
         Assert.True(model.RawData.ContainsKey("wire_transfer_intention"));
     }
@@ -10622,6 +10702,7 @@ public class SourceTest : TestBase
             SwiftTransferIntention = null,
             SwiftTransferReturn = null,
             UkFasterPaymentSystemTransferAcceptance = null,
+            UkFasterPaymentSystemTransferReturn = null,
             WireTransferIntention = null,
         };
 
@@ -11370,6 +11451,11 @@ public class SourceTest : TestBase
                 AcceptedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 SettlementAmount = 0,
             },
+            UkFasterPaymentSystemTransferReturn = new()
+            {
+                ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                SettlementAmount = 0,
+            },
             WireTransferIntention = new()
             {
                 AccountNumber = "987654321",
@@ -11431,6 +11517,7 @@ public class SourceCategoryTest : TestBase
     [InlineData(Transactions::SourceCategory.BlockchainOfframpTransferSettlement)]
     [InlineData(Transactions::SourceCategory.UkFasterPaymentSystemTransferAcceptance)]
     [InlineData(Transactions::SourceCategory.SepaInstantTransferAcceptance)]
+    [InlineData(Transactions::SourceCategory.UkFasterPaymentSystemTransferReturn)]
     [InlineData(Transactions::SourceCategory.LoanPurchase)]
     [InlineData(Transactions::SourceCategory.LoanDistribution)]
     [InlineData(Transactions::SourceCategory.LoanDraw)]
@@ -11498,6 +11585,7 @@ public class SourceCategoryTest : TestBase
     [InlineData(Transactions::SourceCategory.BlockchainOfframpTransferSettlement)]
     [InlineData(Transactions::SourceCategory.UkFasterPaymentSystemTransferAcceptance)]
     [InlineData(Transactions::SourceCategory.SepaInstantTransferAcceptance)]
+    [InlineData(Transactions::SourceCategory.UkFasterPaymentSystemTransferReturn)]
     [InlineData(Transactions::SourceCategory.LoanPurchase)]
     [InlineData(Transactions::SourceCategory.LoanDistribution)]
     [InlineData(Transactions::SourceCategory.LoanDraw)]
@@ -36032,6 +36120,94 @@ public class UkFasterPaymentSystemTransferAcceptanceTest : TestBase
         };
 
         Transactions::UkFasterPaymentSystemTransferAcceptance copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class UkFasterPaymentSystemTransferReturnTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Transactions::UkFasterPaymentSystemTransferReturn
+        {
+            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            SettlementAmount = 0,
+        };
+
+        DateTimeOffset expectedReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+        long expectedSettlementAmount = 0;
+
+        Assert.Equal(expectedReturnedAt, model.ReturnedAt);
+        Assert.Equal(expectedSettlementAmount, model.SettlementAmount);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Transactions::UkFasterPaymentSystemTransferReturn
+        {
+            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            SettlementAmount = 0,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Transactions::UkFasterPaymentSystemTransferReturn>(
+                json,
+                ModelBase.SerializerOptions
+            );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Transactions::UkFasterPaymentSystemTransferReturn
+        {
+            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            SettlementAmount = 0,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized =
+            JsonSerializer.Deserialize<Transactions::UkFasterPaymentSystemTransferReturn>(
+                element,
+                ModelBase.SerializerOptions
+            );
+        Assert.NotNull(deserialized);
+
+        DateTimeOffset expectedReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+        long expectedSettlementAmount = 0;
+
+        Assert.Equal(expectedReturnedAt, deserialized.ReturnedAt);
+        Assert.Equal(expectedSettlementAmount, deserialized.SettlementAmount);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Transactions::UkFasterPaymentSystemTransferReturn
+        {
+            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            SettlementAmount = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Transactions::UkFasterPaymentSystemTransferReturn
+        {
+            ReturnedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            SettlementAmount = 0,
+        };
+
+        Transactions::UkFasterPaymentSystemTransferReturn copied = new(model);
 
         Assert.Equal(model, copied);
     }

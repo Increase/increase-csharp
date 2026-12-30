@@ -949,6 +949,11 @@ public enum EventCategory
     SepaInstantTransferUpdated,
 
     /// <summary>
+    /// Occurs whenever a Security Audit Log is created.
+    /// </summary>
+    SecurityAuditLogCreated,
+
+    /// <summary>
     /// Occurs whenever a Swift Transfer is created.
     /// </summary>
     SwiftTransferCreated,
@@ -1145,6 +1150,7 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
                 EventCategory.RealTimePaymentsRequestForPaymentUpdated,
             "sepa_instant_transfer.created" => EventCategory.SepaInstantTransferCreated,
             "sepa_instant_transfer.updated" => EventCategory.SepaInstantTransferUpdated,
+            "security_audit_log.created" => EventCategory.SecurityAuditLogCreated,
             "swift_transfer.created" => EventCategory.SwiftTransferCreated,
             "swift_transfer.updated" => EventCategory.SwiftTransferUpdated,
             "transaction.created" => EventCategory.TransactionCreated,
@@ -1321,6 +1327,7 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
                     "real_time_payments_request_for_payment.updated",
                 EventCategory.SepaInstantTransferCreated => "sepa_instant_transfer.created",
                 EventCategory.SepaInstantTransferUpdated => "sepa_instant_transfer.updated",
+                EventCategory.SecurityAuditLogCreated => "security_audit_log.created",
                 EventCategory.SwiftTransferCreated => "swift_transfer.created",
                 EventCategory.SwiftTransferUpdated => "swift_transfer.updated",
                 EventCategory.TransactionCreated => "transaction.created",
