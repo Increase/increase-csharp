@@ -522,6 +522,11 @@ public enum In
     SepaInstantTransferAcceptance,
 
     /// <summary>
+    /// UK Faster Payment System Transfer Return: details will be under the `uk_faster_payment_system_transfer_return` object.
+    /// </summary>
+    UkFasterPaymentSystemTransferReturn,
+
+    /// <summary>
     /// Loan Purchase Offer Purchase: details will be under the `loan_purchase` object.
     /// </summary>
     LoanPurchase,
@@ -603,6 +608,7 @@ sealed class InConverter : JsonConverter<In>
             "uk_faster_payment_system_transfer_acceptance" =>
                 In.UkFasterPaymentSystemTransferAcceptance,
             "sepa_instant_transfer_acceptance" => In.SepaInstantTransferAcceptance,
+            "uk_faster_payment_system_transfer_return" => In.UkFasterPaymentSystemTransferReturn,
             "loan_purchase" => In.LoanPurchase,
             "loan_distribution" => In.LoanDistribution,
             "loan_draw" => In.LoanDraw,
@@ -664,6 +670,8 @@ sealed class InConverter : JsonConverter<In>
                 In.UkFasterPaymentSystemTransferAcceptance =>
                     "uk_faster_payment_system_transfer_acceptance",
                 In.SepaInstantTransferAcceptance => "sepa_instant_transfer_acceptance",
+                In.UkFasterPaymentSystemTransferReturn =>
+                    "uk_faster_payment_system_transfer_return",
                 In.LoanPurchase => "loan_purchase",
                 In.LoanDistribution => "loan_distribution",
                 In.LoanDraw => "loan_draw",

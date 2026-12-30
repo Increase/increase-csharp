@@ -263,6 +263,16 @@ public enum EventCategory
     CardUpdated,
 
     /// <summary>
+    /// Occurs whenever a Card Dispute is created.
+    /// </summary>
+    CardDisputeCreated,
+
+    /// <summary>
+    /// Occurs whenever a Card Dispute is updated.
+    /// </summary>
+    CardDisputeUpdated,
+
+    /// <summary>
     /// Occurs whenever a Card Payment is created.
     /// </summary>
     CardPaymentCreated,
@@ -271,11 +281,6 @@ public enum EventCategory
     /// Occurs whenever a Card Payment is updated.
     /// </summary>
     CardPaymentUpdated,
-
-    /// <summary>
-    /// Occurs whenever a Card Purchase Supplement is created.
-    /// </summary>
-    CardPurchaseSupplementCreated,
 
     /// <summary>
     /// Occurs whenever a Card Profile is created.
@@ -288,14 +293,29 @@ public enum EventCategory
     CardProfileUpdated,
 
     /// <summary>
-    /// Occurs whenever a Card Dispute is created.
+    /// Occurs whenever a Card Purchase Supplement is created.
     /// </summary>
-    CardDisputeCreated,
+    CardPurchaseSupplementCreated,
 
     /// <summary>
-    /// Occurs whenever a Card Dispute is updated.
+    /// Occurs whenever a Card Push Transfer is created.
     /// </summary>
-    CardDisputeUpdated,
+    CardPushTransferCreated,
+
+    /// <summary>
+    /// Occurs whenever a Card Push Transfer is updated.
+    /// </summary>
+    CardPushTransferUpdated,
+
+    /// <summary>
+    /// Occurs whenever a Card Validation is created.
+    /// </summary>
+    CardValidationCreated,
+
+    /// <summary>
+    /// Occurs whenever a Card Validation is updated.
+    /// </summary>
+    CardValidationUpdated,
 
     /// <summary>
     /// Occurs whenever a Check Deposit is created.
@@ -316,6 +336,16 @@ public enum EventCategory
     /// Occurs whenever a Check Transfer is updated.
     /// </summary>
     CheckTransferUpdated,
+
+    /// <summary>
+    /// Occurs whenever a Checkbook is created.
+    /// </summary>
+    CheckbookCreated,
+
+    /// <summary>
+    /// Occurs whenever a Checkbook is updated.
+    /// </summary>
+    CheckbookUpdated,
 
     /// <summary>
     /// Occurs whenever a Declined Transaction is created.
@@ -403,15 +433,15 @@ public enum EventCategory
     FileCreated,
 
     /// <summary>
-    /// Occurs whenever a Group is updated.
-    /// </summary>
-    GroupUpdated,
-
-    /// <summary>
     /// Increase may send webhooks with this category to see if a webhook endpoint
     /// is working properly.
     /// </summary>
     GroupHeartbeat,
+
+    /// <summary>
+    /// Occurs whenever a Group is updated.
+    /// </summary>
+    GroupUpdated,
 
     /// <summary>
     /// Occurs whenever an Inbound ACH Transfer is created.
@@ -624,26 +654,6 @@ public enum EventCategory
     OAuthConnectionDeactivated,
 
     /// <summary>
-    /// Occurs whenever a Card Push Transfer is created.
-    /// </summary>
-    CardPushTransferCreated,
-
-    /// <summary>
-    /// Occurs whenever a Card Push Transfer is updated.
-    /// </summary>
-    CardPushTransferUpdated,
-
-    /// <summary>
-    /// Occurs whenever a Card Validation is created.
-    /// </summary>
-    CardValidationCreated,
-
-    /// <summary>
-    /// Occurs whenever a Card Validation is updated.
-    /// </summary>
-    CardValidationUpdated,
-
-    /// <summary>
     /// Occurs whenever a Pending Transaction is created.
     /// </summary>
     PendingTransactionCreated,
@@ -689,16 +699,6 @@ public enum EventCategory
     PlaidProcessorTokenCreated,
 
     /// <summary>
-    /// Occurs whenever a Checkbook is created.
-    /// </summary>
-    CheckbookCreated,
-
-    /// <summary>
-    /// Occurs whenever a Checkbook is updated.
-    /// </summary>
-    CheckbookUpdated,
-
-    /// <summary>
     /// Occurs whenever a Program is created.
     /// </summary>
     ProgramCreated,
@@ -719,6 +719,16 @@ public enum EventCategory
     ProofOfAuthorizationRequestUpdated,
 
     /// <summary>
+    /// Occurs whenever a Real-Time Decision is created in response to 3DS authentication challenges.
+    /// </summary>
+    RealTimeDecisionCardAuthenticationChallengeRequested,
+
+    /// <summary>
+    /// Occurs whenever a Real-Time Decision is created in response to 3DS authentication.
+    /// </summary>
+    RealTimeDecisionCardAuthenticationRequested,
+
+    /// <summary>
     /// Occurs whenever a Real-Time Decision is created in response to a card authorization.
     /// </summary>
     RealTimeDecisionCardAuthorizationRequested,
@@ -730,25 +740,25 @@ public enum EventCategory
 
     /// <summary>
     /// Occurs whenever a Real-Time Decision is created in response to a digital
-    /// wallet provisioning attempt.
-    /// </summary>
-    RealTimeDecisionDigitalWalletTokenRequested,
-
-    /// <summary>
-    /// Occurs whenever a Real-Time Decision is created in response to a digital
     /// wallet requiring two-factor authentication.
     /// </summary>
     RealTimeDecisionDigitalWalletAuthenticationRequested,
 
     /// <summary>
-    /// Occurs whenever a Real-Time Decision is created in response to 3DS authentication.
+    /// Occurs whenever a Real-Time Decision is created in response to a digital
+    /// wallet provisioning attempt.
     /// </summary>
-    RealTimeDecisionCardAuthenticationRequested,
+    RealTimeDecisionDigitalWalletTokenRequested,
 
     /// <summary>
-    /// Occurs whenever a Real-Time Decision is created in response to 3DS authentication challenges.
+    /// Occurs whenever a Real-Time Payments Request for Payment is created.
     /// </summary>
-    RealTimeDecisionCardAuthenticationChallengeRequested,
+    RealTimePaymentsRequestForPaymentCreated,
+
+    /// <summary>
+    /// Occurs whenever a Real-Time Payments Request for Payment is updated.
+    /// </summary>
+    RealTimePaymentsRequestForPaymentUpdated,
 
     /// <summary>
     /// Occurs whenever a Real-Time Payments Transfer is created.
@@ -761,14 +771,9 @@ public enum EventCategory
     RealTimePaymentsTransferUpdated,
 
     /// <summary>
-    /// Occurs whenever a Real-Time Payments Request for Payment is created.
+    /// Occurs whenever a Security Audit Log is created.
     /// </summary>
-    RealTimePaymentsRequestForPaymentCreated,
-
-    /// <summary>
-    /// Occurs whenever a Real-Time Payments Request for Payment is updated.
-    /// </summary>
-    RealTimePaymentsRequestForPaymentUpdated,
+    SecurityAuditLogCreated,
 
     /// <summary>
     /// Occurs whenever a SEPA Instant Transfer is created.
@@ -858,17 +863,23 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
             "bookkeeping_entry_set.updated" => EventCategory.BookkeepingEntrySetUpdated,
             "card.created" => EventCategory.CardCreated,
             "card.updated" => EventCategory.CardUpdated,
-            "card_payment.created" => EventCategory.CardPaymentCreated,
-            "card_payment.updated" => EventCategory.CardPaymentUpdated,
-            "card_purchase_supplement.created" => EventCategory.CardPurchaseSupplementCreated,
-            "card_profile.created" => EventCategory.CardProfileCreated,
-            "card_profile.updated" => EventCategory.CardProfileUpdated,
             "card_dispute.created" => EventCategory.CardDisputeCreated,
             "card_dispute.updated" => EventCategory.CardDisputeUpdated,
+            "card_payment.created" => EventCategory.CardPaymentCreated,
+            "card_payment.updated" => EventCategory.CardPaymentUpdated,
+            "card_profile.created" => EventCategory.CardProfileCreated,
+            "card_profile.updated" => EventCategory.CardProfileUpdated,
+            "card_purchase_supplement.created" => EventCategory.CardPurchaseSupplementCreated,
+            "card_push_transfer.created" => EventCategory.CardPushTransferCreated,
+            "card_push_transfer.updated" => EventCategory.CardPushTransferUpdated,
+            "card_validation.created" => EventCategory.CardValidationCreated,
+            "card_validation.updated" => EventCategory.CardValidationUpdated,
             "check_deposit.created" => EventCategory.CheckDepositCreated,
             "check_deposit.updated" => EventCategory.CheckDepositUpdated,
             "check_transfer.created" => EventCategory.CheckTransferCreated,
             "check_transfer.updated" => EventCategory.CheckTransferUpdated,
+            "checkbook.created" => EventCategory.CheckbookCreated,
+            "checkbook.updated" => EventCategory.CheckbookUpdated,
             "declined_transaction.created" => EventCategory.DeclinedTransactionCreated,
             "digital_card_profile.created" => EventCategory.DigitalCardProfileCreated,
             "digital_card_profile.updated" => EventCategory.DigitalCardProfileUpdated,
@@ -887,8 +898,8 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
             "fednow_transfer.created" => EventCategory.FednowTransferCreated,
             "fednow_transfer.updated" => EventCategory.FednowTransferUpdated,
             "file.created" => EventCategory.FileCreated,
-            "group.updated" => EventCategory.GroupUpdated,
             "group.heartbeat" => EventCategory.GroupHeartbeat,
+            "group.updated" => EventCategory.GroupUpdated,
             "inbound_ach_transfer.created" => EventCategory.InboundAchTransferCreated,
             "inbound_ach_transfer.updated" => EventCategory.InboundAchTransferUpdated,
             "inbound_ach_transfer_return.created" => EventCategory.InboundAchTransferReturnCreated,
@@ -936,10 +947,6 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
             "lockbox_address.updated" => EventCategory.LockboxAddressUpdated,
             "oauth_connection.created" => EventCategory.OAuthConnectionCreated,
             "oauth_connection.deactivated" => EventCategory.OAuthConnectionDeactivated,
-            "card_push_transfer.created" => EventCategory.CardPushTransferCreated,
-            "card_push_transfer.updated" => EventCategory.CardPushTransferUpdated,
-            "card_validation.created" => EventCategory.CardValidationCreated,
-            "card_validation.updated" => EventCategory.CardValidationUpdated,
             "pending_transaction.created" => EventCategory.PendingTransactionCreated,
             "pending_transaction.updated" => EventCategory.PendingTransactionUpdated,
             "physical_card.created" => EventCategory.PhysicalCardCreated,
@@ -949,32 +956,31 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
             "physical_check.created" => EventCategory.PhysicalCheckCreated,
             "physical_check.updated" => EventCategory.PhysicalCheckUpdated,
             "plaid_processor_token.created" => EventCategory.PlaidProcessorTokenCreated,
-            "checkbook.created" => EventCategory.CheckbookCreated,
-            "checkbook.updated" => EventCategory.CheckbookUpdated,
             "program.created" => EventCategory.ProgramCreated,
             "program.updated" => EventCategory.ProgramUpdated,
             "proof_of_authorization_request.created" =>
                 EventCategory.ProofOfAuthorizationRequestCreated,
             "proof_of_authorization_request.updated" =>
                 EventCategory.ProofOfAuthorizationRequestUpdated,
+            "real_time_decision.card_authentication_challenge_requested" =>
+                EventCategory.RealTimeDecisionCardAuthenticationChallengeRequested,
+            "real_time_decision.card_authentication_requested" =>
+                EventCategory.RealTimeDecisionCardAuthenticationRequested,
             "real_time_decision.card_authorization_requested" =>
                 EventCategory.RealTimeDecisionCardAuthorizationRequested,
             "real_time_decision.card_balance_inquiry_requested" =>
                 EventCategory.RealTimeDecisionCardBalanceInquiryRequested,
-            "real_time_decision.digital_wallet_token_requested" =>
-                EventCategory.RealTimeDecisionDigitalWalletTokenRequested,
             "real_time_decision.digital_wallet_authentication_requested" =>
                 EventCategory.RealTimeDecisionDigitalWalletAuthenticationRequested,
-            "real_time_decision.card_authentication_requested" =>
-                EventCategory.RealTimeDecisionCardAuthenticationRequested,
-            "real_time_decision.card_authentication_challenge_requested" =>
-                EventCategory.RealTimeDecisionCardAuthenticationChallengeRequested,
-            "real_time_payments_transfer.created" => EventCategory.RealTimePaymentsTransferCreated,
-            "real_time_payments_transfer.updated" => EventCategory.RealTimePaymentsTransferUpdated,
+            "real_time_decision.digital_wallet_token_requested" =>
+                EventCategory.RealTimeDecisionDigitalWalletTokenRequested,
             "real_time_payments_request_for_payment.created" =>
                 EventCategory.RealTimePaymentsRequestForPaymentCreated,
             "real_time_payments_request_for_payment.updated" =>
                 EventCategory.RealTimePaymentsRequestForPaymentUpdated,
+            "real_time_payments_transfer.created" => EventCategory.RealTimePaymentsTransferCreated,
+            "real_time_payments_transfer.updated" => EventCategory.RealTimePaymentsTransferUpdated,
+            "security_audit_log.created" => EventCategory.SecurityAuditLogCreated,
             "sepa_instant_transfer.created" => EventCategory.SepaInstantTransferCreated,
             "sepa_instant_transfer.updated" => EventCategory.SepaInstantTransferUpdated,
             "swift_transfer.created" => EventCategory.SwiftTransferCreated,
@@ -1028,17 +1034,23 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
                 EventCategory.BookkeepingEntrySetUpdated => "bookkeeping_entry_set.updated",
                 EventCategory.CardCreated => "card.created",
                 EventCategory.CardUpdated => "card.updated",
-                EventCategory.CardPaymentCreated => "card_payment.created",
-                EventCategory.CardPaymentUpdated => "card_payment.updated",
-                EventCategory.CardPurchaseSupplementCreated => "card_purchase_supplement.created",
-                EventCategory.CardProfileCreated => "card_profile.created",
-                EventCategory.CardProfileUpdated => "card_profile.updated",
                 EventCategory.CardDisputeCreated => "card_dispute.created",
                 EventCategory.CardDisputeUpdated => "card_dispute.updated",
+                EventCategory.CardPaymentCreated => "card_payment.created",
+                EventCategory.CardPaymentUpdated => "card_payment.updated",
+                EventCategory.CardProfileCreated => "card_profile.created",
+                EventCategory.CardProfileUpdated => "card_profile.updated",
+                EventCategory.CardPurchaseSupplementCreated => "card_purchase_supplement.created",
+                EventCategory.CardPushTransferCreated => "card_push_transfer.created",
+                EventCategory.CardPushTransferUpdated => "card_push_transfer.updated",
+                EventCategory.CardValidationCreated => "card_validation.created",
+                EventCategory.CardValidationUpdated => "card_validation.updated",
                 EventCategory.CheckDepositCreated => "check_deposit.created",
                 EventCategory.CheckDepositUpdated => "check_deposit.updated",
                 EventCategory.CheckTransferCreated => "check_transfer.created",
                 EventCategory.CheckTransferUpdated => "check_transfer.updated",
+                EventCategory.CheckbookCreated => "checkbook.created",
+                EventCategory.CheckbookUpdated => "checkbook.updated",
                 EventCategory.DeclinedTransactionCreated => "declined_transaction.created",
                 EventCategory.DigitalCardProfileCreated => "digital_card_profile.created",
                 EventCategory.DigitalCardProfileUpdated => "digital_card_profile.updated",
@@ -1057,8 +1069,8 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
                 EventCategory.FednowTransferCreated => "fednow_transfer.created",
                 EventCategory.FednowTransferUpdated => "fednow_transfer.updated",
                 EventCategory.FileCreated => "file.created",
-                EventCategory.GroupUpdated => "group.updated",
                 EventCategory.GroupHeartbeat => "group.heartbeat",
+                EventCategory.GroupUpdated => "group.updated",
                 EventCategory.InboundAchTransferCreated => "inbound_ach_transfer.created",
                 EventCategory.InboundAchTransferUpdated => "inbound_ach_transfer.updated",
                 EventCategory.InboundAchTransferReturnCreated =>
@@ -1110,10 +1122,6 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
                 EventCategory.LockboxAddressUpdated => "lockbox_address.updated",
                 EventCategory.OAuthConnectionCreated => "oauth_connection.created",
                 EventCategory.OAuthConnectionDeactivated => "oauth_connection.deactivated",
-                EventCategory.CardPushTransferCreated => "card_push_transfer.created",
-                EventCategory.CardPushTransferUpdated => "card_push_transfer.updated",
-                EventCategory.CardValidationCreated => "card_validation.created",
-                EventCategory.CardValidationUpdated => "card_validation.updated",
                 EventCategory.PendingTransactionCreated => "pending_transaction.created",
                 EventCategory.PendingTransactionUpdated => "pending_transaction.updated",
                 EventCategory.PhysicalCardCreated => "physical_card.created",
@@ -1123,34 +1131,33 @@ sealed class EventCategoryConverter : JsonConverter<EventCategory>
                 EventCategory.PhysicalCheckCreated => "physical_check.created",
                 EventCategory.PhysicalCheckUpdated => "physical_check.updated",
                 EventCategory.PlaidProcessorTokenCreated => "plaid_processor_token.created",
-                EventCategory.CheckbookCreated => "checkbook.created",
-                EventCategory.CheckbookUpdated => "checkbook.updated",
                 EventCategory.ProgramCreated => "program.created",
                 EventCategory.ProgramUpdated => "program.updated",
                 EventCategory.ProofOfAuthorizationRequestCreated =>
                     "proof_of_authorization_request.created",
                 EventCategory.ProofOfAuthorizationRequestUpdated =>
                     "proof_of_authorization_request.updated",
+                EventCategory.RealTimeDecisionCardAuthenticationChallengeRequested =>
+                    "real_time_decision.card_authentication_challenge_requested",
+                EventCategory.RealTimeDecisionCardAuthenticationRequested =>
+                    "real_time_decision.card_authentication_requested",
                 EventCategory.RealTimeDecisionCardAuthorizationRequested =>
                     "real_time_decision.card_authorization_requested",
                 EventCategory.RealTimeDecisionCardBalanceInquiryRequested =>
                     "real_time_decision.card_balance_inquiry_requested",
-                EventCategory.RealTimeDecisionDigitalWalletTokenRequested =>
-                    "real_time_decision.digital_wallet_token_requested",
                 EventCategory.RealTimeDecisionDigitalWalletAuthenticationRequested =>
                     "real_time_decision.digital_wallet_authentication_requested",
-                EventCategory.RealTimeDecisionCardAuthenticationRequested =>
-                    "real_time_decision.card_authentication_requested",
-                EventCategory.RealTimeDecisionCardAuthenticationChallengeRequested =>
-                    "real_time_decision.card_authentication_challenge_requested",
-                EventCategory.RealTimePaymentsTransferCreated =>
-                    "real_time_payments_transfer.created",
-                EventCategory.RealTimePaymentsTransferUpdated =>
-                    "real_time_payments_transfer.updated",
+                EventCategory.RealTimeDecisionDigitalWalletTokenRequested =>
+                    "real_time_decision.digital_wallet_token_requested",
                 EventCategory.RealTimePaymentsRequestForPaymentCreated =>
                     "real_time_payments_request_for_payment.created",
                 EventCategory.RealTimePaymentsRequestForPaymentUpdated =>
                     "real_time_payments_request_for_payment.updated",
+                EventCategory.RealTimePaymentsTransferCreated =>
+                    "real_time_payments_transfer.created",
+                EventCategory.RealTimePaymentsTransferUpdated =>
+                    "real_time_payments_transfer.updated",
+                EventCategory.SecurityAuditLogCreated => "security_audit_log.created",
                 EventCategory.SepaInstantTransferCreated => "sepa_instant_transfer.created",
                 EventCategory.SepaInstantTransferUpdated => "sepa_instant_transfer.updated",
                 EventCategory.SwiftTransferCreated => "swift_transfer.created",

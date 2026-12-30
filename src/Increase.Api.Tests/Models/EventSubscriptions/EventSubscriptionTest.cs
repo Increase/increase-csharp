@@ -360,13 +360,16 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardUpdated
     )]
     [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeUpdated
+    )]
+    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPaymentCreated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPaymentUpdated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPurchaseSupplementCreated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardProfileCreated
@@ -375,10 +378,19 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardProfileUpdated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeCreated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPurchaseSupplementCreated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeUpdated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferUpdated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckDepositCreated
@@ -391,6 +403,12 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckTransferUpdated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.DeclinedTransactionCreated
@@ -444,10 +462,10 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.FileCreated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupUpdated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupHeartbeat
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupHeartbeat
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.InboundAchTransferCreated
@@ -576,18 +594,6 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.OAuthConnectionDeactivated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferUpdated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationUpdated
-    )]
-    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.PendingTransactionCreated
     )]
     [InlineData(
@@ -615,12 +621,6 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.PlaidProcessorTokenCreated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookUpdated
-    )]
-    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.ProgramCreated
     )]
     [InlineData(
@@ -633,22 +633,28 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.ProofOfAuthorizationRequestUpdated
     )]
     [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationChallengeRequested
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationRequested
+    )]
+    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthorizationRequested
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardBalanceInquiryRequested
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionDigitalWalletTokenRequested
-    )]
-    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionDigitalWalletAuthenticationRequested
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationRequested
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionDigitalWalletTokenRequested
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationChallengeRequested
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsTransferCreated
@@ -657,10 +663,7 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsTransferUpdated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentUpdated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.SecurityAuditLogCreated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.SepaInstantTransferCreated
@@ -786,13 +789,16 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardUpdated
     )]
     [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeUpdated
+    )]
+    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPaymentCreated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPaymentUpdated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPurchaseSupplementCreated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardProfileCreated
@@ -801,10 +807,19 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardProfileUpdated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeCreated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPurchaseSupplementCreated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardDisputeUpdated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferUpdated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckDepositCreated
@@ -817,6 +832,12 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckTransferUpdated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.DeclinedTransactionCreated
@@ -870,10 +891,10 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.FileCreated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupUpdated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupHeartbeat
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupHeartbeat
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.GroupUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.InboundAchTransferCreated
@@ -1002,18 +1023,6 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.OAuthConnectionDeactivated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardPushTransferUpdated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CardValidationUpdated
-    )]
-    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.PendingTransactionCreated
     )]
     [InlineData(
@@ -1041,12 +1050,6 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.PlaidProcessorTokenCreated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.CheckbookUpdated
-    )]
-    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.ProgramCreated
     )]
     [InlineData(
@@ -1059,22 +1062,28 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.ProofOfAuthorizationRequestUpdated
     )]
     [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationChallengeRequested
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationRequested
+    )]
+    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthorizationRequested
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardBalanceInquiryRequested
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionDigitalWalletTokenRequested
-    )]
-    [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionDigitalWalletAuthenticationRequested
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationRequested
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionDigitalWalletTokenRequested
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimeDecisionCardAuthenticationChallengeRequested
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentCreated
+    )]
+    [InlineData(
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentUpdated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsTransferCreated
@@ -1083,10 +1092,7 @@ public class EventSubscriptionSelectedEventCategoryEventCategoryTest : TestBase
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsTransferUpdated
     )]
     [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentCreated
-    )]
-    [InlineData(
-        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.RealTimePaymentsRequestForPaymentUpdated
+        EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.SecurityAuditLogCreated
     )]
     [InlineData(
         EventSubscriptions::EventSubscriptionSelectedEventCategoryEventCategory.SepaInstantTransferCreated
