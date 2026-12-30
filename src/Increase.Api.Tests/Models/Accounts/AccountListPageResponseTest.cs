@@ -30,6 +30,11 @@ public class AccountListPageResponseTest : TestBase
                     InterestRate = "0.055",
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
+                    Restrictions = new()
+                    {
+                        Category = Accounts::Category.NoWithdrawals,
+                        RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    },
                     Status = Accounts::AccountStatus.Open,
                     Type = Accounts::Type.Account,
                 },
@@ -54,6 +59,11 @@ public class AccountListPageResponseTest : TestBase
                 InterestRate = "0.055",
                 Name = "My first account!",
                 ProgramID = "program_i2v2os4mwza1oetokh9i",
+                Restrictions = new()
+                {
+                    Category = Accounts::Category.NoWithdrawals,
+                    RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                },
                 Status = Accounts::AccountStatus.Open,
                 Type = Accounts::Type.Account,
             },
@@ -90,6 +100,11 @@ public class AccountListPageResponseTest : TestBase
                     InterestRate = "0.055",
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
+                    Restrictions = new()
+                    {
+                        Category = Accounts::Category.NoWithdrawals,
+                        RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    },
                     Status = Accounts::AccountStatus.Open,
                     Type = Accounts::Type.Account,
                 },
@@ -128,6 +143,11 @@ public class AccountListPageResponseTest : TestBase
                     InterestRate = "0.055",
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
+                    Restrictions = new()
+                    {
+                        Category = Accounts::Category.NoWithdrawals,
+                        RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    },
                     Status = Accounts::AccountStatus.Open,
                     Type = Accounts::Type.Account,
                 },
@@ -159,6 +179,11 @@ public class AccountListPageResponseTest : TestBase
                 InterestRate = "0.055",
                 Name = "My first account!",
                 ProgramID = "program_i2v2os4mwza1oetokh9i",
+                Restrictions = new()
+                {
+                    Category = Accounts::Category.NoWithdrawals,
+                    RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                },
                 Status = Accounts::AccountStatus.Open,
                 Type = Accounts::Type.Account,
             },
@@ -195,6 +220,11 @@ public class AccountListPageResponseTest : TestBase
                     InterestRate = "0.055",
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
+                    Restrictions = new()
+                    {
+                        Category = Accounts::Category.NoWithdrawals,
+                        RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    },
                     Status = Accounts::AccountStatus.Open,
                     Type = Accounts::Type.Account,
                 },
@@ -227,6 +257,11 @@ public class AccountListPageResponseTest : TestBase
                     InterestRate = "0.055",
                     Name = "My first account!",
                     ProgramID = "program_i2v2os4mwza1oetokh9i",
+                    Restrictions = new()
+                    {
+                        Category = Accounts::Category.NoWithdrawals,
+                        RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    },
                     Status = Accounts::AccountStatus.Open,
                     Type = Accounts::Type.Account,
                 },

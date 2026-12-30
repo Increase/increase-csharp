@@ -424,7 +424,8 @@ class FileListParamsPurposeFromRaw : IFromRawJson<FileListParamsPurpose>
 public enum In
 {
     /// <summary>
-    /// A file to be attached to a Card Dispute.
+    /// A file to be attached to a Card Dispute. This must be a PDF, JPEG, TIFF,
+    /// or PNG.
     /// </summary>
     CardDisputeAttachment,
 

@@ -2,7 +2,6 @@ using System.Text.Json;
 using Increase.Api.Exceptions;
 using Increase.Api.Models.Accounts;
 using Increase.Api.Models.Simulations.AchTransfers;
-using Increase.Api.Models.Simulations.CardAuthentications;
 using Increase.Api.Models.Simulations.CardBalanceInquiries;
 using Increase.Api.Models.Simulations.CardDisputes;
 using Increase.Api.Models.Simulations.RealTimePaymentsTransfers;
@@ -13,6 +12,7 @@ using AccountTransfers = Increase.Api.Models.AccountTransfers;
 using AchPrenotifications = Increase.Api.Models.AchPrenotifications;
 using AchTransfers = Increase.Api.Models.AchTransfers;
 using BeneficialOwners = Increase.Api.Models.BeneficialOwners;
+using CardAuthentications = Increase.Api.Models.Simulations.CardAuthentications;
 using CardAuthorizations = Increase.Api.Models.Simulations.CardAuthorizations;
 using CardDisputes = Increase.Api.Models.CardDisputes;
 using CardFinancials = Increase.Api.Models.Simulations.CardFinancials;
@@ -101,6 +101,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Bank>(),
             new ApiEnumConverter<string, Currency>(),
             new ApiEnumConverter<string, AccountFunding>(),
+            new ApiEnumConverter<string, Category>(),
             new ApiEnumConverter<string, AccountStatus>(),
             new ApiEnumConverter<string, Type>(),
             new ApiEnumConverter<string, BalanceLookupType>(),
@@ -1748,8 +1749,8 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, CardFinancials::StandInProcessingReason>(),
             new ApiEnumConverter<string, CardFinancials::TerminalEntryCapability>(),
             new ApiEnumConverter<string, CardFinancials::Category>(),
-            new ApiEnumConverter<string, Category>(),
-            new ApiEnumConverter<string, DeviceChannel>(),
+            new ApiEnumConverter<string, CardAuthentications::Category>(),
+            new ApiEnumConverter<string, CardAuthentications::DeviceChannel>(),
             new ApiEnumConverter<string, Network>(),
             new ApiEnumConverter<string, Action>(),
             new ApiEnumConverter<string, SimulationsPhysicalCards::Category>(),

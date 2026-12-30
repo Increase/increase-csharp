@@ -80,6 +80,7 @@ public sealed class SimulationService : ISimulationService
         _programs = new(() => new Simulations::ProgramService(client));
         _accountStatements = new(() => new Simulations::AccountStatementService(client));
         _exports = new(() => new Simulations::ExportService(client));
+        _securityAuditLogs = new(() => new Simulations::SecurityAuditLogService(client));
         _cardTokens = new(() => new Simulations::CardTokenService(client));
     }
 
@@ -311,6 +312,12 @@ public sealed class SimulationService : ISimulationService
         get { return _exports.Value; }
     }
 
+    readonly Lazy<Simulations::ISecurityAuditLogService> _securityAuditLogs;
+    public Simulations::ISecurityAuditLogService SecurityAuditLogs
+    {
+        get { return _securityAuditLogs.Value; }
+    }
+
     readonly Lazy<Simulations::ICardTokenService> _cardTokens;
     public Simulations::ICardTokenService CardTokens
     {
@@ -415,6 +422,9 @@ public sealed class SimulationServiceWithRawResponse : ISimulationServiceWithRaw
             new Simulations::AccountStatementServiceWithRawResponse(client)
         );
         _exports = new(() => new Simulations::ExportServiceWithRawResponse(client));
+        _securityAuditLogs = new(() =>
+            new Simulations::SecurityAuditLogServiceWithRawResponse(client)
+        );
         _cardTokens = new(() => new Simulations::CardTokenServiceWithRawResponse(client));
     }
 
@@ -644,6 +654,12 @@ public sealed class SimulationServiceWithRawResponse : ISimulationServiceWithRaw
     public Simulations::IExportServiceWithRawResponse Exports
     {
         get { return _exports.Value; }
+    }
+
+    readonly Lazy<Simulations::ISecurityAuditLogServiceWithRawResponse> _securityAuditLogs;
+    public Simulations::ISecurityAuditLogServiceWithRawResponse SecurityAuditLogs
+    {
+        get { return _securityAuditLogs.Value; }
     }
 
     readonly Lazy<Simulations::ICardTokenServiceWithRawResponse> _cardTokens;

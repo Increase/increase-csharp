@@ -26,6 +26,11 @@ public class AccountTest : TestBase
             InterestRate = "0.055",
             Name = "My first account!",
             ProgramID = "program_i2v2os4mwza1oetokh9i",
+            Restrictions = new()
+            {
+                Category = Accounts::Category.NoWithdrawals,
+                RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
             Status = Accounts::AccountStatus.Open,
             Type = Accounts::Type.Account,
         };
@@ -40,6 +45,11 @@ public class AccountTest : TestBase
         string expectedInterestRate = "0.055";
         string expectedName = "My first account!";
         string expectedProgramID = "program_i2v2os4mwza1oetokh9i";
+        Accounts::Restrictions expectedRestrictions = new()
+        {
+            Category = Accounts::Category.NoWithdrawals,
+            RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+        };
         ApiEnum<string, Accounts::AccountStatus> expectedStatus = Accounts::AccountStatus.Open;
         ApiEnum<string, Accounts::Type> expectedType = Accounts::Type.Account;
 
@@ -56,6 +66,7 @@ public class AccountTest : TestBase
         Assert.Equal(expectedInterestRate, model.InterestRate);
         Assert.Equal(expectedName, model.Name);
         Assert.Equal(expectedProgramID, model.ProgramID);
+        Assert.Equal(expectedRestrictions, model.Restrictions);
         Assert.Equal(expectedStatus, model.Status);
         Assert.Equal(expectedType, model.Type);
     }
@@ -78,6 +89,11 @@ public class AccountTest : TestBase
             InterestRate = "0.055",
             Name = "My first account!",
             ProgramID = "program_i2v2os4mwza1oetokh9i",
+            Restrictions = new()
+            {
+                Category = Accounts::Category.NoWithdrawals,
+                RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
             Status = Accounts::AccountStatus.Open,
             Type = Accounts::Type.Account,
         };
@@ -109,6 +125,11 @@ public class AccountTest : TestBase
             InterestRate = "0.055",
             Name = "My first account!",
             ProgramID = "program_i2v2os4mwza1oetokh9i",
+            Restrictions = new()
+            {
+                Category = Accounts::Category.NoWithdrawals,
+                RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
             Status = Accounts::AccountStatus.Open,
             Type = Accounts::Type.Account,
         };
@@ -130,6 +151,11 @@ public class AccountTest : TestBase
         string expectedInterestRate = "0.055";
         string expectedName = "My first account!";
         string expectedProgramID = "program_i2v2os4mwza1oetokh9i";
+        Accounts::Restrictions expectedRestrictions = new()
+        {
+            Category = Accounts::Category.NoWithdrawals,
+            RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+        };
         ApiEnum<string, Accounts::AccountStatus> expectedStatus = Accounts::AccountStatus.Open;
         ApiEnum<string, Accounts::Type> expectedType = Accounts::Type.Account;
 
@@ -146,6 +172,7 @@ public class AccountTest : TestBase
         Assert.Equal(expectedInterestRate, deserialized.InterestRate);
         Assert.Equal(expectedName, deserialized.Name);
         Assert.Equal(expectedProgramID, deserialized.ProgramID);
+        Assert.Equal(expectedRestrictions, deserialized.Restrictions);
         Assert.Equal(expectedStatus, deserialized.Status);
         Assert.Equal(expectedType, deserialized.Type);
     }
@@ -168,6 +195,11 @@ public class AccountTest : TestBase
             InterestRate = "0.055",
             Name = "My first account!",
             ProgramID = "program_i2v2os4mwza1oetokh9i",
+            Restrictions = new()
+            {
+                Category = Accounts::Category.NoWithdrawals,
+                RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
             Status = Accounts::AccountStatus.Open,
             Type = Accounts::Type.Account,
         };
@@ -193,6 +225,11 @@ public class AccountTest : TestBase
             InterestRate = "0.055",
             Name = "My first account!",
             ProgramID = "program_i2v2os4mwza1oetokh9i",
+            Restrictions = new()
+            {
+                Category = Accounts::Category.NoWithdrawals,
+                RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
             Status = Accounts::AccountStatus.Open,
             Type = Accounts::Type.Account,
         };
@@ -371,6 +408,150 @@ public class AccountFundingTest : TestBase
         );
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Accounts::AccountFunding>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class RestrictionsTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Accounts::Restrictions
+        {
+            Category = Accounts::Category.NoWithdrawals,
+            RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+        };
+
+        ApiEnum<string, Accounts::Category> expectedCategory = Accounts::Category.NoWithdrawals;
+        DateTimeOffset expectedRestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+
+        Assert.Equal(expectedCategory, model.Category);
+        Assert.Equal(expectedRestrictedAt, model.RestrictedAt);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Accounts::Restrictions
+        {
+            Category = Accounts::Category.NoWithdrawals,
+            RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Accounts::Restrictions>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Accounts::Restrictions
+        {
+            Category = Accounts::Category.NoWithdrawals,
+            RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Accounts::Restrictions>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Accounts::Category> expectedCategory = Accounts::Category.NoWithdrawals;
+        DateTimeOffset expectedRestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+
+        Assert.Equal(expectedCategory, deserialized.Category);
+        Assert.Equal(expectedRestrictedAt, deserialized.RestrictedAt);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Accounts::Restrictions
+        {
+            Category = Accounts::Category.NoWithdrawals,
+            RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Accounts::Restrictions
+        {
+            Category = Accounts::Category.NoWithdrawals,
+            RestrictedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+        };
+
+        Accounts::Restrictions copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CategoryTest : TestBase
+{
+    [Theory]
+    [InlineData(Accounts::Category.NoWithdrawals)]
+    [InlineData(Accounts::Category.NoActivity)]
+    public void Validation_Works(Accounts::Category rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Accounts::Category> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Accounts::Category>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<IncreaseInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Accounts::Category.NoWithdrawals)]
+    [InlineData(Accounts::Category.NoActivity)]
+    public void SerializationRoundtrip_Works(Accounts::Category rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Accounts::Category> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Accounts::Category>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Accounts::Category>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Accounts::Category>>(
             json,
             ModelBase.SerializerOptions
         );
