@@ -100,6 +100,8 @@ public interface ISimulationService
 
     Simulations::IExportService Exports { get; }
 
+    Simulations::ISecurityAuditLogService SecurityAuditLogs { get; }
+
     Simulations::ICardTokenService CardTokens { get; }
 }
 
@@ -191,6 +193,8 @@ public interface ISimulationServiceWithRawResponse
     Simulations::IAccountStatementServiceWithRawResponse AccountStatements { get; }
 
     Simulations::IExportServiceWithRawResponse Exports { get; }
+
+    Simulations::ISecurityAuditLogServiceWithRawResponse SecurityAuditLogs { get; }
 
     Simulations::ICardTokenServiceWithRawResponse CardTokens { get; }
 }

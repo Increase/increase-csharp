@@ -196,6 +196,19 @@ public sealed record class Account : JsonModel
     }
 
     /// <summary>
+    /// Restrictions on money movement for the Account.
+    /// </summary>
+    public required Restrictions? Restrictions
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<Restrictions>("restrictions");
+        }
+        init { this._rawData.Set("restrictions", value); }
+    }
+
+    /// <summary>
     /// The status of the Account.
     /// </summary>
     public required ApiEnum<string, AccountStatus> Status
@@ -240,6 +253,7 @@ public sealed record class Account : JsonModel
         _ = this.InterestRate;
         _ = this.Name;
         _ = this.ProgramID;
+        this.Restrictions?.Validate();
         this.Status.Validate();
         this.Type.Validate();
     }
@@ -432,6 +446,132 @@ sealed class AccountFundingConverter : JsonConverter<AccountFunding>
             {
                 AccountFunding.Loan => "loan",
                 AccountFunding.Deposits => "deposits",
+                _ => throw new IncreaseInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Restrictions on money movement for the Account.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<Restrictions, RestrictionsFromRaw>))]
+public sealed record class Restrictions : JsonModel
+{
+    /// <summary>
+    /// The kind of money movement restricted.
+    /// </summary>
+    public required ApiEnum<string, Category> Category
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, Category>>("category");
+        }
+        init { this._rawData.Set("category", value); }
+    }
+
+    /// <summary>
+    /// The [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) time at which the restriction
+    /// was put in place.
+    /// </summary>
+    public required System::DateTimeOffset RestrictedAt
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<System::DateTimeOffset>("restricted_at");
+        }
+        init { this._rawData.Set("restricted_at", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Category.Validate();
+        _ = this.RestrictedAt;
+    }
+
+    public Restrictions() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Restrictions(Restrictions restrictions)
+        : base(restrictions) { }
+#pragma warning restore CS8618
+
+    public Restrictions(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Restrictions(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="RestrictionsFromRaw.FromRawUnchecked"/>
+    public static Restrictions FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class RestrictionsFromRaw : IFromRawJson<Restrictions>
+{
+    /// <inheritdoc/>
+    public Restrictions FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Restrictions.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// The kind of money movement restricted.
+/// </summary>
+[JsonConverter(typeof(CategoryConverter))]
+public enum Category
+{
+    /// <summary>
+    /// Money cannot be withdrawn from the Account.
+    /// </summary>
+    NoWithdrawals,
+
+    /// <summary>
+    /// New transfers and card authorizations cannot be created. Reversals, returns,
+    /// and previously authorized transactions may still be posted.
+    /// </summary>
+    NoActivity,
+}
+
+sealed class CategoryConverter : JsonConverter<Category>
+{
+    public override Category Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "no_withdrawals" => Category.NoWithdrawals,
+            "no_activity" => Category.NoActivity,
+            _ => (Category)(-1),
+        };
+    }
+
+    public override void Write(Utf8JsonWriter writer, Category value, JsonSerializerOptions options)
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                Category.NoWithdrawals => "no_withdrawals",
+                Category.NoActivity => "no_activity",
                 _ => throw new IncreaseInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
